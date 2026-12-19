@@ -1,0 +1,697 @@
+[
+  {
+    "q": "TD-PCD-125",
+    "type": "sku",
+    "relevant": [
+      "tarcza-pcd-125"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "SZK-125-1400",
+    "type": "sku",
+    "relevant": [
+      "szlifierka-katowa-125-1400"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "KPP-M4",
+    "type": "sku",
+    "relevant": [
+      "kolek-do-pustych-przegrod-m4"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "WNP",
+    "type": "sku",
+    "relevant": [
+      "wskaznik-napiecia"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "ZK-3/4",
+    "type": "sku",
+    "relevant": [
+      "zawor-kulowy-3-4"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "MCB-B16",
+    "type": "sku",
+    "relevant": [
+      "wylacznik-nadpradowy-b16"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "BM-WKR-12V",
+    "type": "sku",
+    "relevant": [
+      "wkretarka-12v-eco"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "LZR-G",
+    "type": "sku",
+    "relevant": [
+      "laser-krzyzowy-zielony"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "YDY-3x2.5",
+    "type": "sku",
+    "relevant": [
+      "przewod-ydy-3x2-5"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "KCH",
+    "type": "sku",
+    "relevant": [
+      "kotwa-chemiczna"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "td-grs",
+    "type": "sku",
+    "relevant": [
+      "tarcza-gres"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "PCD 125",
+    "type": "sku",
+    "relevant": [
+      "tarcza-pcd-125"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "szlifierka kątowa 125",
+    "type": "name",
+    "relevant": [
+      "szlifierka-katowa*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "wkrętarka 18V",
+    "type": "name",
+    "relevant": [
+      "wkretarka-18v",
+      "wkretarka-18v-udar",
+      "wkretarka-18v-udar-eco"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "poziomica 120 cm",
+    "type": "name",
+    "relevant": [
+      "poziomica-120*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "silikon sanitarny",
+    "type": "name",
+    "relevant": [
+      "silikon-sanitarny*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "kołki rozporowe 8 mm",
+    "type": "name",
+    "relevant": [
+      "kolki-rozporowe-8"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "kask ochronny",
+    "type": "name",
+    "relevant": [
+      "kask*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "taśma miernicza",
+    "type": "name",
+    "relevant": [
+      "miara-zwijana*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "zawór kulowy",
+    "type": "name",
+    "relevant": [
+      "zawor-kulowy*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "przewód YDYp 3x2,5",
+    "type": "name",
+    "relevant": [
+      "przewod-ydy-3x2-5*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "pianka montażowa",
+    "type": "name",
+    "relevant": [
+      "pianka-montazowa"
+    ],
+    "mustBeTop": 10
+  },
+  {
+    "q": "wiertło SDS 10 mm",
+    "type": "name",
+    "relevant": [
+      "wiertla-sds-10*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "farba lateksowa",
+    "type": "name",
+    "relevant": [
+      "farba-lateksowa*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "dalmierz laserowy",
+    "type": "name",
+    "relevant": [
+      "dalmierz*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "klej do płytek",
+    "type": "name",
+    "relevant": [
+      "klej-do-plytek"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "rękawice robocze",
+    "type": "name",
+    "relevant": [
+      "rekawice-robocze*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "młotowiertarka SDS-plus",
+    "type": "name",
+    "relevant": [
+      "mlotowiertarka*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "coś do usuwania starego kleju z posadzki",
+    "type": "problem",
+    "relevant": [
+      "tarcza-pcd*",
+      "szlifierka-betonu*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "klej"
+    ]
+  },
+  {
+    "q": "jak powiesić półkę na ścianie z karton-gipsu",
+    "type": "problem",
+    "relevant": [
+      "kolek-do-pustych-przegrod*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "polk",
+      "powies",
+      "gipsu"
+    ]
+  },
+  {
+    "q": "cieknie kran pod zlewem",
+    "type": "problem",
+    "relevant": [
+      "uszczelki-baterii*",
+      "tasma-ptfe*",
+      "waz-przylaczeniowy*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "ciek",
+      "kran",
+      "zlew"
+    ]
+  },
+  {
+    "q": "żeby nie wdychać pyłu przy szlifowaniu betonu",
+    "type": "problem",
+    "relevant": [
+      "polmaska-ffp3",
+      "polmaska-ffp2",
+      "odkurzacz-przemyslowy-m-35"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "wdych"
+    ]
+  },
+  {
+    "q": "sprawdzić czy w gniazdku jest prąd",
+    "type": "problem",
+    "relevant": [
+      "wskaznik-napiecia",
+      "multimetr*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "gniazdk"
+    ]
+  },
+  {
+    "q": "wyznaczyć równą linię przez całe pomieszczenie",
+    "type": "problem",
+    "relevant": [
+      "laser-krzyzowy*",
+      "niwelator*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "pomieszcz"
+    ]
+  },
+  {
+    "q": "uszczelnić szparę wokół okna",
+    "type": "problem",
+    "relevant": [
+      "pianka-montazowa",
+      "tasma-rozprezna",
+      "akryl"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "szpar",
+      "okn"
+    ]
+  },
+  {
+    "q": "wywiercić otwór w płytkach łazienkowych",
+    "type": "problem",
+    "relevant": [
+      "koronka-gres*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "plytk",
+      "lazienk"
+    ]
+  },
+  {
+    "q": "chronić ręce przed skaleczeniem przy montażu blach",
+    "type": "problem",
+    "relevant": [
+      "rekawice-antyprzecieciowe*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "rece",
+      "skalecz",
+      "blach"
+    ]
+  },
+  {
+    "q": "odkręcić zardzewiałą śrubę",
+    "type": "problem",
+    "relevant": [
+      "penetrant"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "zardzew",
+      "odkrec"
+    ]
+  },
+  {
+    "q": "sprawdzić czy wylewka wyschła przed układaniem parkietu",
+    "type": "problem",
+    "relevant": [
+      "miernik-wilgotnosci"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "wysch",
+      "parkiet",
+      "wylewk"
+    ]
+  },
+  {
+    "q": "poprowadzić kable po ścianie bez kucia",
+    "type": "problem",
+    "relevant": [
+      "kanal-kablowy*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "kuc",
+      "kabl",
+      "scian"
+    ]
+  },
+  {
+    "q": "przymocować ciężką szafkę do betonu",
+    "type": "problem",
+    "relevant": [
+      "kotwa-chemiczna",
+      "kotwa-stalowa*",
+      "kolki-rozporowe*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "szafk",
+      "ciezk"
+    ]
+  },
+  {
+    "q": "zdjąć starą farbę z drzwi",
+    "type": "problem",
+    "relevant": [
+      "opalarka*",
+      "skrobak"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "farb",
+      "drzw"
+    ]
+  },
+  {
+    "q": "zakręcić wodę w całym mieszkaniu",
+    "type": "problem",
+    "relevant": [
+      "zawor-kulowy*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "zakrec",
+      "mieszkan"
+    ]
+  },
+  {
+    "q": "ochrona uszu przy kuciu",
+    "type": "problem",
+    "relevant": [
+      "nauszniki*",
+      "zatyczki"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "uszu",
+      "kuc"
+    ]
+  },
+  {
+    "q": "oświetlenie placu budowy po zmroku",
+    "type": "problem",
+    "relevant": [
+      "naswietlacz*",
+      "latarka-czolowa*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "zmrok",
+      "plac"
+    ]
+  },
+  {
+    "q": "przyciąć listwy pod kątem",
+    "type": "problem",
+    "relevant": [
+      "ukosnica*",
+      "pila-reczna*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "listw"
+    ]
+  },
+  {
+    "q": "wyrównać krzywą podłogę przed panelami",
+    "type": "problem",
+    "relevant": [
+      "masa-samopoziomujaca"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "krzyw",
+      "podlog"
+    ]
+  },
+  {
+    "q": "usunąć rdzę z metalowej bramy",
+    "type": "problem",
+    "relevant": [
+      "szczotka-druciana*",
+      "tarcza-listkowa*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "rdz",
+      "bram"
+    ]
+  },
+  {
+    "q": "woda zalała piwnicę",
+    "type": "problem",
+    "relevant": [
+      "pompa-do-wody"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "zala",
+      "piwnic"
+    ]
+  },
+  {
+    "q": "zatkany odpływ w umywalce",
+    "type": "problem",
+    "relevant": [
+      "spirala-kanalizacyjna*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "zatka",
+      "umywal"
+    ]
+  },
+  {
+    "q": "żeby nie poraziło prądem w łazience",
+    "type": "problem",
+    "relevant": [
+      "wylacznik-rcd*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "lazien"
+    ]
+  },
+  {
+    "q": "zabezpieczenie przed upadkiem z dachu",
+    "type": "problem",
+    "relevant": [
+      "szelki*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "upad",
+      "dach"
+    ]
+  },
+  {
+    "q": "znaleźć rurę w ścianie przed wierceniem",
+    "type": "problem",
+    "relevant": [
+      "detektor*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "scian",
+      "rur"
+    ]
+  },
+  {
+    "q": "gdzie ucieka ciepło z domu",
+    "type": "problem",
+    "relevant": [
+      "kamera-termowizyjna*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "ciepl",
+      "dom"
+    ]
+  },
+  {
+    "q": "uszczelnić prysznic przed położeniem płytek",
+    "type": "problem",
+    "relevant": [
+      "hydroizolacja*",
+      "tasma-uszczelniajaca"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "prysznic"
+    ]
+  },
+  {
+    "q": "pomalować sufit bez smug",
+    "type": "problem",
+    "relevant": [
+      "farba-do-sufitow",
+      "walek-mikrofibra*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "smug"
+    ]
+  },
+  {
+    "q": "rozkuć starą posadzkę",
+    "type": "problem",
+    "relevant": [
+      "mlot-wyburzeniowy",
+      "dluto-sds*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "rozku"
+    ]
+  },
+  {
+    "q": "something to remove old glue from a concrete floor",
+    "type": "english",
+    "relevant": [
+      "tarcza-pcd*",
+      "szlifierka-betonu*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "protect my lungs from dust",
+    "type": "english",
+    "relevant": [
+      "polmaska-ffp3",
+      "polmaska-ffp2",
+      "maska-z-pochlaniaczami*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "check if a socket is live",
+    "type": "english",
+    "relevant": [
+      "wskaznik-napiecia",
+      "multimetr*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "fix a leaking tap",
+    "type": "english",
+    "relevant": [
+      "uszczelki-baterii*",
+      "tasma-ptfe*",
+      "waz-przylaczeniowy*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "drill a hole in porcelain tiles",
+    "type": "english",
+    "relevant": [
+      "koronka-gres*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "loosen a rusted bolt",
+    "type": "english",
+    "relevant": [
+      "penetrant"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "strip old paint from wood",
+    "type": "english",
+    "relevant": [
+      "opalarka*",
+      "skrobak"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "anchor a heavy cabinet to concrete",
+    "type": "english",
+    "relevant": [
+      "kotwa-chemiczna",
+      "kotwa-stalowa*",
+      "kolki-rozporowe*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "hearing protection",
+    "type": "english",
+    "relevant": [
+      "nauszniki*",
+      "zatyczki"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "level an uneven floor",
+    "type": "english",
+    "relevant": [
+      "masa-samopoziomujaca"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "safety helmet",
+    "type": "english",
+    "relevant": [
+      "kask*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "cordless drill",
+    "type": "english",
+    "relevant": [
+      "wkretarka*"
+    ],
+    "mustBeTop": 5
+  }
+]

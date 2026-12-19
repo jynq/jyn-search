@@ -1,0 +1,5014 @@
+[
+  {
+    "id": "apteczka",
+    "sku": "APT",
+    "name": "Apteczka zakładowa DIN 13157",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Apteczka w skrzynce ściennej z wyposażeniem zgodnym z DIN 13157.",
+    "specs": {},
+    "priceNet": 120.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "buty-s3-42",
+    "sku": "BUT-42",
+    "name": "Buty robocze S3 SRC rozmiar 42",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Trzewiki z podnoskiem kompozytowym i wkładką antyprzebiciową, podeszwa antypoślizgowa SRC.",
+    "specs": {
+      "Norma": "EN ISO 20345 S3",
+      "Rozmiar": "42"
+    },
+    "priceNet": 248.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "buty-s3-42-eco",
+    "sku": "BM-BUT-42",
+    "name": "Buty robocze S3 SRC rozmiar 42",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Trzewiki z podnoskiem kompozytowym i wkładką antyprzebiciową, podeszwa antypoślizgowa SRC. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN ISO 20345 S3",
+      "Rozmiar": "42"
+    },
+    "priceNet": 168.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "buty-s3-44",
+    "sku": "BUT-44",
+    "name": "Buty robocze S3 SRC rozmiar 44",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Trzewiki z podnoskiem kompozytowym i wkładką antyprzebiciową, podeszwa antypoślizgowa SRC.",
+    "specs": {
+      "Norma": "EN ISO 20345 S3",
+      "Rozmiar": "44"
+    },
+    "priceNet": 242.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "gogle",
+    "sku": "GOG",
+    "name": "Gogle ochronne szczelne",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Gogle z wentylacją pośrednią, chronią oczy przed kroplami cieczy i drobnymi cząstkami.",
+    "specs": {
+      "Norma": "EN 166 3 4 B"
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "gogle-eco",
+    "sku": "BM-GOG",
+    "name": "Gogle ochronne szczelne",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Gogle z wentylacją pośrednią, chronią oczy przed kroplami cieczy i drobnymi cząstkami. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 166 3 4 B"
+    },
+    "priceNet": 26.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "kamizelka",
+    "sku": "KAM",
+    "name": "Kamizelka odblaskowa",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Kamizelka z taśmami odblaskowymi klasy 2, zapinana na rzep.",
+    "specs": {
+      "Norma": "EN ISO 20471"
+    },
+    "priceNet": 12.1,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "kamizelka-eco",
+    "sku": "BM-KAM",
+    "name": "Kamizelka odblaskowa",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Kamizelka z taśmami odblaskowymi klasy 2, zapinana na rzep. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN ISO 20471"
+    },
+    "priceNet": 8.23,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "kask-bialy",
+    "sku": "KSK-BI",
+    "name": "Kask ochronny z regulacją pokrętłem biały",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Kask z polietylenu HDPE z sześciopunktową więźbą i paskiem podbródkowym.",
+    "specs": {
+      "Norma": "EN 397",
+      "Kolor": "biały"
+    },
+    "priceNet": 47.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "kask-bialy-eco",
+    "sku": "BM-KSK-BI",
+    "name": "Kask ochronny z regulacją pokrętłem biały",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Kask z polietylenu HDPE z sześciopunktową więźbą i paskiem podbródkowym. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 397",
+      "Kolor": "biały"
+    },
+    "priceNet": 32.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "kask-zolty",
+    "sku": "KSK-ZO",
+    "name": "Kask ochronny z regulacją pokrętłem żółty",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Kask z polietylenu HDPE z sześciopunktową więźbą i paskiem podbródkowym.",
+    "specs": {
+      "Norma": "EN 397",
+      "Kolor": "żółty"
+    },
+    "priceNet": 48.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "maska-z-pochlaniaczami",
+    "sku": "MPA",
+    "name": "Półmaska wielokrotnego użytku z pochłaniaczami A2P3",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Półmaska z silikonu z dwoma pochłaniaczami A2P3. Chroni przed oparami rozpuszczalników organicznych i cząstkami stałymi.",
+    "specs": {
+      "Filtry": "A2P3",
+      "Norma": "EN 140"
+    },
+    "priceNet": 185.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "maska-z-pochlaniaczami-eco",
+    "sku": "BM-MPA",
+    "name": "Półmaska wielokrotnego użytku z pochłaniaczami A2P3",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Półmaska z silikonu z dwoma pochłaniaczami A2P3. Chroni przed oparami rozpuszczalników organicznych i cząstkami stałymi. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Filtry": "A2P3",
+      "Norma": "EN 140"
+    },
+    "priceNet": 125.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nakolanniki",
+    "sku": "NKL",
+    "name": "Nakolanniki żelowe",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Nakolanniki z wkładką żelową i twardą nakładką, mocowane dwoma paskami. Do prac posadzkarskich i glazurniczych.",
+    "specs": {},
+    "priceNet": 67.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "nakolanniki-eco",
+    "sku": "BM-NKL",
+    "name": "Nakolanniki żelowe",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Nakolanniki z wkładką żelową i twardą nakładką, mocowane dwoma paskami. Do prac posadzkarskich i glazurniczych. Linia ekonomiczna do prac okresowych.",
+    "specs": {},
+    "priceNet": 45.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nauszniki",
+    "sku": "NAU",
+    "name": "Nauszniki przeciwhałasowe SNR 32 dB",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Nauszniki z regulowanym pałąkiem i miękkimi poduszkami, tłumienie SNR 32 dB. Do pracy przy młotach, przecinarkach i sprężarkach.",
+    "specs": {
+      "SNR": "32 dB",
+      "Norma": "EN 352-1"
+    },
+    "priceNet": 67.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nauszniki-eco",
+    "sku": "BM-NAU",
+    "name": "Nauszniki przeciwhałasowe SNR 32 dB",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Nauszniki z regulowanym pałąkiem i miękkimi poduszkami, tłumienie SNR 32 dB. Do pracy przy młotach, przecinarkach i sprężarkach. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "SNR": "32 dB",
+      "Norma": "EN 352-1"
+    },
+    "priceNet": 45.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "okulary-ochronne",
+    "sku": "OKL",
+    "name": "Okulary ochronne z powłoką przeciwparową",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Okulary z poliwęglanu z osłonami bocznymi, odporne na uderzenia cząstek o dużej prędkości.",
+    "specs": {
+      "Norma": "EN 166 FT"
+    },
+    "priceNet": 19.01,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "okulary-ochronne-eco",
+    "sku": "BM-OKL",
+    "name": "Okulary ochronne z powłoką przeciwparową",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Okulary z poliwęglanu z osłonami bocznymi, odporne na uderzenia cząstek o dużej prędkości. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 166 FT"
+    },
+    "priceNet": 12.93,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "polmaska-ffp2",
+    "sku": "PM2",
+    "name": "Półmaska filtrująca FFP2",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Składana półmaska klasy FFP2 bez zaworu, opakowanie 20 sztuk.",
+    "specs": {
+      "Klasa": "FFP2 NR",
+      "Norma": "EN 149"
+    },
+    "priceNet": 47.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "polmaska-ffp3",
+    "sku": "PM",
+    "name": "Półmaska filtrująca FFP3 z zaworem",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Półmaska filtrująca klasy FFP3 z zaworem wydechowym. Chroni drogi oddechowe przed cząstkami stałymi, w tym krzemionką krystaliczną. Regulowany zacisk nosowy i miękka uszczelka. Opakowanie 10 sztuk.",
+    "specs": {
+      "Klasa": "FFP3 NR D",
+      "Norma": "EN 149"
+    },
+    "priceNet": 78.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "rekawice-antyprzecieciowe-10",
+    "sku": "RAP-10",
+    "name": "Rękawice odporne na przecięcie poziom F rozmiar 10",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Rękawice z włókna HPPE z powłoką nitrylową na dłoni, poziom odporności F według EN 388. Zachowują czucie przy montażu elementów o krawędziach tnących.",
+    "specs": {
+      "Norma": "EN 388 4X44F",
+      "Rozmiar": "10"
+    },
+    "priceNet": 28.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rekawice-antyprzecieciowe-9",
+    "sku": "RAP-9",
+    "name": "Rękawice odporne na przecięcie poziom F rozmiar 9",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Rękawice z włókna HPPE z powłoką nitrylową na dłoni, poziom odporności F według EN 388. Zachowują czucie przy montażu elementów o krawędziach tnących.",
+    "specs": {
+      "Norma": "EN 388 4X44F",
+      "Rozmiar": "9"
+    },
+    "priceNet": 28.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "rekawice-antyprzecieciowe-9-eco",
+    "sku": "BM-RAP-9",
+    "name": "Rękawice odporne na przecięcie poziom F rozmiar 9",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Rękawice z włókna HPPE z powłoką nitrylową na dłoni, poziom odporności F według EN 388. Zachowują czucie przy montażu elementów o krawędziach tnących. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 388 4X44F",
+      "Rozmiar": "9"
+    },
+    "priceNet": 19.71,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rekawice-chemoodporne",
+    "sku": "RCH",
+    "name": "Rękawice nitrylowe chemoodporne",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Rękawice z nitrylu o długości 33 cm do pracy z rozpuszczalnikami, olejami i środkami czyszczącymi.",
+    "specs": {
+      "Norma": "EN ISO 374-1"
+    },
+    "priceNet": 18.82,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rekawice-robocze",
+    "sku": "RRB",
+    "name": "Rękawice robocze powlekane lateksem",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Rękawice z dzianiny poliestrowej z powłoką lateksową, dobry chwyt materiałów budowlanych. Opakowanie 12 par.",
+    "specs": {
+      "Norma": "EN 388 2142X"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "rekawice-robocze-eco",
+    "sku": "BM-RRB",
+    "name": "Rękawice robocze powlekane lateksem",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Rękawice z dzianiny poliestrowej z powłoką lateksową, dobry chwyt materiałów budowlanych. Opakowanie 12 par. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 388 2142X"
+    },
+    "priceNet": 33.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "szelki",
+    "sku": "SZL",
+    "name": "Szelki bezpieczeństwa z linką",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Szelki z dwoma punktami zaczepowymi i linka z amortyzatorem 2 m. Do prac na rusztowaniach i konstrukcjach wysokich.",
+    "specs": {
+      "Norma": "EN 361, EN 355"
+    },
+    "priceNet": 303.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "szelki-eco",
+    "sku": "BM-SZL",
+    "name": "Szelki bezpieczeństwa z linką",
+    "brand": "Budmax",
+    "category": "bhp",
+    "description": "Szelki z dwoma punktami zaczepowymi i linka z amortyzatorem 2 m. Do prac na rusztowaniach i konstrukcjach wysokich. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 361, EN 355"
+    },
+    "priceNet": 206.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "zatyczki",
+    "sku": "ZAT",
+    "name": "Wkładki przeciwhałasowe piankowe",
+    "brand": "Safeguard",
+    "category": "bhp",
+    "description": "Jednorazowe wkładki z pianki poliuretanowej, SNR 37 dB, opakowanie 200 par.",
+    "specs": {
+      "SNR": "37 dB"
+    },
+    "priceNet": 57.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "akryl",
+    "sku": "AKR",
+    "name": "Akryl szpachlowy do malowania",
+    "brand": "Sealtec",
+    "category": "chemia-budowlana",
+    "description": "Masa akrylowa do wypełniania pęknięć i styków płyt z ościeżnicami, po wyschnięciu można ją malować. Kartusz 280 ml.",
+    "specs": {
+      "Pojemność": "280 ml",
+      "Kolor": "biały"
+    },
+    "priceNet": 13.69,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "fuga-antracyt",
+    "sku": "FUG-AN",
+    "name": "Fuga cementowa elastyczna antracyt 5 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Zaprawa do spoin 1–10 mm, hydrofobowa i odporna na rozwój pleśni. Opakowanie 5 kg.",
+    "specs": {
+      "Opakowanie": "5 kg",
+      "Kolor": "antracyt"
+    },
+    "priceNet": 33.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "fuga-biala",
+    "sku": "FUG-BI",
+    "name": "Fuga cementowa elastyczna biała 5 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Zaprawa do spoin 1–10 mm, hydrofobowa i odporna na rozwój pleśni. Opakowanie 5 kg.",
+    "specs": {
+      "Opakowanie": "5 kg",
+      "Kolor": "biały"
+    },
+    "priceNet": 30.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "fuga-szara",
+    "sku": "FUG-SZ",
+    "name": "Fuga cementowa elastyczna szara 5 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Zaprawa do spoin 1–10 mm, hydrofobowa i odporna na rozwój pleśni. Opakowanie 5 kg.",
+    "specs": {
+      "Opakowanie": "5 kg",
+      "Kolor": "szary"
+    },
+    "priceNet": 28.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "gladz-20kg",
+    "sku": "GLD-20",
+    "name": "Gładź gipsowa 20 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Biała masa szpachlowa do wykańczania ścian i sufitów pod malowanie. Łatwa w szlifowaniu.",
+    "specs": {
+      "Opakowanie": "20 kg"
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "gladz-5kg",
+    "sku": "GLD-5",
+    "name": "Gładź gipsowa 5 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Biała masa szpachlowa do wykańczania ścian i sufitów pod malowanie. Łatwa w szlifowaniu.",
+    "specs": {
+      "Opakowanie": "5 kg"
+    },
+    "priceNet": 18.96,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "grunt-10l",
+    "sku": "GRT-10L",
+    "name": "Grunt głęboko penetrujący 10 l",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Preparat akrylowy wzmacniający i ujednolicający chłonność podłoży mineralnych przed tynkowaniem, szpachlowaniem i malowaniem.",
+    "specs": {
+      "Opakowanie": "10 l"
+    },
+    "priceNet": 86.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "grunt-5l",
+    "sku": "GRT-5L",
+    "name": "Grunt głęboko penetrujący 5 l",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Preparat akrylowy wzmacniający i ujednolicający chłonność podłoży mineralnych przed tynkowaniem, szpachlowaniem i malowaniem.",
+    "specs": {
+      "Opakowanie": "5 l"
+    },
+    "priceNet": 48.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "hydroizolacja-12kg",
+    "sku": "HYD-12",
+    "name": "Folia w płynie 12 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Elastyczna powłoka hydroizolacyjna pod płytki w łazienkach i na balkonach. Nakładana w dwóch warstwach pędzlem lub wałkiem.",
+    "specs": {
+      "Opakowanie": "12 kg"
+    },
+    "priceNet": 192.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "hydroizolacja-4kg",
+    "sku": "HYD-4",
+    "name": "Folia w płynie 4 kg",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Elastyczna powłoka hydroizolacyjna pod płytki w łazienkach i na balkonach. Nakładana w dwóch warstwach pędzlem lub wałkiem.",
+    "specs": {
+      "Opakowanie": "4 kg"
+    },
+    "priceNet": 76.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "klej-do-plytek",
+    "sku": "KLP",
+    "name": "Klej do płytek C2TE S1",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Elastyczna zaprawa klejowa klasy C2TE S1 do gresu i płytek wielkoformatowych, wewnątrz i na zewnątrz. Nadaje się na ogrzewanie podłogowe. Worek 25 kg.",
+    "specs": {
+      "Klasa": "C2TE S1",
+      "Opakowanie": "25 kg"
+    },
+    "priceNet": 68.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kotwa-chemiczna",
+    "sku": "KCH",
+    "name": "Kotwa chemiczna winyloestrowa",
+    "brand": "Fixon",
+    "category": "chemia-budowlana",
+    "description": "Dwuskładnikowa żywica winyloestrowa do osadzania prętów gwintowanych w betonie i murze pełnym. Przenosi duże obciążenia blisko krawędzi. Kartusz 300 ml z mieszalnikiem.",
+    "specs": {
+      "Pojemność": "300 ml"
+    },
+    "priceNet": 48.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "masa-samopoziomujaca",
+    "sku": "MSP",
+    "name": "Masa samopoziomująca 2–20 mm",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Cementowa masa rozlewna o grubości warstwy od 2 do 20 mm. Tworzy płaskie podłoże pod panele, płytki i wykładziny. Ruch pieszy po 4 godzinach. Worek 25 kg.",
+    "specs": {
+      "Opakowanie": "25 kg",
+      "Grubość warstwy": "2–20 mm"
+    },
+    "priceNet": 56.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "penetrant",
+    "sku": "PEN",
+    "name": "Penetrant luzujący z MoS2",
+    "brand": "Fixon",
+    "category": "chemia-budowlana",
+    "description": "Preparat penetrujący z dwusiarczkiem molibdenu. Wnika w gwinty i luzuje zapieczone połączenia, wypiera wilgoć i chroni przed korozją. Aerozol 400 ml z rurką.",
+    "specs": {
+      "Pojemność": "400 ml"
+    },
+    "priceNet": 28.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pianka-montazowa",
+    "sku": "PNM",
+    "name": "Pianka poliuretanowa niskoprężna",
+    "brand": "Sealtec",
+    "category": "chemia-budowlana",
+    "description": "Niskoprężna pianka pistoletowa do osadzania ościeżnic, parapetów i stolarki. Wypełnia pustki i izoluje termicznie oraz akustycznie. Nie odkształca ram przy rozprężaniu.",
+    "specs": {
+      "Pojemność": "750 ml",
+      "Wydajność": "do 45 l"
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "silikon-sanitarny-bezbarwny",
+    "sku": "SIL-BB",
+    "name": "Silikon sanitarny bezbarwny 280 ml",
+    "brand": "Sealtec",
+    "category": "chemia-budowlana",
+    "description": "Silikon octanowy z dodatkiem fungicydu do łazienek i kuchni. Kartusz 280 ml.",
+    "specs": {
+      "Pojemność": "280 ml",
+      "Kolor": "bezbarwny"
+    },
+    "priceNet": 23.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "silikon-sanitarny-bialy",
+    "sku": "SIL-BI",
+    "name": "Silikon sanitarny biały 280 ml",
+    "brand": "Sealtec",
+    "category": "chemia-budowlana",
+    "description": "Silikon octanowy z dodatkiem fungicydu do łazienek i kuchni. Kartusz 280 ml.",
+    "specs": {
+      "Pojemność": "280 ml",
+      "Kolor": "biały"
+    },
+    "priceNet": 22.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "tasma-rozprezna",
+    "sku": "TRP",
+    "name": "Taśma rozprężna paroprzepuszczalna",
+    "brand": "Sealtec",
+    "category": "chemia-budowlana",
+    "description": "Taśma z impregnowanej pianki, rozpręża się po montażu w szczelinie 3–7 mm. Chroni styk ramy z murem przed wiatrem i wodą opadową. Rolka 8 m.",
+    "specs": {
+      "Szczelina": "3–7 mm",
+      "Długość": "8 m"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "tasma-uszczelniajaca",
+    "sku": "TUS",
+    "name": "Taśma uszczelniająca narożna",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Taśma z włókniny i elastomeru wtapiana w powłokę hydroizolacyjną w narożach i dylatacjach.",
+    "specs": {
+      "Szerokość": "120 mm"
+    },
+    "priceNet": 6.96,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "zaprawa-murarska",
+    "sku": "ZMR",
+    "name": "Zaprawa murarska M10",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Cementowo-wapienna zaprawa do murowania z cegły, pustaków i bloczków. Worek 25 kg.",
+    "specs": {
+      "Klasa": "M10",
+      "Opakowanie": "25 kg"
+    },
+    "priceNet": 23.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "zmywacz-epoksyd",
+    "sku": "ZME",
+    "name": "Zmywacz do fug epoksydowych",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Koncentrat do usuwania nalotów żywicy epoksydowej z powierzchni płytek po fugowaniu. Butelka 1 l.",
+    "specs": {
+      "Pojemność": "1 l"
+    },
+    "priceNet": 43.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "zywica-epoksydowa",
+    "sku": "ZEP",
+    "name": "Żywica epoksydowa posadzkowa",
+    "brand": "Betomix",
+    "category": "chemia-budowlana",
+    "description": "Dwuskładnikowa żywica do wykonywania posadzek przemysłowych w halach i garażach. Odporna na ścieranie i oleje. Zestaw 10 kg.",
+    "specs": {
+      "Opakowanie": "10 kg",
+      "Kolor": "szary RAL 7035"
+    },
+    "priceNet": 447.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "bruzdownica",
+    "sku": "BRZ",
+    "name": "Bruzdownica dwutarczowa",
+    "brand": "Granit Pro",
+    "category": "elektronarzedzia",
+    "description": "Bruzdownica z dwiema tarczami diamentowymi 150 mm do wykonywania kanałów pod instalacje w cegle, betonie i bloczkach. Regulowana szerokość i głębokość rowka. Przyłącze odkurzacza.",
+    "specs": {
+      "Moc": "1700 W",
+      "Głębokość": "do 45 mm"
+    },
+    "priceNet": 1214.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "bruzdownica-eco",
+    "sku": "BM-BRZ",
+    "name": "Bruzdownica dwutarczowa",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Bruzdownica z dwiema tarczami diamentowymi 150 mm do wykonywania kanałów pod instalacje w cegle, betonie i bloczkach. Regulowana szerokość i głębokość rowka. Przyłącze odkurzacza. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "1700 W",
+      "Głębokość": "do 45 mm"
+    },
+    "priceNet": 825.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mieszadlo",
+    "sku": "MSZ",
+    "name": "Mieszarka ręczna do zapraw",
+    "brand": "Granit Pro",
+    "category": "elektronarzedzia",
+    "description": "Mieszarka z dwubiegową przekładnią i mieszadłem spiralnym M14. Do przygotowania zapraw, klejów do płytek, tynków i mas szpachlowych w pojemnikach do 90 litrów. Uchwyt oburęczny i łagodny rozruch.",
+    "specs": {
+      "Moc": "1600 W",
+      "Mieszadło": "140 mm, M14"
+    },
+    "priceNet": 567.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mieszadlo-eco",
+    "sku": "BM-MSZ",
+    "name": "Mieszarka ręczna do zapraw",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Mieszarka z dwubiegową przekładnią i mieszadłem spiralnym M14. Do przygotowania zapraw, klejów do płytek, tynków i mas szpachlowych w pojemnikach do 90 litrów. Uchwyt oburęczny i łagodny rozruch. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "1600 W",
+      "Mieszadło": "140 mm, M14"
+    },
+    "priceNet": 385.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "mlot-wyburzeniowy",
+    "sku": "MWB",
+    "name": "Młot wyburzeniowy SDS-max",
+    "brand": "Kord",
+    "category": "elektronarzedzia",
+    "description": "Młot do skuwania i rozbiórki z uchwytem SDS-max oraz systemem tłumienia drgań. Energia udaru 20 J pozwala skuwać tynki, posadzki i fragmenty murów. W zestawie dłuto szpicowe i płaskie.",
+    "specs": {
+      "Moc": "1500 W",
+      "Energia udaru": "20 J",
+      "Masa": "11 kg"
+    },
+    "priceNet": 1985.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "mlotowiertarka-1000",
+    "sku": "MWT-1000",
+    "name": "Młotowiertarka SDS-plus 1000 W 3,2 J",
+    "brand": "Kord",
+    "category": "elektronarzedzia",
+    "description": "Młotowiertarka z uchwytem SDS-plus i trzema trybami pracy: wiercenie, wiercenie z udarem i dłutowanie. Pneumatyczny mechanizm udaru o energii pojedynczego uderzenia do 3 J. Sprzęgło przeciążeniowe chroni przed odbiciem przy zakleszczeniu wiertła.",
+    "specs": {
+      "Uchwyt": "SDS-plus",
+      "Moc": "1000 W",
+      "Energia udaru": "3,2 J"
+    },
+    "priceNet": 774.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mlotowiertarka-1000-eco",
+    "sku": "BM-MWT-1000",
+    "name": "Młotowiertarka SDS-plus 1000 W 3,2 J",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Młotowiertarka z uchwytem SDS-plus i trzema trybami pracy: wiercenie, wiercenie z udarem i dłutowanie. Pneumatyczny mechanizm udaru o energii pojedynczego uderzenia do 3 J. Sprzęgło przeciążeniowe chroni przed odbiciem przy zakleszczeniu wiertła. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Uchwyt": "SDS-plus",
+      "Moc": "1000 W",
+      "Energia udaru": "3,2 J"
+    },
+    "priceNet": 526.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mlotowiertarka-800",
+    "sku": "MWT-800",
+    "name": "Młotowiertarka SDS-plus 800 W 2,7 J",
+    "brand": "Kord",
+    "category": "elektronarzedzia",
+    "description": "Młotowiertarka z uchwytem SDS-plus i trzema trybami pracy: wiercenie, wiercenie z udarem i dłutowanie. Pneumatyczny mechanizm udaru o energii pojedynczego uderzenia do 3 J. Sprzęgło przeciążeniowe chroni przed odbiciem przy zakleszczeniu wiertła.",
+    "specs": {
+      "Uchwyt": "SDS-plus",
+      "Moc": "800 W",
+      "Energia udaru": "2,7 J"
+    },
+    "priceNet": 594.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mlotowiertarka-800-eco",
+    "sku": "BM-MWT-800",
+    "name": "Młotowiertarka SDS-plus 800 W 2,7 J",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Młotowiertarka z uchwytem SDS-plus i trzema trybami pracy: wiercenie, wiercenie z udarem i dłutowanie. Pneumatyczny mechanizm udaru o energii pojedynczego uderzenia do 3 J. Sprzęgło przeciążeniowe chroni przed odbiciem przy zakleszczeniu wiertła. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Uchwyt": "SDS-plus",
+      "Moc": "800 W",
+      "Energia udaru": "2,7 J"
+    },
+    "priceNet": 404.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "odkurzacz-przemyslowy-l-30",
+    "sku": "ODP-L30",
+    "name": "Odkurzacz przemysłowy klasy L 30 l",
+    "brand": "Nordbau",
+    "category": "elektronarzedzia",
+    "description": "Odkurzacz do pracy na mokro i sucho z automatycznym otrzepywaniem filtra. Gniazdo z automatycznym włączaniem przy podłączeniu elektronarzędzia. Wąż antystatyczny 4 m.",
+    "specs": {
+      "Moc": "1400 W",
+      "Klasa": "L",
+      "Zbiornik": "30 l"
+    },
+    "priceNet": 981.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "odkurzacz-przemyslowy-l-30-eco",
+    "sku": "BM-ODP-L30",
+    "name": "Odkurzacz przemysłowy klasy L 30 l",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Odkurzacz do pracy na mokro i sucho z automatycznym otrzepywaniem filtra. Gniazdo z automatycznym włączaniem przy podłączeniu elektronarzędzia. Wąż antystatyczny 4 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "1400 W",
+      "Klasa": "L",
+      "Zbiornik": "30 l"
+    },
+    "priceNet": 667.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "odkurzacz-przemyslowy-m-35",
+    "sku": "ODP-M35",
+    "name": "Odkurzacz przemysłowy klasy M 35 l do pyłów mineralnych",
+    "brand": "Nordbau",
+    "category": "elektronarzedzia",
+    "description": "Odkurzacz do pracy na mokro i sucho z automatycznym otrzepywaniem filtra. Gniazdo z automatycznym włączaniem przy podłączeniu elektronarzędzia. Wąż antystatyczny 4 m.",
+    "specs": {
+      "Moc": "1400 W",
+      "Klasa": "M",
+      "Zbiornik": "35 l"
+    },
+    "priceNet": 1706.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "opalarka",
+    "sku": "OPL",
+    "name": "Opalarka elektryczna 2000 W",
+    "brand": "Kord",
+    "category": "elektronarzedzia",
+    "description": "Opalarka z regulacją temperatury od 50 do 600 stopni Celsjusza i dwustopniowym przepływem powietrza. Służy do zmiękczania powłok lakierniczych przed zdjęciem ich skrobakiem, obkurczania rurek termokurczliwych i formowania tworzyw. W komplecie cztery dysze.",
+    "specs": {
+      "Moc": "2000 W",
+      "Temperatura": "50–600 °C"
+    },
+    "priceNet": 244.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "opalarka-eco",
+    "sku": "BM-OPL",
+    "name": "Opalarka elektryczna 2000 W",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Opalarka z regulacją temperatury od 50 do 600 stopni Celsjusza i dwustopniowym przepływem powietrza. Służy do zmiękczania powłok lakierniczych przed zdjęciem ich skrobakiem, obkurczania rurek termokurczliwych i formowania tworzyw. W komplecie cztery dysze. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "2000 W",
+      "Temperatura": "50–600 °C"
+    },
+    "priceNet": 166.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pila-tarczowa",
+    "sku": "PTR",
+    "name": "Pilarka tarczowa ręczna",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Ręczna pilarka tarczowa z regulacją głębokości i pochylenia cięcia do 45 stopni. Prowadnica równoległa i króciec odciągu. Przeznaczona do drewna, płyt OSB i sklejki.",
+    "specs": {
+      "Moc": "1400 W",
+      "Średnica tarczy": "190 mm",
+      "Głębokość cięcia": "66 mm"
+    },
+    "priceNet": 494.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "pila-tarczowa-eco",
+    "sku": "BM-PTR",
+    "name": "Pilarka tarczowa ręczna",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Ręczna pilarka tarczowa z regulacją głębokości i pochylenia cięcia do 45 stopni. Prowadnica równoległa i króciec odciągu. Przeznaczona do drewna, płyt OSB i sklejki. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "1400 W",
+      "Średnica tarczy": "190 mm",
+      "Głębokość cięcia": "66 mm"
+    },
+    "priceNet": 336.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-betonu-125",
+    "sku": "SZB-125",
+    "name": "Szlifierka do betonu 125 mm z tarczą PCD",
+    "brand": "Granit Pro",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka do betonu z osłoną odciągu i przyłączem do odkurzacza przemysłowego. Współpracuje z tarczami garnkowymi PCD oraz diamentowymi. Pozwala zdzierać resztki zapraw, mas samopoziomujących i powłok epoksydowych z podłoża betonowego. Łagodny rozruch i stała prędkość pod obciążeniem.",
+    "specs": {
+      "Moc": "1500 W",
+      "Obroty": "9000 obr/min",
+      "Średnica tarczy": "125 mm"
+    },
+    "priceNet": 1289.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-betonu-180",
+    "sku": "SZB-180",
+    "name": "Szlifierka do betonu 180 mm z tarczą PCD",
+    "brand": "Granit Pro",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka do betonu z osłoną odciągu i przyłączem do odkurzacza przemysłowego. Współpracuje z tarczami garnkowymi PCD oraz diamentowymi. Pozwala zdzierać resztki zapraw, mas samopoziomujących i powłok epoksydowych z podłoża betonowego. Łagodny rozruch i stała prędkość pod obciążeniem.",
+    "specs": {
+      "Moc": "2000 W",
+      "Obroty": "9000 obr/min",
+      "Średnica tarczy": "180 mm"
+    },
+    "priceNet": 1868.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-katowa-125-1400",
+    "sku": "SZK-125-1400",
+    "name": "Szlifierka kątowa 125 mm 1400 W z regulacją obrotów",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka kątowa z blokadą wrzeciona i regulowaną osłoną tarczy. Przeznaczona do cięcia i szlifowania stali oraz kamienia. Dodatkowy uchwyt boczny montowany w trzech pozycjach.",
+    "specs": {
+      "Gwint wrzeciona": "M14",
+      "Średnica tarczy": "125 mm",
+      "Moc": "1400 W"
+    },
+    "priceNet": 450.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-katowa-125-900",
+    "sku": "SZK-125-900",
+    "name": "Szlifierka kątowa 125 mm 900 W",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka kątowa z blokadą wrzeciona i regulowaną osłoną tarczy. Przeznaczona do cięcia i szlifowania stali oraz kamienia. Dodatkowy uchwyt boczny montowany w trzech pozycjach.",
+    "specs": {
+      "Gwint wrzeciona": "M14",
+      "Średnica tarczy": "125 mm",
+      "Moc": "900 W"
+    },
+    "priceNet": 285.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-katowa-125-900-eco",
+    "sku": "BM-SZK-125-900",
+    "name": "Szlifierka kątowa 125 mm 900 W",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka kątowa z blokadą wrzeciona i regulowaną osłoną tarczy. Przeznaczona do cięcia i szlifowania stali oraz kamienia. Dodatkowy uchwyt boczny montowany w trzech pozycjach. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gwint wrzeciona": "M14",
+      "Średnica tarczy": "125 mm",
+      "Moc": "900 W"
+    },
+    "priceNet": 193.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-katowa-125-akku",
+    "sku": "SZK-125-18V",
+    "name": "Szlifierka kątowa 125 mm akumulatorowa 18 V",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka kątowa z blokadą wrzeciona i regulowaną osłoną tarczy. Przeznaczona do cięcia i szlifowania stali oraz kamienia. Dodatkowy uchwyt boczny montowany w trzech pozycjach.",
+    "specs": {
+      "Gwint wrzeciona": "M14",
+      "Średnica tarczy": "125 mm",
+      "Zasilanie": "18 V Li-Ion"
+    },
+    "priceNet": 813.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-katowa-230-2400",
+    "sku": "SZK-230-2400",
+    "name": "Szlifierka kątowa 230 mm 2400 W",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka kątowa z blokadą wrzeciona i regulowaną osłoną tarczy. Przeznaczona do cięcia i szlifowania stali oraz kamienia. Dodatkowy uchwyt boczny montowany w trzech pozycjach.",
+    "specs": {
+      "Gwint wrzeciona": "M14",
+      "Średnica tarczy": "230 mm",
+      "Moc": "2400 W"
+    },
+    "priceNet": 654.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-oscylacyjna",
+    "sku": "SZO",
+    "name": "Szlifierka oscylacyjna",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka z płytą 93 × 185 mm na papier mocowany na rzep. Wykańcza powierzchnie drewniane i szpachlowane przed malowaniem. Przyłącze odsysania pyłu.",
+    "specs": {
+      "Moc": "300 W",
+      "Oscylacje": "22 000 /min"
+    },
+    "priceNet": 293.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-oscylacyjna-eco",
+    "sku": "BM-SZO",
+    "name": "Szlifierka oscylacyjna",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka z płytą 93 × 185 mm na papier mocowany na rzep. Wykańcza powierzchnie drewniane i szpachlowane przed malowaniem. Przyłącze odsysania pyłu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "300 W",
+      "Oscylacje": "22 000 /min"
+    },
+    "priceNet": 199.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-zyrafa",
+    "sku": "SZZ",
+    "name": "Szlifierka do gładzi typu żyrafa",
+    "brand": "Granit Pro",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka na wysięgniku teleskopowym do obróbki gładzi gipsowych na sufitach i wysokich ścianach. Talerz 225 mm z oświetleniem LED. Wymaga podłączenia odkurzacza.",
+    "specs": {
+      "Moc": "710 W",
+      "Długość": "1,6–2,1 m"
+    },
+    "priceNet": 1397.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szlifierka-zyrafa-eco",
+    "sku": "BM-SZZ",
+    "name": "Szlifierka do gładzi typu żyrafa",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Szlifierka na wysięgniku teleskopowym do obróbki gładzi gipsowych na sufitach i wysokich ścianach. Talerz 225 mm z oświetleniem LED. Wymaga podłączenia odkurzacza. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "710 W",
+      "Długość": "1,6–2,1 m"
+    },
+    "priceNet": 950.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "ukosnica",
+    "sku": "UKS",
+    "name": "Ukośnica z posuwem",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Ukośnica z posuwem promieniowym do cięć poprzecznych, skośnych i złożonych w drewnie oraz panelach. Obrotowy stół z blokadą na typowych kątach 0, 15, 22,5, 30 i 45 stopni. Wskaźnik laserowy linii cięcia i worek na wióry.",
+    "specs": {
+      "Średnica tarczy": "254 mm",
+      "Moc": "1800 W",
+      "Szerokość cięcia": "305 mm"
+    },
+    "priceNet": 1507.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "ukosnica-eco",
+    "sku": "BM-UKS",
+    "name": "Ukośnica z posuwem",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Ukośnica z posuwem promieniowym do cięć poprzecznych, skośnych i złożonych w drewnie oraz panelach. Obrotowy stół z blokadą na typowych kątach 0, 15, 22,5, 30 i 45 stopni. Wskaźnik laserowy linii cięcia i worek na wióry. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica tarczy": "254 mm",
+      "Moc": "1800 W",
+      "Szerokość cięcia": "305 mm"
+    },
+    "priceNet": 1024.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wkretarka-12v",
+    "sku": "WKR-12V",
+    "name": "Wiertarko-wkrętarka akumulatorowa 12 V 2 akumulatory 2 Ah",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Wiertarko-wkrętarka z silnikiem bezszczotkowym i dwubiegową przekładnią. Uchwyt samozaciskowy 13 mm, 21 stopni regulacji momentu. Dostarczana w walizce z ładowarką.",
+    "specs": {
+      "Uchwyt": "13 mm",
+      "Napięcie": "12 V",
+      "Moment maks.": "35 Nm"
+    },
+    "priceNet": 460.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "wkretarka-12v-eco",
+    "sku": "BM-WKR-12V",
+    "name": "Wiertarko-wkrętarka akumulatorowa 12 V 2 akumulatory 2 Ah",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Wiertarko-wkrętarka z silnikiem bezszczotkowym i dwubiegową przekładnią. Uchwyt samozaciskowy 13 mm, 21 stopni regulacji momentu. Dostarczana w walizce z ładowarką. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Uchwyt": "13 mm",
+      "Napięcie": "12 V",
+      "Moment maks.": "35 Nm"
+    },
+    "priceNet": 312.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wkretarka-18v",
+    "sku": "WKR-18V",
+    "name": "Wiertarko-wkrętarka akumulatorowa 18 V 2 akumulatory 4 Ah",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Wiertarko-wkrętarka z silnikiem bezszczotkowym i dwubiegową przekładnią. Uchwyt samozaciskowy 13 mm, 21 stopni regulacji momentu. Dostarczana w walizce z ładowarką.",
+    "specs": {
+      "Uchwyt": "13 mm",
+      "Napięcie": "18 V",
+      "Moment maks.": "60 Nm"
+    },
+    "priceNet": 784.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wkretarka-18v-udar",
+    "sku": "WKR-18V-U",
+    "name": "Wiertarko-wkrętarka akumulatorowa udarowa 18 V 2 akumulatory 5 Ah",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Wiertarko-wkrętarka z silnikiem bezszczotkowym i dwubiegową przekładnią. Uchwyt samozaciskowy 13 mm, 21 stopni regulacji momentu. Dostarczana w walizce z ładowarką.",
+    "specs": {
+      "Uchwyt": "13 mm",
+      "Napięcie": "18 V",
+      "Moment maks.": "85 Nm",
+      "Udar": "tak"
+    },
+    "priceNet": 984.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wkretarka-18v-udar-eco",
+    "sku": "BM-WKR-18V-U",
+    "name": "Wiertarko-wkrętarka akumulatorowa udarowa 18 V 2 akumulatory 5 Ah",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Wiertarko-wkrętarka z silnikiem bezszczotkowym i dwubiegową przekładnią. Uchwyt samozaciskowy 13 mm, 21 stopni regulacji momentu. Dostarczana w walizce z ładowarką. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Uchwyt": "13 mm",
+      "Napięcie": "18 V",
+      "Moment maks.": "85 Nm",
+      "Udar": "tak"
+    },
+    "priceNet": 669.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wyrzynarka",
+    "sku": "WYR",
+    "name": "Wyrzynarka z podcinaniem",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Wyrzynarka z czterostopniowym ruchem wahadłowym i beznarzędziową wymianą brzeszczotu. Tnie łuki i kształty w drewnie, tworzywach i cienkich blachach. Stopa pochylana do 45 stopni.",
+    "specs": {
+      "Moc": "750 W",
+      "Głębokość cięcia w drewnie": "110 mm"
+    },
+    "priceNet": 368.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zgrzewarka-pp",
+    "sku": "ZGR",
+    "name": "Zgrzewarka do rur PP",
+    "brand": "Hydrotec",
+    "category": "elektronarzedzia",
+    "description": "Zgrzewarka polifuzyjna do rur i kształtek z polipropylenu. Kompletna z nasadkami 20–63 mm i stojakiem. Regulowany termostat utrzymuje temperaturę 260 stopni.",
+    "specs": {
+      "Moc": "1500 W",
+      "Nasadki": "20, 25, 32, 40, 50, 63 mm"
+    },
+    "priceNet": 376.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "kanal-kablowy-25x16",
+    "sku": "KAN-25x16",
+    "name": "Kanał instalacyjny PVC samoprzylepny 25 × 16 mm",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Listwa z tworzywa z klapką zatrzaskową i taśmą klejącą do natynkowego prowadzenia instalacji. Odcinki 2 m.",
+    "specs": {
+      "Kolor": "biały",
+      "Wymiar": "25 × 16 mm"
+    },
+    "priceNet": 4.99,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "kanal-kablowy-25x16-eco",
+    "sku": "BM-KAN-25x16",
+    "name": "Kanał instalacyjny PVC samoprzylepny 25 × 16 mm",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Listwa z tworzywa z klapką zatrzaskową i taśmą klejącą do natynkowego prowadzenia instalacji. Odcinki 2 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Kolor": "biały",
+      "Wymiar": "25 × 16 mm"
+    },
+    "priceNet": 3.39,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "kanal-kablowy-40x25",
+    "sku": "KAN-40x25",
+    "name": "Kanał instalacyjny PVC samoprzylepny 40 × 25 mm",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Listwa z tworzywa z klapką zatrzaskową i taśmą klejącą do natynkowego prowadzenia instalacji. Odcinki 2 m.",
+    "specs": {
+      "Kolor": "biały",
+      "Wymiar": "40 × 25 mm"
+    },
+    "priceNet": 9.12,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "kanal-kablowy-40x25-eco",
+    "sku": "BM-KAN-40x25",
+    "name": "Kanał instalacyjny PVC samoprzylepny 40 × 25 mm",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Listwa z tworzywa z klapką zatrzaskową i taśmą klejącą do natynkowego prowadzenia instalacji. Odcinki 2 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Kolor": "biały",
+      "Wymiar": "40 × 25 mm"
+    },
+    "priceNet": 6.2,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "latarka-czolowa",
+    "sku": "LCZ",
+    "name": "Latarka czołowa akumulatorowa",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Latarka zakładana na głowę lub kask, 400 lm, ładowanie USB-C, czujnik ruchu.",
+    "specs": {
+      "Strumień": "400 lm"
+    },
+    "priceNet": 77.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "latarka-czolowa-eco",
+    "sku": "BM-LCZ",
+    "name": "Latarka czołowa akumulatorowa",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Latarka zakładana na głowę lub kask, 400 lm, ładowanie USB-C, czujnik ruchu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Strumień": "400 lm"
+    },
+    "priceNet": 52.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "naswietlacz-2x50",
+    "sku": "NSW-2X50",
+    "name": "Naświetlacz LED na statywie 2 × 50 W 9000 lm",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Naświetlacz LED o barwie neutralnej 4500 K, obudowa aluminiowa IP65, składany statyw do 1,8 m.",
+    "specs": {
+      "Barwa": "4500 K",
+      "Stopień": "IP65",
+      "Moc": "2 × 50 W",
+      "Strumień": "9000 lm"
+    },
+    "priceNet": 341.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "naswietlacz-2x50-eco",
+    "sku": "BM-NSW-2X50",
+    "name": "Naświetlacz LED na statywie 2 × 50 W 9000 lm",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Naświetlacz LED o barwie neutralnej 4500 K, obudowa aluminiowa IP65, składany statyw do 1,8 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Barwa": "4500 K",
+      "Stopień": "IP65",
+      "Moc": "2 × 50 W",
+      "Strumień": "9000 lm"
+    },
+    "priceNet": 232.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "naswietlacz-30",
+    "sku": "NSW-30",
+    "name": "Naświetlacz LED na statywie 30 W 3000 lm",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Naświetlacz LED o barwie neutralnej 4500 K, obudowa aluminiowa IP65, składany statyw do 1,8 m.",
+    "specs": {
+      "Barwa": "4500 K",
+      "Stopień": "IP65",
+      "Moc": "30 W",
+      "Strumień": "3000 lm"
+    },
+    "priceNet": 161.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "naswietlacz-30-eco",
+    "sku": "BM-NSW-30",
+    "name": "Naświetlacz LED na statywie 30 W 3000 lm",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Naświetlacz LED o barwie neutralnej 4500 K, obudowa aluminiowa IP65, składany statyw do 1,8 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Barwa": "4500 K",
+      "Stopień": "IP65",
+      "Moc": "30 W",
+      "Strumień": "3000 lm"
+    },
+    "priceNet": 109.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "peszel-16",
+    "sku": "PSZ-16",
+    "name": "Rura karbowana z pilotem fi 16 mm",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Giętka rura osłonowa z PVC do instalacji podtynkowych i w wylewkach, z pilotem ułatwiającym wciąganie. Krąg 50 m.",
+    "specs": {
+      "Długość": "50 m",
+      "Średnica": "16 mm"
+    },
+    "priceNet": 37.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "peszel-16-eco",
+    "sku": "BM-PSZ-16",
+    "name": "Rura karbowana z pilotem fi 16 mm",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Giętka rura osłonowa z PVC do instalacji podtynkowych i w wylewkach, z pilotem ułatwiającym wciąganie. Krąg 50 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Długość": "50 m",
+      "Średnica": "16 mm"
+    },
+    "priceNet": 25.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "peszel-20",
+    "sku": "PSZ-20",
+    "name": "Rura karbowana z pilotem fi 20 mm",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Giętka rura osłonowa z PVC do instalacji podtynkowych i w wylewkach, z pilotem ułatwiającym wciąganie. Krąg 50 m.",
+    "specs": {
+      "Długość": "50 m",
+      "Średnica": "20 mm"
+    },
+    "priceNet": 48.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "peszel-20-eco",
+    "sku": "BM-PSZ-20",
+    "name": "Rura karbowana z pilotem fi 20 mm",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Giętka rura osłonowa z PVC do instalacji podtynkowych i w wylewkach, z pilotem ułatwiającym wciąganie. Krąg 50 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Długość": "50 m",
+      "Średnica": "20 mm"
+    },
+    "priceNet": 32.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "przedluzacz-25",
+    "sku": "PRZ-25",
+    "name": "Przedłużacz bębnowy budowlany 25 m",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Przedłużacz na bębnie z przewodem w gumie H07RN-F i zabezpieczeniem termicznym, cztery gniazda z klapkami IP44.",
+    "specs": {
+      "Przewód": "3 × 2,5 mm²",
+      "Długość": "25 m"
+    },
+    "priceNet": 184.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "przedluzacz-50",
+    "sku": "PRZ-50",
+    "name": "Przedłużacz bębnowy budowlany 50 m",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Przedłużacz na bębnie z przewodem w gumie H07RN-F i zabezpieczeniem termicznym, cztery gniazda z klapkami IP44.",
+    "specs": {
+      "Przewód": "3 × 2,5 mm²",
+      "Długość": "50 m"
+    },
+    "priceNet": 327.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "przewod-ydy-3x1-5",
+    "sku": "YDY-3x1.5",
+    "name": "Przewód instalacyjny YDYp 450/750 V 3 × 1,5 mm²",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Przewód miedziany płaski w izolacji PVC do układania pod tynkiem i na tynku.",
+    "specs": {
+      "Przekrój": "3 × 1,5 mm²"
+    },
+    "priceNet": 4.1,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "przewod-ydy-3x1-5-eco",
+    "sku": "BM-YDY-3x1.5",
+    "name": "Przewód instalacyjny YDYp 450/750 V 3 × 1,5 mm²",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Przewód miedziany płaski w izolacji PVC do układania pod tynkiem i na tynku. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Przekrój": "3 × 1,5 mm²"
+    },
+    "priceNet": 2.79,
+    "stock": "unavailable",
+    "unit": "m"
+  },
+  {
+    "id": "przewod-ydy-3x2-5",
+    "sku": "YDY-3x2.5",
+    "name": "Przewód instalacyjny YDYp 450/750 V 3 × 2,5 mm²",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Przewód miedziany płaski w izolacji PVC do układania pod tynkiem i na tynku.",
+    "specs": {
+      "Przekrój": "3 × 2,5 mm²"
+    },
+    "priceNet": 5.86,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "przewod-ydy-3x2-5-eco",
+    "sku": "BM-YDY-3x2.5",
+    "name": "Przewód instalacyjny YDYp 450/750 V 3 × 2,5 mm²",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Przewód miedziany płaski w izolacji PVC do układania pod tynkiem i na tynku. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Przekrój": "3 × 2,5 mm²"
+    },
+    "priceNet": 3.98,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "przewod-ydy-5x2-5",
+    "sku": "YDY-5x2.5",
+    "name": "Przewód instalacyjny YDYp 450/750 V 5 × 2,5 mm²",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Przewód miedziany płaski w izolacji PVC do układania pod tynkiem i na tynku.",
+    "specs": {
+      "Przekrój": "5 × 2,5 mm²"
+    },
+    "priceNet": 10.2,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "przewod-ydy-5x2-5-eco",
+    "sku": "BM-YDY-5x2.5",
+    "name": "Przewód instalacyjny YDYp 450/750 V 5 × 2,5 mm²",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Przewód miedziany płaski w izolacji PVC do układania pod tynkiem i na tynku. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Przekrój": "5 × 2,5 mm²"
+    },
+    "priceNet": 6.94,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "puszka-gk",
+    "sku": "PUS-GK",
+    "name": "Puszka podtynkowa fi 60 do płyt g-k, 20 szt.",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Puszka instalacyjna do montażu osprzętu w murze, opakowanie 20 sztuk.",
+    "specs": {
+      "Typ": "do płyt g-k"
+    },
+    "priceNet": 28.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "puszka-mur",
+    "sku": "PUS-M",
+    "name": "Puszka podtynkowa fi 60 do muru, 20 szt.",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Puszka instalacyjna do montażu osprzętu w murze, opakowanie 20 sztuk.",
+    "specs": {
+      "Typ": "do muru"
+    },
+    "priceNet": 19.48,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "puszka-mur-eco",
+    "sku": "BM-PUS-M",
+    "name": "Puszka podtynkowa fi 60 do muru, 20 szt.",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Puszka instalacyjna do montażu osprzętu w murze, opakowanie 20 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Typ": "do muru"
+    },
+    "priceNet": 13.25,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "rozdzielnica-12",
+    "sku": "RDZ-12",
+    "name": "Rozdzielnica natynkowa IP65 12 modułów",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Obudowa z szyną TH35, drzwiczkami przezroczystymi i listwami N/PE.",
+    "specs": {
+      "Stopień": "IP65",
+      "Moduły": "12"
+    },
+    "priceNet": 152.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "rozdzielnica-24",
+    "sku": "RDZ-24",
+    "name": "Rozdzielnica natynkowa IP65 24 moduły",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Obudowa z szyną TH35, drzwiczkami przezroczystymi i listwami N/PE.",
+    "specs": {
+      "Stopień": "IP65",
+      "Moduły": "24"
+    },
+    "priceNet": 238.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rozdzielnica-24-eco",
+    "sku": "BM-RDZ-24",
+    "name": "Rozdzielnica natynkowa IP65 24 moduły",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Obudowa z szyną TH35, drzwiczkami przezroczystymi i listwami N/PE. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Stopień": "IP65",
+      "Moduły": "24"
+    },
+    "priceNet": 162.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szybkozlaczki-2",
+    "sku": "SZL-W-2",
+    "name": "Szybkozłączki z dźwignią 2-torowe, 50 szt.",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Złączki do łączenia przewodów miedzianych jedno- i wielodrutowych bez narzędzi, opakowanie 50 sztuk.",
+    "specs": {
+      "Zakres": "0,2–4 mm²",
+      "Tory": "2"
+    },
+    "priceNet": 38.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "szybkozlaczki-3",
+    "sku": "SZL-W-3",
+    "name": "Szybkozłączki z dźwignią 3-torowe, 50 szt.",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Złączki do łączenia przewodów miedzianych jedno- i wielodrutowych bez narzędzi, opakowanie 50 sztuk.",
+    "specs": {
+      "Zakres": "0,2–4 mm²",
+      "Tory": "3"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "szybkozlaczki-3-eco",
+    "sku": "BM-SZL-W-3",
+    "name": "Szybkozłączki z dźwignią 3-torowe, 50 szt.",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Złączki do łączenia przewodów miedzianych jedno- i wielodrutowych bez narzędzi, opakowanie 50 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zakres": "0,2–4 mm²",
+      "Tory": "3"
+    },
+    "priceNet": 33.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "szybkozlaczki-5",
+    "sku": "SZL-W-5",
+    "name": "Szybkozłączki z dźwignią 5-torowe, 25 szt.",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Złączki do łączenia przewodów miedzianych jedno- i wielodrutowych bez narzędzi, opakowanie 50 sztuk.",
+    "specs": {
+      "Zakres": "0,2–4 mm²",
+      "Tory": "5"
+    },
+    "priceNet": 43.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "szybkozlaczki-5-eco",
+    "sku": "BM-SZL-W-5",
+    "name": "Szybkozłączki z dźwignią 5-torowe, 25 szt.",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Złączki do łączenia przewodów miedzianych jedno- i wielodrutowych bez narzędzi, opakowanie 50 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zakres": "0,2–4 mm²",
+      "Tory": "5"
+    },
+    "priceNet": 29.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "tasma-izolacyjna",
+    "sku": "TIZ",
+    "name": "Taśma izolacyjna PVC",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Taśma izolacyjna 19 mm × 20 m, opakowanie 10 rolek w kolorach.",
+    "specs": {
+      "Wymiar": "19 mm × 20 m"
+    },
+    "priceNet": 19.23,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "wylacznik-nadpradowy-b10",
+    "sku": "MCB-B10",
+    "name": "Wyłącznik nadprądowy B B10 1P",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Wyłącznik instalacyjny z charakterystyką B, zdolność zwarciowa 6 kA.",
+    "specs": {
+      "Zdolność zwarciowa": "6 kA",
+      "Prąd": "10 A"
+    },
+    "priceNet": 18.58,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-nadpradowy-b16",
+    "sku": "MCB-B16",
+    "name": "Wyłącznik nadprądowy B B16 1P",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Wyłącznik instalacyjny z charakterystyką B, zdolność zwarciowa 6 kA.",
+    "specs": {
+      "Zdolność zwarciowa": "6 kA",
+      "Prąd": "16 A"
+    },
+    "priceNet": 19.23,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-nadpradowy-b16-eco",
+    "sku": "BM-MCB-B16",
+    "name": "Wyłącznik nadprądowy B B16 1P",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Wyłącznik instalacyjny z charakterystyką B, zdolność zwarciowa 6 kA. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zdolność zwarciowa": "6 kA",
+      "Prąd": "16 A"
+    },
+    "priceNet": 13.08,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-nadpradowy-b20",
+    "sku": "MCB-B20",
+    "name": "Wyłącznik nadprądowy B B20 1P",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Wyłącznik instalacyjny z charakterystyką B, zdolność zwarciowa 6 kA.",
+    "specs": {
+      "Zdolność zwarciowa": "6 kA",
+      "Prąd": "20 A"
+    },
+    "priceNet": 20.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-nadpradowy-b20-eco",
+    "sku": "BM-MCB-B20",
+    "name": "Wyłącznik nadprądowy B B20 1P",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Wyłącznik instalacyjny z charakterystyką B, zdolność zwarciowa 6 kA. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zdolność zwarciowa": "6 kA",
+      "Prąd": "20 A"
+    },
+    "priceNet": 14.27,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-rcd-2p",
+    "sku": "RCD-2P",
+    "name": "Wyłącznik różnicowoprądowy 40 A 30 mA 2P",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Wyłącznik różnicowoprądowy typu A do ochrony przeciwporażeniowej obwodów gniazd i pomieszczeń mokrych.",
+    "specs": {
+      "Bieguny": "2P"
+    },
+    "priceNet": 125.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-rcd-2p-eco",
+    "sku": "BM-RCD-2P",
+    "name": "Wyłącznik różnicowoprądowy 40 A 30 mA 2P",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Wyłącznik różnicowoprądowy typu A do ochrony przeciwporażeniowej obwodów gniazd i pomieszczeń mokrych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Bieguny": "2P"
+    },
+    "priceNet": 85.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-rcd-4p",
+    "sku": "RCD-4P",
+    "name": "Wyłącznik różnicowoprądowy 40 A 30 mA 4P",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Wyłącznik różnicowoprądowy typu A do ochrony przeciwporażeniowej obwodów gniazd i pomieszczeń mokrych.",
+    "specs": {
+      "Bieguny": "4P"
+    },
+    "priceNet": 185.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wylacznik-rcd-4p-eco",
+    "sku": "BM-RCD-4P",
+    "name": "Wyłącznik różnicowoprądowy 40 A 30 mA 4P",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Wyłącznik różnicowoprądowy typu A do ochrony przeciwporażeniowej obwodów gniazd i pomieszczeń mokrych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Bieguny": "4P"
+    },
+    "priceNet": 125.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "manometr",
+    "sku": "MAN",
+    "name": "Zestaw do próby ciśnieniowej",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Ręczna pompa kontrolna z manometrem do sprawdzania szczelności nowych instalacji wodnych i grzewczych.",
+    "specs": {
+      "Zakres": "0–60 bar"
+    },
+    "priceNet": 297.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pakuly",
+    "sku": "PAK",
+    "name": "Pakuły lniane z pastą",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Włókno lniane czesane z pastą do uszczelniania gwintów stalowych w instalacjach wody i ogrzewania.",
+    "specs": {
+      "Opakowanie": "100 g + 65 g pasty"
+    },
+    "priceNet": 18.47,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "pakuly-eco",
+    "sku": "BM-PAK",
+    "name": "Pakuły lniane z pastą",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Włókno lniane czesane z pastą do uszczelniania gwintów stalowych w instalacjach wody i ogrzewania. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Opakowanie": "100 g + 65 g pasty"
+    },
+    "priceNet": 12.56,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "pompa-do-wody",
+    "sku": "PZW",
+    "name": "Pompa zanurzeniowa do wody brudnej",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Pompa z pływakiem i rozdrabniaczem do odwadniania wykopów, pomieszczeń podziemnych i studzienek.",
+    "specs": {
+      "Moc": "750 W",
+      "Wydajność": "14 000 l/h"
+    },
+    "priceNet": 392.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "rura-pex-16",
+    "sku": "PEX-16",
+    "name": "Rura wielowarstwowa PEX/AL/PEX 16 × 2 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Rura z wkładką aluminiową do instalacji wody i ogrzewania, sprzedawana na metry.",
+    "specs": {
+      "Wymiar": "16 × 2 mm"
+    },
+    "priceNet": 6.96,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pex-16-eco",
+    "sku": "BM-PEX-16",
+    "name": "Rura wielowarstwowa PEX/AL/PEX 16 × 2 mm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Rura z wkładką aluminiową do instalacji wody i ogrzewania, sprzedawana na metry. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Wymiar": "16 × 2 mm"
+    },
+    "priceNet": 4.73,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pex-20",
+    "sku": "PEX-20",
+    "name": "Rura wielowarstwowa PEX/AL/PEX 20 × 2 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Rura z wkładką aluminiową do instalacji wody i ogrzewania, sprzedawana na metry.",
+    "specs": {
+      "Wymiar": "20 × 2 mm"
+    },
+    "priceNet": 10.19,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pex-20-eco",
+    "sku": "BM-PEX-20",
+    "name": "Rura wielowarstwowa PEX/AL/PEX 20 × 2 mm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Rura z wkładką aluminiową do instalacji wody i ogrzewania, sprzedawana na metry. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Wymiar": "20 × 2 mm"
+    },
+    "priceNet": 6.93,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pp-20",
+    "sku": "PP-20",
+    "name": "Rura PP-R stabilizowana 20 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Rura polipropylenowa do zgrzewania, z wkładką z włókna szklanego, odcinki 4 m.",
+    "specs": {
+      "Średnica": "20 mm"
+    },
+    "priceNet": 9.14,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pp-20-eco",
+    "sku": "BM-PP-20",
+    "name": "Rura PP-R stabilizowana 20 mm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Rura polipropylenowa do zgrzewania, z wkładką z włókna szklanego, odcinki 4 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica": "20 mm"
+    },
+    "priceNet": 6.22,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pp-25",
+    "sku": "PP-25",
+    "name": "Rura PP-R stabilizowana 25 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Rura polipropylenowa do zgrzewania, z wkładką z włókna szklanego, odcinki 4 m.",
+    "specs": {
+      "Średnica": "25 mm"
+    },
+    "priceNet": 11.99,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "rura-pp-25-eco",
+    "sku": "BM-PP-25",
+    "name": "Rura PP-R stabilizowana 25 mm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Rura polipropylenowa do zgrzewania, z wkładką z włókna szklanego, odcinki 4 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica": "25 mm"
+    },
+    "priceNet": 8.15,
+    "stock": "available",
+    "unit": "m"
+  },
+  {
+    "id": "spirala-kanalizacyjna",
+    "sku": "SPK",
+    "name": "Spirala do przetykania rur 5 m",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Spirala stalowa z korbą i końcówką chwytającą do udrażniania odpływów i pionów kanalizacyjnych.",
+    "specs": {
+      "Długość": "5 m",
+      "Średnica": "9 mm"
+    },
+    "priceNet": 48.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "spirala-kanalizacyjna-eco",
+    "sku": "BM-SPK",
+    "name": "Spirala do przetykania rur 5 m",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Spirala stalowa z korbą i końcówką chwytającą do udrażniania odpływów i pionów kanalizacyjnych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Długość": "5 m",
+      "Średnica": "9 mm"
+    },
+    "priceNet": 32.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "syfon",
+    "sku": "SYF",
+    "name": "Syfon umywalkowy butelkowy",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Syfon z tworzywa z rewizją i regulacją wysokości, wylot 32/40 mm.",
+    "specs": {
+      "Wylot": "32/40 mm"
+    },
+    "priceNet": 38.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "syfon-eco",
+    "sku": "BM-SYF",
+    "name": "Syfon umywalkowy butelkowy",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Syfon z tworzywa z rewizją i regulacją wysokości, wylot 32/40 mm. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Wylot": "32/40 mm"
+    },
+    "priceNet": 26.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "tasma-ptfe",
+    "sku": "PTFE",
+    "name": "Taśma PTFE do gwintów",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Taśma teflonowa do uszczelniania połączeń gwintowanych instalacji wodnych i gazowych.",
+    "specs": {
+      "Szerokość": "12 mm",
+      "Długość": "12 m"
+    },
+    "priceNet": 4.05,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "tasma-ptfe-eco",
+    "sku": "BM-PTFE",
+    "name": "Taśma PTFE do gwintów",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Taśma teflonowa do uszczelniania połączeń gwintowanych instalacji wodnych i gazowych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Szerokość": "12 mm",
+      "Długość": "12 m"
+    },
+    "priceNet": 2.75,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "uszczelki-baterii",
+    "sku": "USZ",
+    "name": "Zestaw uszczelek do baterii i przyłączy",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Komplet 125 uszczelek płaskich i o-ringów z gumy EPDM i fibry do baterii, wężyków przyłączeniowych i syfonów. Rozmiary od 3/8\" do 1 1/4\".",
+    "specs": {
+      "Materiał": "EPDM, fibra"
+    },
+    "priceNet": 19.02,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "uszczelki-baterii-eco",
+    "sku": "BM-USZ",
+    "name": "Zestaw uszczelek do baterii i przyłączy",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Komplet 125 uszczelek płaskich i o-ringów z gumy EPDM i fibry do baterii, wężyków przyłączeniowych i syfonów. Rozmiary od 3/8\" do 1 1/4\". Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Materiał": "EPDM, fibra"
+    },
+    "priceNet": 12.93,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "waz-przylaczeniowy-30",
+    "sku": "WPR-30",
+    "name": "Wężyk przyłączeniowy w oplocie 30 cm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Elastyczny wężyk w oplocie ze stali nierdzewnej do podłączania baterii umywalkowych i spłuczek.",
+    "specs": {
+      "Gwint": "M10 × 3/8\"",
+      "Długość": "30 cm"
+    },
+    "priceNet": 14.65,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "waz-przylaczeniowy-30-eco",
+    "sku": "BM-WPR-30",
+    "name": "Wężyk przyłączeniowy w oplocie 30 cm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Elastyczny wężyk w oplocie ze stali nierdzewnej do podłączania baterii umywalkowych i spłuczek. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gwint": "M10 × 3/8\"",
+      "Długość": "30 cm"
+    },
+    "priceNet": 9.96,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "waz-przylaczeniowy-50",
+    "sku": "WPR-50",
+    "name": "Wężyk przyłączeniowy w oplocie 50 cm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Elastyczny wężyk w oplocie ze stali nierdzewnej do podłączania baterii umywalkowych i spłuczek.",
+    "specs": {
+      "Gwint": "M10 × 3/8\"",
+      "Długość": "50 cm"
+    },
+    "priceNet": 18.25,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "waz-przylaczeniowy-50-eco",
+    "sku": "BM-WPR-50",
+    "name": "Wężyk przyłączeniowy w oplocie 50 cm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Elastyczny wężyk w oplocie ze stali nierdzewnej do podłączania baterii umywalkowych i spłuczek. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gwint": "M10 × 3/8\"",
+      "Długość": "50 cm"
+    },
+    "priceNet": 12.41,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zawor-kulowy-1",
+    "sku": "ZK-1",
+    "name": "Zawór kulowy mosiężny z dźwignią 1\"",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Zawór kulowy pełnoprzelotowy do wody i centralnego ogrzewania, gwint wewnętrzny. Odcina przepływ na pionie lub na podejściu instalacji.",
+    "specs": {
+      "Ciśnienie": "PN 25",
+      "Gwint": "1\""
+    },
+    "priceNet": 58.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zawor-kulowy-1-2",
+    "sku": "ZK-1/2",
+    "name": "Zawór kulowy mosiężny z dźwignią 1/2\"",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Zawór kulowy pełnoprzelotowy do wody i centralnego ogrzewania, gwint wewnętrzny. Odcina przepływ na pionie lub na podejściu instalacji.",
+    "specs": {
+      "Ciśnienie": "PN 25",
+      "Gwint": "1/2\""
+    },
+    "priceNet": 27.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "zawor-kulowy-3-4",
+    "sku": "ZK-3/4",
+    "name": "Zawór kulowy mosiężny z dźwignią 3/4\"",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Zawór kulowy pełnoprzelotowy do wody i centralnego ogrzewania, gwint wewnętrzny. Odcina przepływ na pionie lub na podejściu instalacji.",
+    "specs": {
+      "Ciśnienie": "PN 25",
+      "Gwint": "3/4\""
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zawor-kulowy-3-4-eco",
+    "sku": "BM-ZK-3/4",
+    "name": "Zawór kulowy mosiężny z dźwignią 3/4\"",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Zawór kulowy pełnoprzelotowy do wody i centralnego ogrzewania, gwint wewnętrzny. Odcina przepływ na pionie lub na podejściu instalacji. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ciśnienie": "PN 25",
+      "Gwint": "3/4\""
+    },
+    "priceNet": 26.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "zlaczki-zaprasowywane-16",
+    "sku": "ZZP-16",
+    "name": "Złączka zaprasowywana do PEX prosta 16 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Mosiężna złączka zaprasowywana profil TH do rur wielowarstwowych.",
+    "specs": {
+      "Profil": "TH",
+      "Typ": "prosta 16 mm"
+    },
+    "priceNet": 11.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zlaczki-zaprasowywane-16-eco",
+    "sku": "BM-ZZP-16",
+    "name": "Złączka zaprasowywana do PEX prosta 16 mm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Mosiężna złączka zaprasowywana profil TH do rur wielowarstwowych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Profil": "TH",
+      "Typ": "prosta 16 mm"
+    },
+    "priceNet": 8.15,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zlaczki-zaprasowywane-kolano-16",
+    "sku": "ZZP-K16",
+    "name": "Złączka zaprasowywana do PEX kolano 16 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Mosiężna złączka zaprasowywana profil TH do rur wielowarstwowych.",
+    "specs": {
+      "Profil": "TH",
+      "Typ": "kolano 16 mm"
+    },
+    "priceNet": 15.42,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zlaczki-zaprasowywane-kolano-16-eco",
+    "sku": "BM-ZZP-K16",
+    "name": "Złączka zaprasowywana do PEX kolano 16 mm",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Mosiężna złączka zaprasowywana profil TH do rur wielowarstwowych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Profil": "TH",
+      "Typ": "kolano 16 mm"
+    },
+    "priceNet": 10.49,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zlaczki-zaprasowywane-trojnik-16",
+    "sku": "ZZP-T16",
+    "name": "Złączka zaprasowywana do PEX trójnik 16 mm",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Mosiężna złączka zaprasowywana profil TH do rur wielowarstwowych.",
+    "specs": {
+      "Profil": "TH",
+      "Typ": "trójnik 16 mm"
+    },
+    "priceNet": 18.24,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "gwozdzie-100",
+    "sku": "GWZ-100",
+    "name": "Gwoździe budowlane 4,0 × 100 mm, 1 kg",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Gwoździe stalowe z łbem płaskim do prac ciesielskich i szalunków.",
+    "specs": {
+      "Rozmiar": "4,0 × 100 mm"
+    },
+    "priceNet": 14.35,
+    "stock": "unavailable",
+    "unit": "kg"
+  },
+  {
+    "id": "gwozdzie-100-eco",
+    "sku": "BM-GWZ-100",
+    "name": "Gwoździe budowlane 4,0 × 100 mm, 1 kg",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Gwoździe stalowe z łbem płaskim do prac ciesielskich i szalunków. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "4,0 × 100 mm"
+    },
+    "priceNet": 9.76,
+    "stock": "order-3-5-days",
+    "unit": "kg"
+  },
+  {
+    "id": "gwozdzie-70",
+    "sku": "GWZ-70",
+    "name": "Gwoździe budowlane 3,1 × 70 mm, 1 kg",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Gwoździe stalowe z łbem płaskim do prac ciesielskich i szalunków.",
+    "specs": {
+      "Rozmiar": "3,1 × 70 mm"
+    },
+    "priceNet": 14.34,
+    "stock": "order-3-5-days",
+    "unit": "kg"
+  },
+  {
+    "id": "gwozdzie-70-eco",
+    "sku": "BM-GWZ-70",
+    "name": "Gwoździe budowlane 3,1 × 70 mm, 1 kg",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Gwoździe stalowe z łbem płaskim do prac ciesielskich i szalunków. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "3,1 × 70 mm"
+    },
+    "priceNet": 9.75,
+    "stock": "order-3-5-days",
+    "unit": "kg"
+  },
+  {
+    "id": "katownik",
+    "sku": "KTW",
+    "name": "Kątownik montażowy perforowany",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kątownik ze stali ocynkowanej z przetłoczeniem wzmacniającym do połączeń konstrukcji drewnianych.",
+    "specs": {
+      "Rozmiar": "90 × 90 × 65 mm",
+      "Ilość": "25 szt."
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "katownik-eco",
+    "sku": "BM-KTW",
+    "name": "Kątownik montażowy perforowany",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Kątownik ze stali ocynkowanej z przetłoczeniem wzmacniającym do połączeń konstrukcji drewnianych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "90 × 90 × 65 mm",
+      "Ilość": "25 szt."
+    },
+    "priceNet": 26.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolek-do-pustych-przegrod-m4",
+    "sku": "KPP-M4",
+    "name": "Kołek metalowy do pustych przegród M4 × 32, 50 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Metalowy kołek rozporowy do przegród z okładziną kartonową i płyt drewnopochodnych. Po dokręceniu rozpiera się za płytą, tworząc szeroką stopkę oporową. Montaż szczypcami lub wkrętarką.",
+    "specs": {
+      "Rozmiar": "M4 × 32",
+      "Grubość płyty": "4–13 mm"
+    },
+    "priceNet": 38.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolek-do-pustych-przegrod-m4-eco",
+    "sku": "BM-KPP-M4",
+    "name": "Kołek metalowy do pustych przegród M4 × 32, 50 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Metalowy kołek rozporowy do przegród z okładziną kartonową i płyt drewnopochodnych. Po dokręceniu rozpiera się za płytą, tworząc szeroką stopkę oporową. Montaż szczypcami lub wkrętarką. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "M4 × 32",
+      "Grubość płyty": "4–13 mm"
+    },
+    "priceNet": 26.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolek-do-pustych-przegrod-m5",
+    "sku": "KPP-M5",
+    "name": "Kołek metalowy do pustych przegród M5 × 52, 50 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Metalowy kołek rozporowy do przegród z okładziną kartonową i płyt drewnopochodnych. Po dokręceniu rozpiera się za płytą, tworząc szeroką stopkę oporową. Montaż szczypcami lub wkrętarką.",
+    "specs": {
+      "Rozmiar": "M5 × 52",
+      "Grubość płyty": "13–26 mm"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolki-rozporowe-10",
+    "sku": "KR-10x50",
+    "name": "Kołki rozporowe nylonowe z wkrętem 10 × 50 mm, 50 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kołki z poliamidu z kołnierzem i wkrętem do betonu, cegły pełnej i kamienia.",
+    "specs": {
+      "Rozmiar": "10 × 50 mm",
+      "Ilość": "50 szt."
+    },
+    "priceNet": 31.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolki-rozporowe-6",
+    "sku": "KR-6x30",
+    "name": "Kołki rozporowe nylonowe z wkrętem 6 × 30 mm, 100 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kołki z poliamidu z kołnierzem i wkrętem do betonu, cegły pełnej i kamienia.",
+    "specs": {
+      "Rozmiar": "6 × 30 mm",
+      "Ilość": "100 szt."
+    },
+    "priceNet": 18.96,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolki-rozporowe-6-eco",
+    "sku": "BM-KR-6x30",
+    "name": "Kołki rozporowe nylonowe z wkrętem 6 × 30 mm, 100 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Kołki z poliamidu z kołnierzem i wkrętem do betonu, cegły pełnej i kamienia. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "6 × 30 mm",
+      "Ilość": "100 szt."
+    },
+    "priceNet": 12.89,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kolki-rozporowe-8",
+    "sku": "KR-8x40",
+    "name": "Kołki rozporowe nylonowe z wkrętem 8 × 40 mm, 100 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kołki z poliamidu z kołnierzem i wkrętem do betonu, cegły pełnej i kamienia.",
+    "specs": {
+      "Rozmiar": "8 × 40 mm",
+      "Ilość": "100 szt."
+    },
+    "priceNet": 27.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kotwa-stalowa-m10",
+    "sku": "KTS-M10",
+    "name": "Kotwa stalowa opaskowa M10 × 90, 25 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kotwa ocynkowana z tuleją rozprężną do betonu niezarysowanego. Przenosi obciążenia statyczne i dynamiczne.",
+    "specs": {
+      "Rozmiar": "M10 × 90"
+    },
+    "priceNet": 67.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kotwa-stalowa-m10-eco",
+    "sku": "BM-KTS-M10",
+    "name": "Kotwa stalowa opaskowa M10 × 90, 25 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Kotwa ocynkowana z tuleją rozprężną do betonu niezarysowanego. Przenosi obciążenia statyczne i dynamiczne. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "M10 × 90"
+    },
+    "priceNet": 45.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kotwa-stalowa-m12",
+    "sku": "KTS-M12",
+    "name": "Kotwa stalowa opaskowa M12 × 110, 25 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kotwa ocynkowana z tuleją rozprężną do betonu niezarysowanego. Przenosi obciążenia statyczne i dynamiczne.",
+    "specs": {
+      "Rozmiar": "M12 × 110"
+    },
+    "priceNet": 89.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "kotwa-stalowa-m8",
+    "sku": "KTS-M8",
+    "name": "Kotwa stalowa opaskowa M8 × 75, 50 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Kotwa ocynkowana z tuleją rozprężną do betonu niezarysowanego. Przenosi obciążenia statyczne i dynamiczne.",
+    "specs": {
+      "Rozmiar": "M8 × 75"
+    },
+    "priceNet": 59.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "opaski-kablowe-200",
+    "sku": "OPK-200",
+    "name": "Opaski kablowe czarne UV 200 × 3,6 mm, 100 szt.",
+    "brand": "Elektra",
+    "category": "mocowania",
+    "description": "Opaski zaciskowe z poliamidu stabilizowanego UV, 100 sztuk.",
+    "specs": {
+      "Rozmiar": "200 × 3,6 mm"
+    },
+    "priceNet": 15.29,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "opaski-kablowe-200-eco",
+    "sku": "BM-OPK-200",
+    "name": "Opaski kablowe czarne UV 200 × 3,6 mm, 100 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Opaski zaciskowe z poliamidu stabilizowanego UV, 100 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "200 × 3,6 mm"
+    },
+    "priceNet": 10.4,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "opaski-kablowe-370",
+    "sku": "OPK-370",
+    "name": "Opaski kablowe czarne UV 370 × 4,8 mm, 100 szt.",
+    "brand": "Elektra",
+    "category": "mocowania",
+    "description": "Opaski zaciskowe z poliamidu stabilizowanego UV, 100 sztuk.",
+    "specs": {
+      "Rozmiar": "370 × 4,8 mm"
+    },
+    "priceNet": 27.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "opaski-kablowe-370-eco",
+    "sku": "BM-OPK-370",
+    "name": "Opaski kablowe czarne UV 370 × 4,8 mm, 100 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Opaski zaciskowe z poliamidu stabilizowanego UV, 100 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "370 × 4,8 mm"
+    },
+    "priceNet": 19.03,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "pret-gwintowany-m10",
+    "sku": "PG-M10",
+    "name": "Pręt gwintowany ocynkowany 1 m M10",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Pręt gwintowany klasy 4.8 ocynkowany galwanicznie, długość 1 m.",
+    "specs": {
+      "Klasa": "4.8",
+      "Długość": "1 m",
+      "Gwint": "M10"
+    },
+    "priceNet": 10.19,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pret-gwintowany-m10-eco",
+    "sku": "BM-PG-M10",
+    "name": "Pręt gwintowany ocynkowany 1 m M10",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Pręt gwintowany klasy 4.8 ocynkowany galwanicznie, długość 1 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Klasa": "4.8",
+      "Długość": "1 m",
+      "Gwint": "M10"
+    },
+    "priceNet": 6.93,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "pret-gwintowany-m12",
+    "sku": "PG-M12",
+    "name": "Pręt gwintowany ocynkowany 1 m M12",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Pręt gwintowany klasy 4.8 ocynkowany galwanicznie, długość 1 m.",
+    "specs": {
+      "Klasa": "4.8",
+      "Długość": "1 m",
+      "Gwint": "M12"
+    },
+    "priceNet": 13.86,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pret-gwintowany-m12-eco",
+    "sku": "BM-PG-M12",
+    "name": "Pręt gwintowany ocynkowany 1 m M12",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Pręt gwintowany klasy 4.8 ocynkowany galwanicznie, długość 1 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Klasa": "4.8",
+      "Długość": "1 m",
+      "Gwint": "M12"
+    },
+    "priceNet": 9.42,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "pret-gwintowany-m8",
+    "sku": "PG-M8",
+    "name": "Pręt gwintowany ocynkowany 1 m M8",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Pręt gwintowany klasy 4.8 ocynkowany galwanicznie, długość 1 m.",
+    "specs": {
+      "Klasa": "4.8",
+      "Długość": "1 m",
+      "Gwint": "M8"
+    },
+    "priceNet": 7.14,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pret-gwintowany-m8-eco",
+    "sku": "BM-PG-M8",
+    "name": "Pręt gwintowany ocynkowany 1 m M8",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Pręt gwintowany klasy 4.8 ocynkowany galwanicznie, długość 1 m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Klasa": "4.8",
+      "Długość": "1 m",
+      "Gwint": "M8"
+    },
+    "priceNet": 4.86,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "sruby-nakretki-m10",
+    "sku": "SRN-M10",
+    "name": "Śruby z nakrętkami i podkładkami M10 × 60, 25 kompletów",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Śruby z łbem sześciokątnym klasy 8.8, ocynk, komplet z nakrętkami i podkładkami.",
+    "specs": {
+      "Klasa": "8.8",
+      "Rozmiar": "M10 × 60"
+    },
+    "priceNet": 32.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "sruby-nakretki-m8",
+    "sku": "SRN-M8",
+    "name": "Śruby z nakrętkami i podkładkami M8 × 40, 50 kompletów",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Śruby z łbem sześciokątnym klasy 8.8, ocynk, komplet z nakrętkami i podkładkami.",
+    "specs": {
+      "Klasa": "8.8",
+      "Rozmiar": "M8 × 40"
+    },
+    "priceNet": 28.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "sruby-nakretki-m8-eco",
+    "sku": "BM-SRN-M8",
+    "name": "Śruby z nakrętkami i podkładkami M8 × 40, 50 kompletów",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Śruby z łbem sześciokątnym klasy 8.8, ocynk, komplet z nakrętkami i podkładkami. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Klasa": "8.8",
+      "Rozmiar": "M8 × 40"
+    },
+    "priceNet": 19.71,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-drewno-4x40",
+    "sku": "WKD-4x40",
+    "name": "Wkręty do drewna ocynkowane 4 × 40 mm, 500 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Wkręty z łbem stożkowym i gniazdem PZ2, z nacięciem ułatwiającym wkręcanie bez nawiercania.",
+    "specs": {
+      "Gniazdo": "PZ2",
+      "Rozmiar": "4 × 40 mm"
+    },
+    "priceNet": 29.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-drewno-4x40-eco",
+    "sku": "BM-WKD-4x40",
+    "name": "Wkręty do drewna ocynkowane 4 × 40 mm, 500 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Wkręty z łbem stożkowym i gniazdem PZ2, z nacięciem ułatwiającym wkręcanie bez nawiercania. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gniazdo": "PZ2",
+      "Rozmiar": "4 × 40 mm"
+    },
+    "priceNet": 19.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-drewno-5x60",
+    "sku": "WKD-5x60",
+    "name": "Wkręty do drewna ocynkowane 5 × 60 mm, 200 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Wkręty z łbem stożkowym i gniazdem PZ2, z nacięciem ułatwiającym wkręcanie bez nawiercania.",
+    "specs": {
+      "Gniazdo": "PZ2",
+      "Rozmiar": "5 × 60 mm"
+    },
+    "priceNet": 33.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-drewno-6x100",
+    "sku": "WKD-6x100",
+    "name": "Wkręty do drewna ocynkowane 6 × 100 mm, 100 szt.",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Wkręty z łbem stożkowym i gniazdem PZ2, z nacięciem ułatwiającym wkręcanie bez nawiercania.",
+    "specs": {
+      "Gniazdo": "PZ2",
+      "Rozmiar": "6 × 100 mm"
+    },
+    "priceNet": 38.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-drewno-6x100-eco",
+    "sku": "BM-WKD-6x100",
+    "name": "Wkręty do drewna ocynkowane 6 × 100 mm, 100 szt.",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Wkręty z łbem stożkowym i gniazdem PZ2, z nacięciem ułatwiającym wkręcanie bez nawiercania. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gniazdo": "PZ2",
+      "Rozmiar": "6 × 100 mm"
+    },
+    "priceNet": 26.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-farmerskie",
+    "sku": "WFM",
+    "name": "Wkręty samowiercące z podkładką EPDM",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Wkręty z łbem sześciokątnym i podkładką EPDM do mocowania blach trapezowych do konstrukcji stalowych i drewnianych.",
+    "specs": {
+      "Rozmiar": "4,8 × 35 mm",
+      "Ilość": "250 szt."
+    },
+    "priceNet": 38.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-gk",
+    "sku": "WGK",
+    "name": "Wkręty do płyt g-k na taśmie",
+    "brand": "Fixon",
+    "category": "mocowania",
+    "description": "Wkręty fosfatowane z łbem trąbkowym do mocowania płyt do profili stalowych, na taśmie do wkrętarki magazynkowej.",
+    "specs": {
+      "Rozmiar": "3,5 × 25 mm",
+      "Ilość": "1000 szt."
+    },
+    "priceNet": 48.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "wkrety-gk-eco",
+    "sku": "BM-WGK",
+    "name": "Wkręty do płyt g-k na taśmie",
+    "brand": "Budmax",
+    "category": "mocowania",
+    "description": "Wkręty fosfatowane z łbem trąbkowym do mocowania płyt do profili stalowych, na taśmie do wkrętarki magazynkowej. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiar": "3,5 × 25 mm",
+      "Ilość": "1000 szt."
+    },
+    "priceNet": 32.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "kielnia",
+    "sku": "KIE",
+    "name": "Kielnia murarska",
+    "brand": "Granit Pro",
+    "category": "narzedzia-reczne",
+    "description": "Kielnia z kutej stali z drewnianą rękojeścią do nakładania i wyrównywania zaprawy przy murowaniu.",
+    "specs": {
+      "Długość": "200 mm"
+    },
+    "priceNet": 25.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "klucz-nasadowy-1-2",
+    "sku": "KN-1/2",
+    "name": "Zestaw kluczy nasadowych 1/2\" 24 elementy",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Klucze nasadowe z grzechotką z chromowo-wanadowej stali w walizce. Nasadki sześciokątne i przedłużki.",
+    "specs": {
+      "Zabierak": "1/2\""
+    },
+    "priceNet": 296.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "klucz-nasadowy-1-2-eco",
+    "sku": "BM-KN-1/2",
+    "name": "Zestaw kluczy nasadowych 1/2\" 24 elementy",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Klucze nasadowe z grzechotką z chromowo-wanadowej stali w walizce. Nasadki sześciokątne i przedłużki. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zabierak": "1/2\""
+    },
+    "priceNet": 201.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "klucz-nasadowy-1-4",
+    "sku": "KN-1/4",
+    "name": "Zestaw kluczy nasadowych 1/4\" 46 elementów",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Klucze nasadowe z grzechotką z chromowo-wanadowej stali w walizce. Nasadki sześciokątne i przedłużki.",
+    "specs": {
+      "Zabierak": "1/4\""
+    },
+    "priceNet": 203.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "klucz-nasadowy-mix",
+    "sku": "KN-MIX",
+    "name": "Zestaw kluczy nasadowych 1/4\" i 1/2\" 108 elementów",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Klucze nasadowe z grzechotką z chromowo-wanadowej stali w walizce. Nasadki sześciokątne i przedłużki.",
+    "specs": {
+      "Zabierak": "1/4\" i 1/2\""
+    },
+    "priceNet": 611.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "klucz-nasadowy-mix-eco",
+    "sku": "BM-KN-MIX",
+    "name": "Zestaw kluczy nasadowych 1/4\" i 1/2\" 108 elementów",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Klucze nasadowe z grzechotką z chromowo-wanadowej stali w walizce. Nasadki sześciokątne i przedłużki. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zabierak": "1/4\" i 1/2\""
+    },
+    "priceNet": 415.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "klucz-nastawny-1-5",
+    "sku": "KNS-1.5",
+    "name": "Klucz nastawny do rur 1,5\" szwedzki",
+    "brand": "Hydrotec",
+    "category": "narzedzia-reczne",
+    "description": "Szczypce nastawne z zębami utwardzanymi indukcyjnie i blokadą rozwarcia. Chwytają rury, nakrętki i kształtki.",
+    "specs": {
+      "Zakres": "do 1,5\""
+    },
+    "priceNet": 118.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "klucz-nastawny-250",
+    "sku": "KNS-250",
+    "name": "Klucz nastawny do rur 250 mm",
+    "brand": "Hydrotec",
+    "category": "narzedzia-reczne",
+    "description": "Szczypce nastawne z zębami utwardzanymi indukcyjnie i blokadą rozwarcia. Chwytają rury, nakrętki i kształtki.",
+    "specs": {
+      "Długość": "250 mm",
+      "Zakres": "do 46 mm"
+    },
+    "priceNet": 68.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "klucz-plaskooczkowy",
+    "sku": "KPO",
+    "name": "Zestaw kluczy płasko-oczkowych",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Klucze płasko-oczkowe 8–19 mm, oczko odgięte 15 stopni. Stal Cr-V, w etui.",
+    "specs": {
+      "Rozmiary": "8–19 mm",
+      "Liczba elementów": "12"
+    },
+    "priceNet": 147.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "klucz-plaskooczkowy-eco",
+    "sku": "BM-KPO",
+    "name": "Zestaw kluczy płasko-oczkowych",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Klucze płasko-oczkowe 8–19 mm, oczko odgięte 15 stopni. Stal Cr-V, w etui. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozmiary": "8–19 mm",
+      "Liczba elementów": "12"
+    },
+    "priceNet": 100.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "mlotek-600",
+    "sku": "MLT-600",
+    "name": "Młotek ciesielski 600 g",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Młotek z kutą głową i rozwidlonym pazurem do wyciągania gwoździ. Trzonek z włókna szklanego tłumi drgania.",
+    "specs": {
+      "Masa": "600 g"
+    },
+    "priceNet": 60.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mlotek-gumowy",
+    "sku": "MLT-GUM",
+    "name": "Młotek ciesielski gumowy 450 g do kostki i płytek",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Młotek z kutą głową i rozwidlonym pazurem do wyciągania gwoździ. Trzonek z włókna szklanego tłumi drgania.",
+    "specs": {
+      "Masa": "450 g"
+    },
+    "priceNet": 37.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "mlotek-gumowy-eco",
+    "sku": "BM-MLT-GUM",
+    "name": "Młotek ciesielski gumowy 450 g do kostki i płytek",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Młotek z kutą głową i rozwidlonym pazurem do wyciągania gwoździ. Trzonek z włókna szklanego tłumi drgania. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Masa": "450 g"
+    },
+    "priceNet": 25.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "noz-z-ostrzem",
+    "sku": "NOZ",
+    "name": "Nóż z ostrzem łamanym 18 mm",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Nóż z metalową prowadnicą i blokadą ostrza. Do płyt kartonowo-gipsowych, wykładzin i folii.",
+    "specs": {
+      "Ostrze": "18 mm"
+    },
+    "priceNet": 19.46,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-do-blachy-lewe",
+    "sku": "NBL-L",
+    "name": "Nożyce do blachy lewe",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce lotnicze z przekładnią dźwigniową do blach stalowych do 1,2 mm.",
+    "specs": {
+      "Cięcie": "lewe"
+    },
+    "priceNet": 54.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-do-blachy-lewe-eco",
+    "sku": "BM-NBL-L",
+    "name": "Nożyce do blachy lewe",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce lotnicze z przekładnią dźwigniową do blach stalowych do 1,2 mm. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Cięcie": "lewe"
+    },
+    "priceNet": 36.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-do-blachy-prawe",
+    "sku": "NBL-R",
+    "name": "Nożyce do blachy prawe",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce lotnicze z przekładnią dźwigniową do blach stalowych do 1,2 mm.",
+    "specs": {
+      "Cięcie": "prawe"
+    },
+    "priceNet": 55.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-do-blachy-prawe-eco",
+    "sku": "BM-NBL-R",
+    "name": "Nożyce do blachy prawe",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce lotnicze z przekładnią dźwigniową do blach stalowych do 1,2 mm. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Cięcie": "prawe"
+    },
+    "priceNet": 37.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-do-blachy-proste",
+    "sku": "NBL-P",
+    "name": "Nożyce do blachy proste",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce lotnicze z przekładnią dźwigniową do blach stalowych do 1,2 mm.",
+    "specs": {
+      "Cięcie": "proste"
+    },
+    "priceNet": 55.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-pex",
+    "sku": "NPX",
+    "name": "Nożyce do rur PEX i PP",
+    "brand": "Hydrotec",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce z zapadką do rur wielowarstwowych PEX, PE-RT i PP. Ostrze ze stali nierdzewnej.",
+    "specs": {
+      "Zakres": "do 42 mm"
+    },
+    "priceNet": 76.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "nozyce-pex-eco",
+    "sku": "BM-NPX",
+    "name": "Nożyce do rur PEX i PP",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Nożyce z zapadką do rur wielowarstwowych PEX, PE-RT i PP. Ostrze ze stali nierdzewnej. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zakres": "do 42 mm"
+    },
+    "priceNet": 51.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "obcegi-boczne",
+    "sku": "OBC-B",
+    "name": "Szczypce tnące boczne 160 mm",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Szczypce z izolowanymi rękojeściami VDE do pracy pod napięciem do 1000 V.",
+    "specs": {
+      "Izolacja": "VDE 1000 V",
+      "Długość": "160 mm"
+    },
+    "priceNet": 41.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "obcegi-sciagacz",
+    "sku": "OBC-S",
+    "name": "Szczypce do ściągania izolacji 0,2–6 mm²",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Szczypce z izolowanymi rękojeściami VDE do pracy pod napięciem do 1000 V.",
+    "specs": {
+      "Izolacja": "VDE 1000 V",
+      "Zakres": "0,2–6 mm²"
+    },
+    "priceNet": 66.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "obcegi-sciagacz-eco",
+    "sku": "BM-OBC-S",
+    "name": "Szczypce do ściągania izolacji 0,2–6 mm²",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Szczypce z izolowanymi rękojeściami VDE do pracy pod napięciem do 1000 V. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Izolacja": "VDE 1000 V",
+      "Zakres": "0,2–6 mm²"
+    },
+    "priceNet": 45.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "obcegi-uniwersalne",
+    "sku": "OBC-U",
+    "name": "Szczypce uniwersalne 180 mm",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Szczypce z izolowanymi rękojeściami VDE do pracy pod napięciem do 1000 V.",
+    "specs": {
+      "Izolacja": "VDE 1000 V",
+      "Długość": "180 mm"
+    },
+    "priceNet": 38.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "obcinak-rur",
+    "sku": "OBR",
+    "name": "Obcinak krążkowy do rur miedzianych",
+    "brand": "Hydrotec",
+    "category": "narzedzia-reczne",
+    "description": "Obcinak z hartowanym krążkiem tnącym i gratownikiem. Zostawia prostopadłe cięcie bez zgnieceń.",
+    "specs": {
+      "Zakres": "3–32 mm"
+    },
+    "priceNet": 57.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "obcinak-rur-eco",
+    "sku": "BM-OBR",
+    "name": "Obcinak krążkowy do rur miedzianych",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Obcinak z hartowanym krążkiem tnącym i gratownikiem. Zostawia prostopadłe cięcie bez zgnieceń. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zakres": "3–32 mm"
+    },
+    "priceNet": 38.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "packa-gladka",
+    "sku": "PCK-G",
+    "name": "Paca gładka 280 mm",
+    "brand": "Granit Pro",
+    "category": "narzedzia-reczne",
+    "description": "Paca ze stali nierdzewnej z uchwytem soft-grip.",
+    "specs": {
+      "Długość": "280 mm"
+    },
+    "priceNet": 28.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "packa-gumowa",
+    "sku": "PCK-GUM",
+    "name": "Paca gumowa do fugowania",
+    "brand": "Granit Pro",
+    "category": "narzedzia-reczne",
+    "description": "Paca ze stali nierdzewnej z uchwytem soft-grip.",
+    "specs": {
+      "Materiał": "guma"
+    },
+    "priceNet": 25.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "packa-gumowa-eco",
+    "sku": "BM-PCK-GUM",
+    "name": "Paca gumowa do fugowania",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Paca ze stali nierdzewnej z uchwytem soft-grip. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Materiał": "guma"
+    },
+    "priceNet": 17.67,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "packa-zebata-10",
+    "sku": "PCK-Z10",
+    "name": "Paca zębata 10 mm",
+    "brand": "Granit Pro",
+    "category": "narzedzia-reczne",
+    "description": "Paca ze stali nierdzewnej z uchwytem soft-grip.",
+    "specs": {
+      "Ząb": "10 × 10 mm"
+    },
+    "priceNet": 31.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "packa-zebata-10-eco",
+    "sku": "BM-PCK-Z10",
+    "name": "Paca zębata 10 mm",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Paca ze stali nierdzewnej z uchwytem soft-grip. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ząb": "10 × 10 mm"
+    },
+    "priceNet": 21.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pila-reczna",
+    "sku": "PRC",
+    "name": "Piła ręczna do drewna",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Piła płatnica z hartowanym uzębieniem 7 TPI i ergonomiczną rękojeścią. Kąt 45 i 90 stopni na rękojeści.",
+    "specs": {
+      "Długość": "500 mm"
+    },
+    "priceNet": 43.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "pila-reczna-eco",
+    "sku": "BM-PRC",
+    "name": "Piła ręczna do drewna",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Piła płatnica z hartowanym uzębieniem 7 TPI i ergonomiczną rękojeścią. Kąt 45 i 90 stopni na rękojeści. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Długość": "500 mm"
+    },
+    "priceNet": 29.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "poziomica-120",
+    "sku": "POZ-120",
+    "name": "Poziomica aluminiowa 120 cm",
+    "brand": "Miarex",
+    "category": "narzedzia-reczne",
+    "description": "Poziomica z profilu aluminiowego z trzema libellami i dokładnością 0,5 mm/m.",
+    "specs": {
+      "Dokładność": "0,5 mm/m",
+      "Długość": "120 cm"
+    },
+    "priceNet": 76.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "poziomica-120-eco",
+    "sku": "BM-POZ-120",
+    "name": "Poziomica aluminiowa 120 cm",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Poziomica z profilu aluminiowego z trzema libellami i dokładnością 0,5 mm/m. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Dokładność": "0,5 mm/m",
+      "Długość": "120 cm"
+    },
+    "priceNet": 51.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "poziomica-200",
+    "sku": "POZ-200",
+    "name": "Poziomica aluminiowa 200 cm",
+    "brand": "Miarex",
+    "category": "narzedzia-reczne",
+    "description": "Poziomica z profilu aluminiowego z trzema libellami i dokładnością 0,5 mm/m.",
+    "specs": {
+      "Dokładność": "0,5 mm/m",
+      "Długość": "200 cm"
+    },
+    "priceNet": 124.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "poziomica-60",
+    "sku": "POZ-60",
+    "name": "Poziomica aluminiowa 60 cm",
+    "brand": "Miarex",
+    "category": "narzedzia-reczne",
+    "description": "Poziomica z profilu aluminiowego z trzema libellami i dokładnością 0,5 mm/m.",
+    "specs": {
+      "Dokładność": "0,5 mm/m",
+      "Długość": "60 cm"
+    },
+    "priceNet": 48.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "skrobak",
+    "sku": "SKR",
+    "name": "Skrobak z wymiennym ostrzem",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Skrobak z hartowanym ostrzem 100 mm na długim trzonku. Zdejmuje zmiękczone powłoki, resztki wykładzin i zabrudzenia z posadzek. Ostrze wymieniane bez narzędzi.",
+    "specs": {
+      "Szerokość ostrza": "100 mm",
+      "Długość": "1200 mm"
+    },
+    "priceNet": 47.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szpachla-100",
+    "sku": "SZP-100",
+    "name": "Szpachelka malarska 100 mm",
+    "brand": "Paleta",
+    "category": "narzedzia-reczne",
+    "description": "Elastyczna szpachelka ze stali nierdzewnej do nakładania mas szpachlowych.",
+    "specs": {
+      "Szerokość": "100 mm"
+    },
+    "priceNet": 16.07,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szpachla-50",
+    "sku": "SZP-50",
+    "name": "Szpachelka malarska 50 mm",
+    "brand": "Paleta",
+    "category": "narzedzia-reczne",
+    "description": "Elastyczna szpachelka ze stali nierdzewnej do nakładania mas szpachlowych.",
+    "specs": {
+      "Szerokość": "50 mm"
+    },
+    "priceNet": 12.13,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wkretaki",
+    "sku": "WKT",
+    "name": "Zestaw wkrętaków izolowanych",
+    "brand": "Stalmet",
+    "category": "narzedzia-reczne",
+    "description": "Wkrętaki płaskie i krzyżakowe z izolacją VDE 1000 V, 7 sztuk.",
+    "specs": {
+      "Liczba elementów": "7"
+    },
+    "priceNet": 87.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "wkretaki-eco",
+    "sku": "BM-WKT",
+    "name": "Zestaw wkrętaków izolowanych",
+    "brand": "Budmax",
+    "category": "narzedzia-reczne",
+    "description": "Wkrętaki płaskie i krzyżakowe z izolacją VDE 1000 V, 7 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Liczba elementów": "7"
+    },
+    "priceNet": 59.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "dalmierz-40",
+    "sku": "DLM-40",
+    "name": "Dalmierz laserowy 40 m",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Dalmierz z funkcją obliczania powierzchni, kubatury i pomiaru pośredniego metodą Pitagorasa.",
+    "specs": {
+      "Dokładność": "±1,5 mm",
+      "Zasięg": "40 m"
+    },
+    "priceNet": 192.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "dalmierz-40-eco",
+    "sku": "BM-DLM-40",
+    "name": "Dalmierz laserowy 40 m",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Dalmierz z funkcją obliczania powierzchni, kubatury i pomiaru pośredniego metodą Pitagorasa. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Dokładność": "±1,5 mm",
+      "Zasięg": "40 m"
+    },
+    "priceNet": 130.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "dalmierz-80",
+    "sku": "DLM-80",
+    "name": "Dalmierz laserowy 80 m z Bluetooth",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Dalmierz z funkcją obliczania powierzchni, kubatury i pomiaru pośredniego metodą Pitagorasa.",
+    "specs": {
+      "Dokładność": "±1,5 mm",
+      "Zasięg": "80 m",
+      "Bluetooth": "tak"
+    },
+    "priceNet": 447.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "detektor",
+    "sku": "DET",
+    "name": "Detektor metalu, drewna i przewodów",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Wykrywacz lokalizuje profile metalowe, belki drewniane i przewody pod napięciem ukryte w przegrodach budowlanych.",
+    "specs": {
+      "Głębokość": "do 120 mm"
+    },
+    "priceNet": 199.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "detektor-eco",
+    "sku": "BM-DET",
+    "name": "Detektor metalu, drewna i przewodów",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Wykrywacz lokalizuje profile metalowe, belki drewniane i przewody pod napięciem ukryte w przegrodach budowlanych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Głębokość": "do 120 mm"
+    },
+    "priceNet": 135.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "kamera-termowizyjna",
+    "sku": "KTV",
+    "name": "Kamera termowizyjna 160 × 120",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Kamera do wykrywania mostków termicznych, przegrzanych złączy i przebiegu ogrzewania podłogowego.",
+    "specs": {
+      "Rozdzielczość": "160 × 120",
+      "Zakres": "-20 do 400 °C"
+    },
+    "priceNet": 2153.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "kamera-termowizyjna-eco",
+    "sku": "BM-KTV",
+    "name": "Kamera termowizyjna 160 × 120",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Kamera do wykrywania mostków termicznych, przegrzanych złączy i przebiegu ogrzewania podłogowego. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Rozdzielczość": "160 × 120",
+      "Zakres": "-20 do 400 °C"
+    },
+    "priceNet": 1464.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "katownik-stolarski",
+    "sku": "KST",
+    "name": "Kątownik stolarski 300 mm",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Kątownik ze stali nierdzewnej z podziałką, kąt 90 stopni z certyfikowaną dokładnością.",
+    "specs": {
+      "Długość": "300 mm"
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "katownik-stolarski-eco",
+    "sku": "BM-KST",
+    "name": "Kątownik stolarski 300 mm",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Kątownik ze stali nierdzewnej z podziałką, kąt 90 stopni z certyfikowaną dokładnością. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Długość": "300 mm"
+    },
+    "priceNet": 26.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "laser-krzyzowy-360",
+    "sku": "LZR-360",
+    "name": "Laser krzyżowy samopoziomujący 3 × 360° zielony",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Laser z dwiema wiązkami: pionową i poziomą, samopoziomowanie w zakresie ±4 stopni. Przydatny przy montażu zabudów, płytek i szafek. Gwint statywowy 1/4\".",
+    "specs": {
+      "Zasięg": "40 m",
+      "Dokładność": "±0,3 mm/m",
+      "Wiązka": "zielona, 3 × 360°"
+    },
+    "priceNet": 1185.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "laser-krzyzowy-360-eco",
+    "sku": "BM-LZR-360",
+    "name": "Laser krzyżowy samopoziomujący 3 × 360° zielony",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Laser z dwiema wiązkami: pionową i poziomą, samopoziomowanie w zakresie ±4 stopni. Przydatny przy montażu zabudów, płytek i szafek. Gwint statywowy 1/4\". Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zasięg": "40 m",
+      "Dokładność": "±0,3 mm/m",
+      "Wiązka": "zielona, 3 × 360°"
+    },
+    "priceNet": 805.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "laser-krzyzowy-czerwony",
+    "sku": "LZR-R",
+    "name": "Laser krzyżowy samopoziomujący czerwona wiązka",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Laser z dwiema wiązkami: pionową i poziomą, samopoziomowanie w zakresie ±4 stopni. Przydatny przy montażu zabudów, płytek i szafek. Gwint statywowy 1/4\".",
+    "specs": {
+      "Zasięg": "20 m",
+      "Dokładność": "±0,3 mm/m",
+      "Wiązka": "czerwona"
+    },
+    "priceNet": 398.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "laser-krzyzowy-czerwony-eco",
+    "sku": "BM-LZR-R",
+    "name": "Laser krzyżowy samopoziomujący czerwona wiązka",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Laser z dwiema wiązkami: pionową i poziomą, samopoziomowanie w zakresie ±4 stopni. Przydatny przy montażu zabudów, płytek i szafek. Gwint statywowy 1/4\". Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zasięg": "20 m",
+      "Dokładność": "±0,3 mm/m",
+      "Wiązka": "czerwona"
+    },
+    "priceNet": 270.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "laser-krzyzowy-zielony",
+    "sku": "LZR-G",
+    "name": "Laser krzyżowy samopoziomujący zielona wiązka",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Laser z dwiema wiązkami: pionową i poziomą, samopoziomowanie w zakresie ±4 stopni. Przydatny przy montażu zabudów, płytek i szafek. Gwint statywowy 1/4\".",
+    "specs": {
+      "Zasięg": "30 m",
+      "Dokładność": "±0,3 mm/m",
+      "Wiązka": "zielona"
+    },
+    "priceNet": 535.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "miara-zwijana-5",
+    "sku": "MZW-5",
+    "name": "Taśma miernicza zwijana 5 m",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Miara z taśmą stalową z powłoką nylonową i hamulcem, klasa dokładności II.",
+    "specs": {
+      "Klasa": "II",
+      "Długość": "5 m"
+    },
+    "priceNet": 27.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "miara-zwijana-5-eco",
+    "sku": "BM-MZW-5",
+    "name": "Taśma miernicza zwijana 5 m",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Miara z taśmą stalową z powłoką nylonową i hamulcem, klasa dokładności II. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Klasa": "II",
+      "Długość": "5 m"
+    },
+    "priceNet": 19.03,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "miara-zwijana-8",
+    "sku": "MZW-8",
+    "name": "Taśma miernicza zwijana 8 m",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Miara z taśmą stalową z powłoką nylonową i hamulcem, klasa dokładności II.",
+    "specs": {
+      "Klasa": "II",
+      "Długość": "8 m"
+    },
+    "priceNet": 43.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "miernik-wilgotnosci",
+    "sku": "MWG",
+    "name": "Miernik wilgotności materiałów budowlanych",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Miernik rezystancyjny z krzywymi dla jastrychu cementowego, anhydrytowego, tynku i drewna. Pokazuje zawartość wody w procentach CM i stan materiału przed układaniem okładzin.",
+    "specs": {
+      "Zakres": "0–100 %",
+      "Materiały": "9 krzywych"
+    },
+    "priceNet": 354.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "multimetr",
+    "sku": "MLM",
+    "name": "Multimetr cyfrowy True RMS",
+    "brand": "Elektra",
+    "category": "pomiarowe",
+    "description": "Multimetr z pomiarem napięcia, prądu, rezystancji, pojemności i temperatury. Automatyczny dobór zakresu.",
+    "specs": {
+      "Kategoria": "CAT III 1000 V"
+    },
+    "priceNet": 222.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "multimetr-eco",
+    "sku": "BM-MLM",
+    "name": "Multimetr cyfrowy True RMS",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Multimetr z pomiarem napięcia, prądu, rezystancji, pojemności i temperatury. Automatyczny dobór zakresu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Kategoria": "CAT III 1000 V"
+    },
+    "priceNet": 151.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "niwelator",
+    "sku": "NIW",
+    "name": "Niwelator laserowy obrotowy z odbiornikiem",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Laser obrotowy z odbiornikiem i łatą do wyznaczania rzędnych na placu budowy i przy wykopach.",
+    "specs": {
+      "Zasięg": "600 m z odbiornikiem"
+    },
+    "priceNet": 2468.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "niwelator-eco",
+    "sku": "BM-NIW",
+    "name": "Niwelator laserowy obrotowy z odbiornikiem",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Laser obrotowy z odbiornikiem i łatą do wyznaczania rzędnych na placu budowy i przy wykopach. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zasięg": "600 m z odbiornikiem"
+    },
+    "priceNet": 1678.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wskaznik-napiecia",
+    "sku": "WNP",
+    "name": "Dwubiegunowy wskaźnik napięcia AC/DC",
+    "brand": "Elektra",
+    "category": "pomiarowe",
+    "description": "Wskaźnik napięcia 12–690 V AC/DC z sygnalizacją LED i dźwiękową, test ciągłości obwodu i kierunku wirowania faz. Kategoria pomiarowa CAT IV 600 V.",
+    "specs": {
+      "Zakres": "12–690 V",
+      "Kategoria": "CAT IV 600 V"
+    },
+    "priceNet": 145.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "bity-32",
+    "sku": "BIT-32",
+    "name": "Zestaw bitów udarowych 32 elementy",
+    "brand": "Vortex",
+    "category": "tarcze-i-koncowki",
+    "description": "Bity udarowe ze strefą skrętną do zakrętarek udarowych. Końcówki PH, PZ, TX i imbusowe oraz magnetyczny uchwyt.",
+    "specs": {
+      "Chwyt": "1/4\"",
+      "Liczba elementów": "32"
+    },
+    "priceNet": 88.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "bity-32-eco",
+    "sku": "BM-BIT-32",
+    "name": "Zestaw bitów udarowych 32 elementy",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Bity udarowe ze strefą skrętną do zakrętarek udarowych. Końcówki PH, PZ, TX i imbusowe oraz magnetyczny uchwyt. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "1/4\"",
+      "Liczba elementów": "32"
+    },
+    "priceNet": 60.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "bity-60",
+    "sku": "BIT-60",
+    "name": "Zestaw bitów udarowych 60 elementów w kasecie",
+    "brand": "Vortex",
+    "category": "tarcze-i-koncowki",
+    "description": "Bity udarowe ze strefą skrętną do zakrętarek udarowych. Końcówki PH, PZ, TX i imbusowe oraz magnetyczny uchwyt.",
+    "specs": {
+      "Chwyt": "1/4\"",
+      "Liczba elementów": "60"
+    },
+    "priceNet": 157.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "bity-60-eco",
+    "sku": "BM-BIT-60",
+    "name": "Zestaw bitów udarowych 60 elementów w kasecie",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Bity udarowe ze strefą skrętną do zakrętarek udarowych. Końcówki PH, PZ, TX i imbusowe oraz magnetyczny uchwyt. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "1/4\"",
+      "Liczba elementów": "60"
+    },
+    "priceNet": 106.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "brzeszczoty-drewno",
+    "sku": "BRZ-W-D",
+    "name": "Brzeszczoty do wyrzynarki do drewna, 5 szt.",
+    "brand": "Vortex",
+    "category": "tarcze-i-koncowki",
+    "description": "Brzeszczoty z chwytem T, opakowanie 5 sztuk.",
+    "specs": {
+      "Chwyt": "T",
+      "Materiał": "drewno"
+    },
+    "priceNet": 29.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "brzeszczoty-drewno-eco",
+    "sku": "BM-BRZ-W-D",
+    "name": "Brzeszczoty do wyrzynarki do drewna, 5 szt.",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Brzeszczoty z chwytem T, opakowanie 5 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "T",
+      "Materiał": "drewno"
+    },
+    "priceNet": 19.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "brzeszczoty-laminat",
+    "sku": "BRZ-W-L",
+    "name": "Brzeszczoty do wyrzynarki do laminatu bez wyrw, 5 szt.",
+    "brand": "Vortex",
+    "category": "tarcze-i-koncowki",
+    "description": "Brzeszczoty z chwytem T, opakowanie 5 sztuk.",
+    "specs": {
+      "Chwyt": "T",
+      "Materiał": "laminat"
+    },
+    "priceNet": 37.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "brzeszczoty-metal",
+    "sku": "BRZ-W-M",
+    "name": "Brzeszczoty do wyrzynarki do metalu, 5 szt.",
+    "brand": "Vortex",
+    "category": "tarcze-i-koncowki",
+    "description": "Brzeszczoty z chwytem T, opakowanie 5 sztuk.",
+    "specs": {
+      "Chwyt": "T",
+      "Materiał": "metal"
+    },
+    "priceNet": 32.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "brzeszczoty-metal-eco",
+    "sku": "BM-BRZ-W-M",
+    "name": "Brzeszczoty do wyrzynarki do metalu, 5 szt.",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Brzeszczoty z chwytem T, opakowanie 5 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "T",
+      "Materiał": "metal"
+    },
+    "priceNet": 21.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "dluto-sds-max-lopatkowe",
+    "sku": "DL-M-80",
+    "name": "Dłuto SDS SDS-max łopatkowe 80 × 400 mm do skuwania płytek",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Dłuto kute ze stali stopowej do młotów i młotowiertarek. Samoostrzące się ostrze.",
+    "specs": {
+      "Chwyt": "SDS-max"
+    },
+    "priceNet": 148.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "dluto-sds-max-lopatkowe-eco",
+    "sku": "BM-DL-M-80",
+    "name": "Dłuto SDS SDS-max łopatkowe 80 × 400 mm do skuwania płytek",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Dłuto kute ze stali stopowej do młotów i młotowiertarek. Samoostrzące się ostrze. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "SDS-max"
+    },
+    "priceNet": 100.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "dluto-sds-plus-plaskie",
+    "sku": "DL-P-20",
+    "name": "Dłuto SDS SDS-plus płaskie 20 × 250 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Dłuto kute ze stali stopowej do młotów i młotowiertarek. Samoostrzące się ostrze.",
+    "specs": {
+      "Chwyt": "SDS-plus"
+    },
+    "priceNet": 37.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "dluto-sds-plus-plaskie-eco",
+    "sku": "BM-DL-P-20",
+    "name": "Dłuto SDS SDS-plus płaskie 20 × 250 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Dłuto kute ze stali stopowej do młotów i młotowiertarek. Samoostrzące się ostrze. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "SDS-plus"
+    },
+    "priceNet": 25.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "dluto-sds-plus-szpic",
+    "sku": "DL-P-SZ",
+    "name": "Dłuto SDS SDS-plus szpicowe 250 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Dłuto kute ze stali stopowej do młotów i młotowiertarek. Samoostrzące się ostrze.",
+    "specs": {
+      "Chwyt": "SDS-plus"
+    },
+    "priceNet": 35.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "koronka-gres-35",
+    "sku": "KD-GRS-35",
+    "name": "Koronka diamentowa do gresu 35 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Koronka z wieńcem diamentowym lutowanym próżniowo, mocowana na szlifierkę kątową M14. Wykonuje otwory pod przepusty rur i puszki w gresie porcelanowym oraz glazurze. Wymaga chłodzenia wodą lub woskiem.",
+    "specs": {
+      "Mocowanie": "M14",
+      "Średnica": "35 mm"
+    },
+    "priceNet": 86.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "koronka-gres-35-eco",
+    "sku": "BM-KD-GRS-35",
+    "name": "Koronka diamentowa do gresu 35 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Koronka z wieńcem diamentowym lutowanym próżniowo, mocowana na szlifierkę kątową M14. Wykonuje otwory pod przepusty rur i puszki w gresie porcelanowym oraz glazurze. Wymaga chłodzenia wodą lub woskiem. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Mocowanie": "M14",
+      "Średnica": "35 mm"
+    },
+    "priceNet": 58.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "koronka-gres-6",
+    "sku": "KD-GRS-6",
+    "name": "Koronka diamentowa do gresu 6 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Koronka z wieńcem diamentowym lutowanym próżniowo, mocowana na szlifierkę kątową M14. Wykonuje otwory pod przepusty rur i puszki w gresie porcelanowym oraz glazurze. Wymaga chłodzenia wodą lub woskiem.",
+    "specs": {
+      "Mocowanie": "M14",
+      "Średnica": "6 mm"
+    },
+    "priceNet": 47.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "koronka-gres-68",
+    "sku": "KD-GRS-68",
+    "name": "Koronka diamentowa do gresu 68 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Koronka z wieńcem diamentowym lutowanym próżniowo, mocowana na szlifierkę kątową M14. Wykonuje otwory pod przepusty rur i puszki w gresie porcelanowym oraz glazurze. Wymaga chłodzenia wodą lub woskiem.",
+    "specs": {
+      "Mocowanie": "M14",
+      "Średnica": "68 mm"
+    },
+    "priceNet": 137.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "koronka-gres-68-eco",
+    "sku": "BM-KD-GRS-68",
+    "name": "Koronka diamentowa do gresu 68 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Koronka z wieńcem diamentowym lutowanym próżniowo, mocowana na szlifierkę kątową M14. Wykonuje otwory pod przepusty rur i puszki w gresie porcelanowym oraz glazurze. Wymaga chłodzenia wodą lub woskiem. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Mocowanie": "M14",
+      "Średnica": "68 mm"
+    },
+    "priceNet": 93.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "papier-scierny-p120",
+    "sku": "PS-P120",
+    "name": "Krążki ścierne na rzep 125 mm P120, 50 szt.",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Krążki ścierne z korundem na podkładzie papierowym, z otworami odsysającymi. Opakowanie 50 sztuk.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P120"
+    },
+    "priceNet": 39.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "papier-scierny-p120-eco",
+    "sku": "BM-PS-P120",
+    "name": "Krążki ścierne na rzep 125 mm P120, 50 szt.",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Krążki ścierne z korundem na podkładzie papierowym, z otworami odsysającymi. Opakowanie 50 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P120"
+    },
+    "priceNet": 26.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "papier-scierny-p240",
+    "sku": "PS-P240",
+    "name": "Krążki ścierne na rzep 125 mm P240, 50 szt.",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Krążki ścierne z korundem na podkładzie papierowym, z otworami odsysającymi. Opakowanie 50 sztuk.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P240"
+    },
+    "priceNet": 41.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "papier-scierny-p80",
+    "sku": "PS-P80",
+    "name": "Krążki ścierne na rzep 125 mm P80, 50 szt.",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Krążki ścierne z korundem na podkładzie papierowym, z otworami odsysającymi. Opakowanie 50 sztuk.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P80"
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "szczotka-druciana",
+    "sku": "SZD",
+    "name": "Szczotka druciana doczołowa",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Szczotka z drutu stalowego skręcanego do szlifierki kątowej M14. Oczyszcza stal z korozji, zgorzeliny i łuszczących się powłok.",
+    "specs": {
+      "Średnica": "100 mm",
+      "Gwint": "M14"
+    },
+    "priceNet": 33.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "szczotka-druciana-eco",
+    "sku": "BM-SZD",
+    "name": "Szczotka druciana doczołowa",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Szczotka z drutu stalowego skręcanego do szlifierki kątowej M14. Oczyszcza stal z korozji, zgorzeliny i łuszczących się powłok. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica": "100 mm",
+      "Gwint": "M14"
+    },
+    "priceNet": 22.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-diamentowa-125",
+    "sku": "TD-SEG-125",
+    "name": "Tarcza diamentowa segmentowa 125 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza tnąca z segmentami diamentowymi do betonu, cegły i kostki brukowej. Praca na sucho z przerwami na chłodzenie.",
+    "specs": {
+      "Otwór": "22,23 mm",
+      "Średnica": "125 mm"
+    },
+    "priceNet": 79.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-diamentowa-230",
+    "sku": "TD-SEG-230",
+    "name": "Tarcza diamentowa segmentowa 230 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza tnąca z segmentami diamentowymi do betonu, cegły i kostki brukowej. Praca na sucho z przerwami na chłodzenie.",
+    "specs": {
+      "Otwór": "22,23 mm",
+      "Średnica": "230 mm"
+    },
+    "priceNet": 159.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-diamentowa-230-eco",
+    "sku": "BM-TD-SEG-230",
+    "name": "Tarcza diamentowa segmentowa 230 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza tnąca z segmentami diamentowymi do betonu, cegły i kostki brukowej. Praca na sucho z przerwami na chłodzenie. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Otwór": "22,23 mm",
+      "Średnica": "230 mm"
+    },
+    "priceNet": 108.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-diamentowa-350",
+    "sku": "TD-SEG-350",
+    "name": "Tarcza diamentowa segmentowa 350 mm do przecinarki",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza tnąca z segmentami diamentowymi do betonu, cegły i kostki brukowej. Praca na sucho z przerwami na chłodzenie.",
+    "specs": {
+      "Otwór": "25,4 mm",
+      "Średnica": "350 mm"
+    },
+    "priceNet": 450.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-do-ciecia-stali-125",
+    "sku": "TC-INOX-125",
+    "name": "Tarcza do cięcia stali i inox 125 × 1,0 mm, 10 szt.",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Cienka tarcza korundowa do szybkiego cięcia profili, prętów i blach ze stali nierdzewnej. Opakowanie 10 sztuk.",
+    "specs": {
+      "Grubość": "1,0 mm",
+      "Średnica": "125 mm"
+    },
+    "priceNet": 58.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "tarcza-do-ciecia-stali-230",
+    "sku": "TC-INOX-230",
+    "name": "Tarcza do cięcia stali i inox 230 × 1,9 mm, 10 szt.",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Cienka tarcza korundowa do szybkiego cięcia profili, prętów i blach ze stali nierdzewnej. Opakowanie 10 sztuk.",
+    "specs": {
+      "Grubość": "1,9 mm",
+      "Średnica": "230 mm"
+    },
+    "priceNet": 119.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "tarcza-do-ciecia-stali-230-eco",
+    "sku": "BM-TC-INOX-230",
+    "name": "Tarcza do cięcia stali i inox 230 × 1,9 mm, 10 szt.",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Cienka tarcza korundowa do szybkiego cięcia profili, prętów i blach ze stali nierdzewnej. Opakowanie 10 sztuk. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Grubość": "1,9 mm",
+      "Średnica": "230 mm"
+    },
+    "priceNet": 81.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "tarcza-garnkowa-diament-125",
+    "sku": "TD-GRN-125",
+    "name": "Tarcza garnkowa diamentowa do betonu 125 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Diamentowa tarcza garnkowa z segmentami w układzie podwójnym do szlifowania betonu, lastryko i kamienia naturalnego. Wyrównuje progi i nierówności powierzchni.",
+    "specs": {
+      "Mocowanie": "22,23 mm",
+      "Średnica": "125 mm"
+    },
+    "priceNet": 217.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-garnkowa-diament-125-eco",
+    "sku": "BM-TD-GRN-125",
+    "name": "Tarcza garnkowa diamentowa do betonu 125 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Diamentowa tarcza garnkowa z segmentami w układzie podwójnym do szlifowania betonu, lastryko i kamienia naturalnego. Wyrównuje progi i nierówności powierzchni. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Mocowanie": "22,23 mm",
+      "Średnica": "125 mm"
+    },
+    "priceNet": 147.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-garnkowa-diament-180",
+    "sku": "TD-GRN-180",
+    "name": "Tarcza garnkowa diamentowa do betonu 180 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Diamentowa tarcza garnkowa z segmentami w układzie podwójnym do szlifowania betonu, lastryko i kamienia naturalnego. Wyrównuje progi i nierówności powierzchni.",
+    "specs": {
+      "Mocowanie": "22,23 mm",
+      "Średnica": "180 mm"
+    },
+    "priceNet": 334.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-garnkowa-diament-180-eco",
+    "sku": "BM-TD-GRN-180",
+    "name": "Tarcza garnkowa diamentowa do betonu 180 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Diamentowa tarcza garnkowa z segmentami w układzie podwójnym do szlifowania betonu, lastryko i kamienia naturalnego. Wyrównuje progi i nierówności powierzchni. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Mocowanie": "22,23 mm",
+      "Średnica": "180 mm"
+    },
+    "priceNet": 227.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-gres",
+    "sku": "TD-GRS",
+    "name": "Tarcza diamentowa ciągła do gresu",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza z ciągłym, cienkim wieńcem diamentowym zapewnia czyste krawędzie bez wykruszeń. Przeznaczona do gresu porcelanowego, glazury i klinkieru.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Grubość wieńca": "1,2 mm"
+    },
+    "priceNet": 119.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-gres-eco",
+    "sku": "BM-TD-GRS",
+    "name": "Tarcza diamentowa ciągła do gresu",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza z ciągłym, cienkim wieńcem diamentowym zapewnia czyste krawędzie bez wykruszeń. Przeznaczona do gresu porcelanowego, glazury i klinkieru. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Grubość wieńca": "1,2 mm"
+    },
+    "priceNet": 81.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-listkowa-p120",
+    "sku": "TL-P120",
+    "name": "Tarcza listkowa 125 mm P120",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza listkowa z płótnem cyrkonowym do usuwania zgorzeliny, wyrównywania spoin i fazowania krawędzi stali.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P120"
+    },
+    "priceNet": 14.95,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-listkowa-p120-eco",
+    "sku": "BM-TL-P120",
+    "name": "Tarcza listkowa 125 mm P120",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza listkowa z płótnem cyrkonowym do usuwania zgorzeliny, wyrównywania spoin i fazowania krawędzi stali. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P120"
+    },
+    "priceNet": 10.17,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-listkowa-p40",
+    "sku": "TL-P40",
+    "name": "Tarcza listkowa 125 mm P40",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza listkowa z płótnem cyrkonowym do usuwania zgorzeliny, wyrównywania spoin i fazowania krawędzi stali.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P40"
+    },
+    "priceNet": 14.31,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-listkowa-p80",
+    "sku": "TL-P80",
+    "name": "Tarcza listkowa 125 mm P80",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza listkowa z płótnem cyrkonowym do usuwania zgorzeliny, wyrównywania spoin i fazowania krawędzi stali.",
+    "specs": {
+      "Średnica": "125 mm",
+      "Gradacja": "P80"
+    },
+    "priceNet": 14.11,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-pcd-125",
+    "sku": "TD-PCD-125",
+    "name": "Tarcza garnkowa PCD 125 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza garnkowa z segmentami polikrystalicznego diamentu PCD. Zdziera resztki zapraw, mas samopoziomujących, lepików bitumicznych i powłok epoksydowych z betonu. Segmenty nie zapychają się przy materiałach elastycznych.",
+    "specs": {
+      "Mocowanie": "M14 / 22,23 mm",
+      "Średnica": "125 mm"
+    },
+    "priceNet": 378.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "tarcza-pcd-180",
+    "sku": "TD-PCD-180",
+    "name": "Tarcza garnkowa PCD 180 mm",
+    "brand": "Granit Pro",
+    "category": "tarcze-i-koncowki",
+    "description": "Tarcza garnkowa z segmentami polikrystalicznego diamentu PCD. Zdziera resztki zapraw, mas samopoziomujących, lepików bitumicznych i powłok epoksydowych z betonu. Segmenty nie zapychają się przy materiałach elastycznych.",
+    "specs": {
+      "Mocowanie": "M14 / 22,23 mm",
+      "Średnica": "180 mm"
+    },
+    "priceNet": 593.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-drewno",
+    "sku": "WD",
+    "name": "Wiertła do drewna z centrującym ostrzem",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertła spiralne z ostrzem centrującym i podcinaczami do czystych otworów w drewnie i płytach meblowych. Zestaw 8 sztuk 3–10 mm.",
+    "specs": {
+      "Zawartość": "3, 4, 5, 6, 7, 8, 9, 10 mm"
+    },
+    "priceNet": 37.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "wiertla-drewno-eco",
+    "sku": "BM-WD",
+    "name": "Wiertła do drewna z centrującym ostrzem",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertła spiralne z ostrzem centrującym i podcinaczami do czystych otworów w drewnie i płytach meblowych. Zestaw 8 sztuk 3–10 mm. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zawartość": "3, 4, 5, 6, 7, 8, 9, 10 mm"
+    },
+    "priceNet": 25.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "wiertla-hss-zestaw-19",
+    "sku": "WH-SET19",
+    "name": "Wiertła do metalu HSS-Co zestaw 19 szt. 1–10 mm",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertła ze stali szybkotnącej z dodatkiem kobaltu, szlifowane, kąt wierzchołkowy 135 stopni. Do stali nierdzewnej, żeliwa i stali konstrukcyjnej.",
+    "specs": {
+      "Norma": "DIN 338",
+      "Zawartość": "1–10 mm co 0,5"
+    },
+    "priceNet": 121.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "wiertla-hss-zestaw-25",
+    "sku": "WH-SET25",
+    "name": "Wiertła do metalu HSS-Co zestaw 25 szt. 1–13 mm",
+    "brand": "Stalmet",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertła ze stali szybkotnącej z dodatkiem kobaltu, szlifowane, kąt wierzchołkowy 135 stopni. Do stali nierdzewnej, żeliwa i stali konstrukcyjnej.",
+    "specs": {
+      "Norma": "DIN 338",
+      "Zawartość": "1–13 mm co 0,5"
+    },
+    "priceNet": 187.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "wiertla-sds-10",
+    "sku": "WS-10-210",
+    "name": "Wiertło do betonu SDS-plus 10 × 210 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Średnica": "10 mm",
+      "Długość": "210 mm"
+    },
+    "priceNet": 18.36,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-sds-10-eco",
+    "sku": "BM-WS-10-210",
+    "name": "Wiertło do betonu SDS-plus 10 × 210 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Średnica": "10 mm",
+      "Długość": "210 mm"
+    },
+    "priceNet": 12.48,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-sds-12",
+    "sku": "WS-12-260",
+    "name": "Wiertło do betonu SDS-plus 12 × 260 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Średnica": "12 mm",
+      "Długość": "260 mm"
+    },
+    "priceNet": 23.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-sds-6",
+    "sku": "WS-6-160",
+    "name": "Wiertło do betonu SDS-plus 6 × 160 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Średnica": "6 mm",
+      "Długość": "160 mm"
+    },
+    "priceNet": 11.69,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-sds-8",
+    "sku": "WS-8-160",
+    "name": "Wiertło do betonu SDS-plus 8 × 160 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Średnica": "8 mm",
+      "Długość": "160 mm"
+    },
+    "priceNet": 14.04,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-sds-8-eco",
+    "sku": "BM-WS-8-160",
+    "name": "Wiertło do betonu SDS-plus 8 × 160 mm",
+    "brand": "Budmax",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Średnica": "8 mm",
+      "Długość": "160 mm"
+    },
+    "priceNet": 9.55,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wiertla-sds-zestaw",
+    "sku": "WS-SET5",
+    "name": "Wiertło do betonu SDS-plus zestaw 5 szt. 5–12 mm",
+    "brand": "Kord",
+    "category": "tarcze-i-koncowki",
+    "description": "Wiertło czteroostrzowe z węglikiem spiekanym do betonu, w tym zbrojonego, i kamienia. Spirala o dużym skoku szybko odprowadza urobek.",
+    "specs": {
+      "Chwyt": "SDS-plus",
+      "Zawartość": "5, 6, 8, 10, 12 mm"
+    },
+    "priceNet": 69.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "farba-do-sufitow",
+    "sku": "FSF",
+    "name": "Farba sufitowa z wydłużonym czasem otwartym",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Biała farba akrylowa o wydłużonym czasie otwartym, łączy się z poprzednim pasem bez śladów łączenia. Bardzo niski połysk maskuje drobne nierówności.",
+    "specs": {
+      "Pojemność": "10 l",
+      "Kolor": "biały"
+    },
+    "priceNet": 96.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "farba-lateksowa-10l",
+    "sku": "FLT-10L",
+    "name": "Farba lateksowa do ścian i sufitów 10 l",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Głęboko matowa farba lateksowa o wysokiej sile krycia, odporna na szorowanie klasy 2.",
+    "specs": {
+      "Kolor": "biały",
+      "Pojemność": "10 l"
+    },
+    "priceNet": 232.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "farba-lateksowa-5l",
+    "sku": "FLT-5L",
+    "name": "Farba lateksowa do ścian i sufitów 5 l",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Głęboko matowa farba lateksowa o wysokiej sile krycia, odporna na szorowanie klasy 2.",
+    "specs": {
+      "Kolor": "biały",
+      "Pojemność": "5 l"
+    },
+    "priceNet": 127.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "folia-malarska",
+    "sku": "FOL",
+    "name": "Folia ochronna malarska 4 × 5 m",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Cienka folia z HDPE do osłaniania mebli i podłóg podczas prac remontowych.",
+    "specs": {
+      "Wymiar": "4 × 5 m"
+    },
+    "priceNet": 7.88,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "lakier-do-drewna",
+    "sku": "LKD",
+    "name": "Lakier poliuretanowy do parkietu",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Wodny lakier poliuretanowy o wysokiej odporności na ścieranie do podłóg drewnianych i schodów.",
+    "specs": {
+      "Pojemność": "5 l",
+      "Połysk": "półmat"
+    },
+    "priceNet": 155.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "listwa-przypodlogowa",
+    "sku": "LPD",
+    "name": "Listwa przypodłogowa MDF biała",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Listwa z MDF foliowana na biało, wysokość 80 mm, długość 2,4 m, z kanałem na przewody.",
+    "specs": {
+      "Wysokość": "80 mm",
+      "Długość": "2,4 m"
+    },
+    "priceNet": 19.41,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "olej-do-drewna",
+    "sku": "OLD",
+    "name": "Olej do tarasów",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Olej z filtrem UV do impregnacji desek tarasowych z drewna egzotycznego i modrzewia.",
+    "specs": {
+      "Pojemność": "2,5 l"
+    },
+    "priceNet": 98.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "pedzel-100",
+    "sku": "PDZ-100",
+    "name": "Pędzel płaski z włosiem syntetycznym 100 mm",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Pędzel do farb wodnych i rozpuszczalnikowych, włosie syntetyczne nie gubi się podczas pracy.",
+    "specs": {
+      "Szerokość": "100 mm"
+    },
+    "priceNet": 24.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pedzel-50",
+    "sku": "PDZ-50",
+    "name": "Pędzel płaski z włosiem syntetycznym 50 mm",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Pędzel do farb wodnych i rozpuszczalnikowych, włosie syntetyczne nie gubi się podczas pracy.",
+    "specs": {
+      "Szerokość": "50 mm"
+    },
+    "priceNet": 15.4,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "plyta-gk-h2",
+    "sku": "PGK-H2",
+    "name": "Płyta gipsowo-kartonowa 12,5 mm impregnowana H2",
+    "brand": "Betomix",
+    "category": "wykonczenia",
+    "description": "Płyta do ścianek działowych i sufitów podwieszanych, 1200 × 2600 mm.",
+    "specs": {
+      "Wymiar": "1200 × 2600 mm",
+      "Typ": "H2"
+    },
+    "priceNet": 38.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "plyta-gk-std",
+    "sku": "PGK-A",
+    "name": "Płyta gipsowo-kartonowa 12,5 mm standardowa",
+    "brand": "Betomix",
+    "category": "wykonczenia",
+    "description": "Płyta do ścianek działowych i sufitów podwieszanych, 1200 × 2600 mm.",
+    "specs": {
+      "Wymiar": "1200 × 2600 mm",
+      "Typ": "A"
+    },
+    "priceNet": 29.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "profil-cw",
+    "sku": "PCW",
+    "name": "Profil do zabudów CW 50",
+    "brand": "Betomix",
+    "category": "wykonczenia",
+    "description": "Profil stalowy ocynkowany do szkieletów ścianek działowych, długość 3 m.",
+    "specs": {
+      "Długość": "3 m"
+    },
+    "priceNet": 15.43,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tasma-malarska-25",
+    "sku": "TML-25",
+    "name": "Taśma malarska papierowa 25 mm",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Taśma maskująca odporna na UV, usuwana bez śladów do 14 dni.",
+    "specs": {
+      "Długość": "50 m",
+      "Szerokość": "25 mm"
+    },
+    "priceNet": 8.79,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "tasma-malarska-48",
+    "sku": "TML-48",
+    "name": "Taśma malarska papierowa 48 mm",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Taśma maskująca odporna na UV, usuwana bez śladów do 14 dni.",
+    "specs": {
+      "Długość": "50 m",
+      "Szerokość": "48 mm"
+    },
+    "priceNet": 14.92,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "walek-mikrofibra-18",
+    "sku": "WAL-18",
+    "name": "Wałek malarski z mikrofibry 18 cm",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Wałek z mikrofibry o runie 12 mm, równomiernie oddaje farbę lateksową i akrylową.",
+    "specs": {
+      "Run": "12 mm",
+      "Szerokość": "18 cm"
+    },
+    "priceNet": 29.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "walek-mikrofibra-25",
+    "sku": "WAL-25",
+    "name": "Wałek malarski z mikrofibry 25 cm",
+    "brand": "Paleta",
+    "category": "wykonczenia",
+    "description": "Wałek z mikrofibry o runie 12 mm, równomiernie oddaje farbę lateksową i akrylową.",
+    "specs": {
+      "Run": "12 mm",
+      "Szerokość": "25 cm"
+    },
+    "priceNet": 39.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  }
+]
