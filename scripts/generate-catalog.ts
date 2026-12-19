@@ -33,7 +33,7 @@ function roundPrice(p: number): number {
 }
 
 /** A cheaper "economy" line for selected categories, as many B2B wholesalers carry two brands. */
-const ECONOMY_CATEGORIES = new Set(['elektronarzedzia', 'narzedzia-reczne', 'bhp', 'pomiarowe', 'tarcze-i-koncowki', 'mocowania', 'elektryka', 'hydraulika']);
+const ECONOMY_CATEGORIES = new Set(['elektronarzedzia', 'narzedzia-reczne', 'bhp', 'pomiarowe', 'tarcze-i-koncowki', 'mocowania', 'elektryka', 'hydraulika', 'spawalnictwo', 'pneumatyka', 'transport-i-dostep']);
 const ECONOMY_BRAND = 'Budmax';
 
 function expand(t: Template): Product[] {

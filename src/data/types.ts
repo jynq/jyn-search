@@ -9,6 +9,10 @@ export const CATEGORIES = [
   'hydraulika',
   'elektryka',
   'wykonczenia',
+  'izolacje',
+  'spawalnictwo',
+  'pneumatyka',
+  'transport-i-dostep',
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];
