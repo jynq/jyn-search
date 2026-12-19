@@ -1,9 +1,4 @@
-/**
- * The search quality eval as a test. It uses precomputed query vectors
- * (tests/fixtures, made by `npm run embed:queries`), so it needs no model download.
- * Thresholds sit a little under the current numbers; a change that makes search
- * worse fails CI. `npm run eval` prints the full report.
- */
+/** Search quality eval as a test, on precomputed query vectors. Thresholds sit just under current numbers. */
 import { describe, expect, it } from 'vitest';
 import { runEval } from '../src/search/evaluate';
 import { loadEngine, loadQueries, loadQueryVectors } from '../scripts/node-assets';

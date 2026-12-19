@@ -1,10 +1,4 @@
-/**
- * Expands hand-written templates into data/catalog.json.
- * Deterministic: the same templates always give the same catalog (seeded by product id),
- * so eval queries can reference product ids safely.
- *
- * Usage: npm run catalog
- */
+/** Expands templates into data/catalog.json. Deterministic (seeded by product id), so eval queries can reference ids. */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { Product, Stock } from '../src/data/types';

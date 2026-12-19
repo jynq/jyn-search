@@ -1,13 +1,13 @@
 import type { Product } from '../data/types';
 import { type Filters, matchesFilters } from './filters';
 import { type FusedItem, type Mode, RRF_K, fuse } from './fusion';
-import { createLexicalIndex, type LexicalIndex } from './lexical';
+import { createLexicalIndex, type LexicalHit, type LexicalIndex } from './lexical';
 import { splitSentences } from './text';
 import { similarities, type VectorStore } from './vector';
 
 export type SearchOptions = {
   mode: Mode;
-  /** 0..1, share of the vector list in hybrid mode. */
+  /** Share of the vector list in hybrid mode, 0..1. */
   vectorWeight: number;
   filters: Filters;
   limit: number;
@@ -19,70 +19,64 @@ export const DEFAULT_OPTIONS: Omit<SearchOptions, 'filters'> = {
   limit: 30,
 };
 
-/** Tuning knobs, set from the eval (see scripts/eval.ts). */
+/** Ranking knobs. Each one was measured with `npm run eval` and `npm run ablation`. */
 export const TUNING = {
-  /** Cosine similarity below which a product is not considered a semantic match at all. */
   minSimilarity: 0.3,
-  /** At most this many semantic candidates enter fusion. */
   maxVectorCandidates: 40,
   /**
-   * Score a product by max(whole-product similarity, best single-sentence similarity).
-   * A long description averages its meaning out; one precise sentence often matches a problem better.
+   * Score a product by max(whole-product similarity, best sentence similarity): a long
+   * description averages its meaning out, one precise sentence often matches a problem better.
    */
   sentenceMaxSim: true,
-  /**
-   * Sentences shorter than this (in words) are ignored by sentenceMaxSim: short generic
-   * sentences ("Wymaga chłodzenia wodą.") look similar to almost any short query.
-   */
+  /** Short generic sentences ("Wymaga chłodzenia wodą.") look similar to almost any short query. */
   sentenceMinWords: 8,
-  /** Scale each lexical hit's RRF contribution by coverage², see search(). */
+  /** Weigh lexical hits by coverage², so sharing one word with a long query barely counts. */
   lexicalConfidence: true,
 };
 
 export type SearchResult = {
   product: Product;
-  /** 0..1 relative to the best result of this query. */
   relevance: number;
   fused: FusedItem;
   lexicalTerms: string[];
   exactSku: boolean;
-  /** Index into splitSentences(product.description) of the closest sentence, if computed. */
   bestSentence: number | null;
   bestSentenceSimilarity: number | null;
 };
 
 export type SearchResponse = {
   results: SearchResult[];
-  /** Matches before the limit was applied (after filters). */
   total: number;
   timings: { lexicalMs: number; vectorMs: number; fusionMs: number };
 };
 
 export type SentenceIndex = {
   store: VectorStore;
-  /** For each sentence vector, the product index it belongs to. */
   productIndex: number[];
-  /** For each sentence vector, its position within the product description. */
   sentenceIndex: number[];
 };
 
-const now = () => performance.now();
+type VectorScores = { products: Float32Array; sentences: Float32Array | null };
 
 /**
  * Hybrid: share of the best possible RRF score (rank 1 in both lists), so a product found by
- * both methods reads ~100% and one found only by meaning reads ~60%. Single modes: relative to the top hit.
+ * both methods reads ~100% and one found only by meaning ~60%. Single modes: relative to the top hit.
  */
 function relevance(f: FusedItem, best: number, mode: Mode): number {
   const raw = mode === 'hybrid' ? f.score * (RRF_K + 1) : f.score / best;
   return Math.max(0, Math.min(1, raw));
 }
 
+function toRanked(h: LexicalHit) {
+  const confidence = h.exactSku || !TUNING.lexicalConfidence ? 1 : h.coverage ** 2;
+  return { id: h.id, score: h.score, confidence };
+}
+
 export class SearchEngine {
   readonly products: Product[];
   private readonly lexical: LexicalIndex;
   private readonly byId: Map<string, number>;
-  private readonly sentencesByProduct: Map<number, number[]>;
-  /** Word count of each sentence vector, for TUNING.sentenceMinWords. */
+  private readonly sentencesByProduct: number[][];
   private readonly sentenceWords: number[];
 
   constructor(
@@ -96,15 +90,13 @@ export class SearchEngine {
     this.products = products;
     this.lexical = createLexicalIndex(products);
     this.byId = new Map(products.map((p, i) => [p.id, i]));
-    this.sentencesByProduct = new Map();
-    this.sentenceWords =
-      sentences?.productIndex.map(
-        (p, s) => splitSentences(products[p].description)[sentences.sentenceIndex[s]]?.split(/\s+/).length ?? 0,
-      ) ?? [];
+
+    const wordCounts = products.map((p) => splitSentences(p.description).map((s) => s.split(/\s+/).length));
+    this.sentencesByProduct = products.map(() => []);
+    this.sentenceWords = [];
     sentences?.productIndex.forEach((p, s) => {
-      const list = this.sentencesByProduct.get(p) ?? [];
-      list.push(s);
-      this.sentencesByProduct.set(p, list);
+      this.sentencesByProduct[p].push(s);
+      this.sentenceWords.push(wordCounts[p][sentences.sentenceIndex[s]] ?? 0);
     });
   }
 
@@ -112,54 +104,34 @@ export class SearchEngine {
     return this.vectors != null;
   }
 
-  /**
-   * @param queryVector normalized query embedding, or null when the model is not ready yet
-   *   (the engine then falls back to lexical results only).
-   */
+  /** Without a query vector (model still loading) hybrid search falls back to lexical. */
   search(query: string, queryVector: Float32Array | null, opts: SearchOptions): SearchResponse {
-    const t0 = now();
-    const lexHits = opts.mode === 'semantic' ? [] : this.lexical.search(query);
-    const t1 = now();
+    const mode: Mode = opts.mode === 'hybrid' && !queryVector ? 'lexical' : opts.mode;
 
-    let vecHits: { id: string; score: number }[] = [];
-    if (opts.mode !== 'lexical' && queryVector && this.vectors) {
-      const sims = similarities(this.vectors, queryVector);
-      if (TUNING.sentenceMaxSim && this.sentences) {
-        const sentSims = similarities(this.sentences.store, queryVector);
-        this.sentences.productIndex.forEach((p, s) => {
-          if (this.sentenceWords[s] >= TUNING.sentenceMinWords && sentSims[s] > sims[p]) sims[p] = sentSims[s];
-        });
-      }
-      const order = Array.from(sims.keys()).sort((a, b) => sims[b] - sims[a]);
-      vecHits = order
-        .filter((i) => sims[i] >= TUNING.minSimilarity)
-        .slice(0, TUNING.maxVectorCandidates)
-        .map((i) => ({ id: this.products[i].id, score: sims[i] }));
-    }
-    const t2 = now();
+    const t0 = performance.now();
+    const lexHits = mode === 'semantic' ? [] : this.lexical.search(query);
+    const t1 = performance.now();
+    const scores = mode !== 'lexical' && queryVector ? this.vectorScores(queryVector) : null;
+    const vecHits = scores ? this.vectorCandidates(scores) : [];
+    const t2 = performance.now();
 
-    const effectiveMode = opts.mode === 'hybrid' && !queryVector ? 'lexical' : opts.mode;
-    // Lexical hits that cover only part of the query count for less: "kołki 8 mm" matched fully beats
-    // a product that happens to share one word with a long problem description.
-    const lexRanked = lexHits.map((h) => ({ id: h.id, score: h.score, confidence: h.exactSku || !TUNING.lexicalConfidence ? 1 : h.coverage ** 2 }));
-    const fused = fuse(lexRanked, vecHits, {
-      mode: effectiveMode,
+    const fused = fuse(lexHits.map(toRanked), vecHits, {
+      mode,
       vectorWeight: opts.vectorWeight,
       pinned: lexHits.filter((h) => h.exactSku).map((h) => h.id),
     });
-    const termsById = new Map(lexHits.map((h) => [h.id, h]));
-
-    const filtered = fused.filter((f) => matchesFilters(this.products[this.byId.get(f.id)!], opts.filters));
+    const lexById = new Map(lexHits.map((h) => [h.id, h]));
+    const filtered = fused.filter((f) => matchesFilters(this.product(f.id), opts.filters));
     const top = filtered.slice(0, opts.limit);
     const best = top[0]?.score || 1;
 
     const results = top.map((f): SearchResult => {
       const idx = this.byId.get(f.id)!;
-      const lex = termsById.get(f.id);
-      const sentence = queryVector ? this.bestSentence(idx, queryVector) : null;
+      const lex = lexById.get(f.id);
+      const sentence = scores ? this.bestSentence(idx, scores) : null;
       return {
         product: this.products[idx],
-        relevance: lex?.exactSku ? 1 : relevance(f, best, effectiveMode),
+        relevance: lex?.exactSku ? 1 : relevance(f, best, mode),
         fused: f,
         lexicalTerms: lex?.terms ?? [],
         exactSku: lex?.exactSku ?? false,
@@ -167,7 +139,7 @@ export class SearchEngine {
         bestSentenceSimilarity: sentence?.similarity ?? null,
       };
     });
-    const t3 = now();
+    const t3 = performance.now();
 
     return {
       results,
@@ -176,22 +148,36 @@ export class SearchEngine {
     };
   }
 
-  private bestSentence(productIdx: number, q: Float32Array): { index: number; similarity: number } | null {
-    if (!this.sentences) return null;
-    const list = this.sentencesByProduct.get(productIdx);
-    if (!list) return null;
-    const { store, sentenceIndex } = this.sentences;
-    let best = -Infinity;
-    let bestS = -1;
-    for (const s of list) {
-      let dot = 0;
-      const off = s * store.dim;
-      for (let d = 0; d < store.dim; d++) dot += store.data[off + d] * q[d];
-      if (dot > best) {
-        best = dot;
-        bestS = s;
-      }
+  private product(id: string): Product {
+    return this.products[this.byId.get(id)!];
+  }
+
+  private vectorScores(query: Float32Array): VectorScores | null {
+    if (!this.vectors) return null;
+    const products = similarities(this.vectors, query);
+    const sentences = this.sentences ? similarities(this.sentences.store, query) : null;
+    if (TUNING.sentenceMaxSim && this.sentences && sentences) {
+      this.sentences.productIndex.forEach((p, s) => {
+        if (this.sentenceWords[s] >= TUNING.sentenceMinWords && sentences[s] > products[p]) products[p] = sentences[s];
+      });
     }
-    return bestS < 0 ? null : { index: sentenceIndex[bestS], similarity: best };
+    return { products, sentences };
+  }
+
+  private vectorCandidates({ products: sims }: VectorScores) {
+    return Array.from(sims.keys())
+      .filter((i) => sims[i] >= TUNING.minSimilarity)
+      .sort((a, b) => sims[b] - sims[a])
+      .slice(0, TUNING.maxVectorCandidates)
+      .map((i) => ({ id: this.products[i].id, score: sims[i] }));
+  }
+
+  private bestSentence(productIdx: number, { sentences }: VectorScores): { index: number; similarity: number } | null {
+    if (!sentences || !this.sentences) return null;
+    let bestS = -1;
+    for (const s of this.sentencesByProduct[productIdx]) {
+      if (bestS < 0 || sentences[s] > sentences[bestS]) bestS = s;
+    }
+    return bestS < 0 ? null : { index: this.sentences.sentenceIndex[bestS], similarity: sentences[bestS] };
   }
 }

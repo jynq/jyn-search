@@ -61,6 +61,5 @@ export const en: Record<MessageKey, string> = {
   'theme.light': 'Light',
   'theme.dark': 'Dark',
   'lang.toggle': 'Language',
-  'footer.about':
-    'Portfolio project: React, TypeScript, Web Worker, Transformers.js, MiniSearch. Product data is generated.',
+  'footer.about': 'Product data is generated.',
 };

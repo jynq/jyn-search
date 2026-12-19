@@ -1,9 +1,4 @@
-/**
- * Embeds the eval queries into tests/fixtures, so `npm test` runs without
- * downloading the model and gives the same numbers every time.
- *
- * Usage: npm run embed:queries
- */
+/** Embeds eval queries into tests/fixtures, so `npm test` needs no model download. */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { loadEmbedder } from '../src/search/embedder';
@@ -12,7 +7,7 @@ import { encodeVectors } from '../src/search/vector';
 import { PATHS, type QueryFixtureMeta, loadQueries } from './node-assets';
 
 const queries = loadQueries();
-const embedder = await loadEmbedder({ device: 'cpu' });
+const embedder = await loadEmbedder('cpu');
 const vectors = await embedder.embed(
   queries.map((q) => q.q),
   'query',

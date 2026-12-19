@@ -1,18 +1,17 @@
-export type Mode = 'lexical' | 'semantic' | 'hybrid';
+export const MODES = ['lexical', 'semantic', 'hybrid'] as const;
+export type Mode = (typeof MODES)[number];
 
-/** RRF constant. 60 is the value from the original paper and works well in practice. */
+/** 60 is the value from the original RRF paper and works well in practice. */
 export const RRF_K = 60;
 
 export type RankedId = {
   id: string;
   score: number;
-  /** Optional 0..1 confidence that scales this item's contribution in hybrid mode (e.g. lexical query coverage). */
   confidence?: number;
 };
 
 export type FusedItem = {
   id: string;
-  /** Final fused score (RRF, or the raw score in single-mode). */
   score: number;
   lexical: { rank: number; score: number; confidence: number } | null;
   vector: { rank: number; score: number; confidence: number } | null;
@@ -20,11 +19,9 @@ export type FusedItem = {
 
 export type FusionOptions = {
   mode: Mode;
-  /** Weight of the vector list in hybrid mode, 0..1. Lexical gets 1 - vectorWeight. */
   vectorWeight: number;
-  /** RRF constant, defaults to RRF_K. */
   k?: number;
-  /** Ids that must go first regardless of score (exact SKU hits). */
+  /** Ids that go first regardless of score (exact SKU hits). */
   pinned?: string[];
 };
 

@@ -1,7 +1,4 @@
-/**
- * Turns ranking features off one at a time and reports hybrid MRR, to show what each one adds.
- * Usage: npm run ablation
- */
+/** Turns ranking features off one at a time and reports hybrid MRR. */
 import { TUNING } from '../src/search/engine';
 import { runEval } from '../src/search/evaluate';
 import { LEXICAL_TUNING } from '../src/search/lexical';

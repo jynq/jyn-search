@@ -59,8 +59,7 @@ export const pl = {
   'theme.light': 'Jasny',
   'theme.dark': 'Ciemny',
   'lang.toggle': 'Język',
-  'footer.about':
-    'Projekt portfolio: React, TypeScript, Web Worker, Transformers.js, MiniSearch. Dane produktów są wygenerowane.',
+  'footer.about': 'Dane produktów są wygenerowane.',
 } as const;
 
 export type MessageKey = keyof typeof pl;

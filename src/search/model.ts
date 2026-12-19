@@ -5,7 +5,7 @@
  *
  * Candidates were compared with `npm run eval` (see README, "Choosing the model").
  */
-export const MODELS = {
+const MODELS = {
   'minilm-l12': {
     id: 'Xenova/paraphrase-multilingual-MiniLM-L12-v2',
     dtype: 'q8',
@@ -43,7 +43,7 @@ export type ModelKey = keyof typeof MODELS;
 /** Build scripts can try another model with EMBEDDING_MODEL=e5-small; the app always uses the default. */
 const envKey = typeof process !== 'undefined' ? (process.env?.EMBEDDING_MODEL as ModelKey | undefined) : undefined;
 
-export const DEFAULT_MODEL: ModelKey = 'embeddinggemma';
+const DEFAULT_MODEL: ModelKey = 'embeddinggemma';
 export const EMBEDDING_MODEL = MODELS[envKey && envKey in MODELS ? envKey : DEFAULT_MODEL];
 
 export type EmbeddingModel = (typeof MODELS)[ModelKey];

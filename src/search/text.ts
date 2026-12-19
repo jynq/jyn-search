@@ -23,7 +23,6 @@ export function splitSentences(text: string): string[] {
     .filter(Boolean);
 }
 
-/** The text that represents a product in vector space. */
 export function productEmbeddingText(p: Product): string {
   return `${p.name}. ${CATEGORY_LABELS[p.category].pl}. ${p.description}`;
 }

@@ -1,10 +1,4 @@
-/**
- * Computes product and sentence embeddings once, at build time.
- * Output: public/data/products.bin, sentences.bin, embeddings.meta.json
- *
- * Usage: npm run embed            (skips work if the catalog and model did not change)
- *        npm run embed -- --force
- */
+/** Build-time product and sentence embeddings → public/data. Skips work if catalog and model are unchanged (--force to redo). */
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import type { EmbeddingsMeta } from '../src/search/assets';
@@ -39,7 +33,7 @@ if (!process.argv.includes('--force') && existsSync(PATHS.meta)) {
 
 console.log(`Loading ${EMBEDDING_MODEL.id} (${EMBEDDING_MODEL.dtype})…`);
 const t0 = performance.now();
-const embedder = await loadEmbedder({ device: 'cpu' });
+const embedder = await loadEmbedder('cpu');
 console.log(`Model ready in ${((performance.now() - t0) / 1000).toFixed(1)} s`);
 
 const productVectors = await embedAll((t) => embedder.embed(t, 'passage'), products.map(productEmbeddingText), 'products');

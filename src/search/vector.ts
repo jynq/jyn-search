@@ -10,7 +10,6 @@
 export type VectorStore = {
   dim: number;
   count: number;
-  /** Dequantized, row-major vectors. */
   data: Float32Array;
 };
 

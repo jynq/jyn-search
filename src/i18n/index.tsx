@@ -6,7 +6,7 @@ export type Lang = 'pl' | 'en';
 const DICTS: Record<Lang, Record<MessageKey, string>> = { pl, en };
 const STORAGE_KEY = 'jyn-search.lang';
 
-export function detectLang(): Lang {
+function detectLang(): Lang {
   const saved = typeof localStorage !== 'undefined' ? localStorage.getItem(STORAGE_KEY) : null;
   if (saved === 'pl' || saved === 'en') return saved;
   return typeof navigator !== 'undefined' && navigator.language.toLowerCase().startsWith('pl') ? 'pl' : 'en';

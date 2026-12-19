@@ -1,10 +1,8 @@
 import { useT } from '../i18n';
-import type { Mode } from '../search/fusion';
+import { MODES, type Mode } from '../search/fusion';
 import type { ModeResults } from '../worker/protocol';
 import { formatMs } from './format';
 import { Highlight } from './Highlight';
-
-const MODES: Mode[] = ['lexical', 'semantic', 'hybrid'];
 
 export function CompareView({ compare }: { compare: Record<Mode, ModeResults> }) {
   const { t } = useT();
