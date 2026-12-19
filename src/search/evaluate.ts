@@ -1,7 +1,7 @@
 import type { EvalQuery, QueryType } from '../data/types';
 import { EMPTY_FILTERS } from './filters';
-import type { Mode } from './fusion';
-import type { SearchEngine } from './engine';
+import { DEFAULT_OPTIONS, type SearchEngine } from './engine';
+import { MODES, type Mode } from './fusion';
 
 /** "kask*" matches every product whose id starts with "kask"; otherwise ids must match exactly. */
 export function isRelevant(id: string, relevant: string[]): boolean {
@@ -20,7 +20,7 @@ export type QueryOutcome = {
 
 export type Metrics = { mrr: number; recall5: number; ndcg10: number; n: number };
 
-export function evaluateQuery(ids: string[], query: EvalQuery): QueryOutcome {
+function evaluateQuery(ids: string[], query: EvalQuery): QueryOutcome {
   const top = ids.slice(0, 10);
   const idx = top.findIndex((id) => isRelevant(id, query.relevant));
   const firstRelevantRank = idx >= 0 ? idx + 1 : null;
@@ -42,7 +42,7 @@ export function evaluateQuery(ids: string[], query: EvalQuery): QueryOutcome {
   };
 }
 
-export function aggregate(outcomes: QueryOutcome[]): Metrics {
+function aggregate(outcomes: QueryOutcome[]): Metrics {
   const n = outcomes.length || 1;
   return {
     mrr: outcomes.reduce((s, o) => s + o.rr, 0) / n,
@@ -58,11 +58,10 @@ export function runEval(
   engine: SearchEngine,
   queries: EvalQuery[],
   queryVectors: Float32Array[],
-  opts: { vectorWeight: number } = { vectorWeight: 0.6 },
+  opts: { vectorWeight: number } = { vectorWeight: DEFAULT_OPTIONS.vectorWeight },
 ): EvalReport {
-  const modes: Mode[] = ['lexical', 'semantic', 'hybrid'];
   const report = {} as EvalReport;
-  for (const mode of modes) {
+  for (const mode of MODES) {
     const outcomes = queries.map((q, i) => {
       const res = engine.search(q.q, queryVectors[i], { mode, vectorWeight: opts.vectorWeight, filters: EMPTY_FILTERS, limit: 10 });
       return evaluateQuery(

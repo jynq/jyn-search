@@ -1,21 +1,14 @@
-/**
- * Search quality eval: MRR, Recall@5 and nDCG@10 for lexical, semantic and hybrid
- * modes, overall and per query type. Prints Markdown, ready to paste into the README.
- *
- * Usage: npm run eval                  (uses precomputed query vectors from tests/fixtures)
- *        npm run eval -- --live        (embeds queries with the model now)
- *        npm run eval -- --sweep       (tries several hybrid weights and similarity thresholds)
- */
+/** Search quality eval (MRR, Recall@5, nDCG@10) per mode and query type, printed as Markdown. Flags: --live, --sweep, --weight=0.6 */
 import type { QueryType } from '../src/data/types';
 import { loadEmbedder } from '../src/search/embedder';
-import { TUNING } from '../src/search/engine';
+import { DEFAULT_OPTIONS, TUNING } from '../src/search/engine';
 import { type EvalReport, runEval } from '../src/search/evaluate';
-import type { Mode } from '../src/search/fusion';
+import { MODES } from '../src/search/fusion';
 import { loadEngine, loadQueries, loadQueryVectors } from './node-assets';
 
 const args = process.argv.slice(2);
 const weightArg = args.find((a) => a.startsWith('--weight='));
-const vectorWeight = weightArg ? Number(weightArg.split('=')[1]) : 0.6;
+const vectorWeight = weightArg ? Number(weightArg.split('=')[1]) : DEFAULT_OPTIONS.vectorWeight;
 
 const engine = loadEngine();
 const queries = loadQueries();
@@ -23,7 +16,7 @@ const queries = loadQueries();
 let vectors = args.includes('--live') ? null : loadQueryVectors(queries);
 if (!vectors) {
   console.error('Embedding queries with the model (fixtures missing, stale or --live)…');
-  const embedder = await loadEmbedder({ device: 'cpu' });
+  const embedder = await loadEmbedder('cpu');
   vectors = await embedder.embed(
     queries.map((q) => q.q),
     'query',
@@ -32,7 +25,6 @@ if (!vectors) {
 
 const pct = (x: number) => `${(x * 100).toFixed(0)}%`;
 const num = (x: number) => x.toFixed(2);
-const MODES: Mode[] = ['lexical', 'semantic', 'hybrid'];
 const TYPES: QueryType[] = ['sku', 'name', 'problem', 'english'];
 
 function printReport(report: EvalReport) {

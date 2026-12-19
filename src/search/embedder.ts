@@ -1,30 +1,24 @@
+import type { ProgressCallback } from '@huggingface/transformers';
 import { EMBEDDING_MODEL } from './model';
 
 export type EmbedKind = 'query' | 'passage';
+export type Device = 'wasm' | 'webgpu' | 'cpu';
 
 export type Embedder = {
-  device: string;
+  device: Device;
   embed(texts: string[], kind: EmbedKind): Promise<Float32Array[]>;
 };
 
-export type LoadOptions = {
-  device?: 'wasm' | 'webgpu' | 'cpu';
-  onProgress?: (p: { file?: string; progress?: number; status: string }) => void;
-};
-
-/**
- * Loads the sentence-embedding pipeline. Works in Node (build scripts) and in a
- * browser Web Worker: @huggingface/transformers picks the right runtime by itself.
- */
-export async function loadEmbedder(opts: LoadOptions = {}): Promise<Embedder> {
+/** Works in Node (build scripts) and in a Web Worker: Transformers.js picks the runtime itself. */
+export async function loadEmbedder(device: Device, onProgress?: ProgressCallback): Promise<Embedder> {
   const { pipeline } = await import('@huggingface/transformers');
-  const device = opts.device ?? 'wasm';
   const extractor = await pipeline('feature-extraction', EMBEDDING_MODEL.id, {
     dtype: EMBEDDING_MODEL.dtype,
     device,
+    progress_callback: onProgress,
     ...('modelFileName' in EMBEDDING_MODEL ? { model_file_name: EMBEDDING_MODEL.modelFileName } : {}),
-    progress_callback: opts.onProgress as never,
   });
+  const { dim } = EMBEDDING_MODEL;
 
   return {
     device,
@@ -35,7 +29,6 @@ export async function loadEmbedder(opts: LoadOptions = {}): Promise<Embedder> {
         { pooling: 'mean', normalize: true },
       );
       const data = out.data as Float32Array;
-      const dim = EMBEDDING_MODEL.dim;
       return texts.map((_, i) => data.slice(i * dim, (i + 1) * dim));
     },
   };

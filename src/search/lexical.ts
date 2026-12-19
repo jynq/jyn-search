@@ -7,7 +7,6 @@ import { fold, normalizeSku, specsText } from './text';
 export type LexicalHit = {
   id: string;
   score: number;
-  /** Folded index terms that matched; used for highlighting. */
   terms: string[];
   /** Share of the query's content words this product matched (0..1). */
   coverage: number;

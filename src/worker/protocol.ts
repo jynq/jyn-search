@@ -17,7 +17,7 @@ export type ToWorker =
 
 export type FromWorker =
   | { type: 'lexical-ready'; products: number }
-  | { type: 'model-progress'; loadedBytes: number; totalBytes: number; file: string | null }
+  | { type: 'model-progress'; loadedBytes: number; totalBytes: number }
   | { type: 'model-ready'; device: string; loadMs: number }
   | { type: 'model-error'; message: string }
   | { type: 'error'; message: string }
@@ -25,9 +25,7 @@ export type FromWorker =
       type: 'results';
       requestId: number;
       query: string;
-      /** Whether the query vector was available (false while the model is still loading). */
       semantic: boolean;
       main: ModeResults;
-      /** Present when compare mode was requested. */
       compare: Record<Mode, ModeResults> | null;
     };
