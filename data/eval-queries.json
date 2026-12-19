@@ -485,7 +485,8 @@
     "q": "woda zalała piwnicę",
     "type": "problem",
     "relevant": [
-      "pompa-do-wody"
+      "pompa-do-wody",
+      "osuszacz"
     ],
     "mustBeTop": 3,
     "forbidden": [
@@ -691,6 +692,243 @@
     "type": "english",
     "relevant": [
       "wkretarka*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "MIG-200",
+    "type": "sku",
+    "relevant": [
+      "spawarka-mig-200"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "EPS-70G",
+    "type": "sku",
+    "relevant": [
+      "styropian-eps-70-grafit"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "SPR-50",
+    "type": "sku",
+    "relevant": [
+      "sprezarka-50"
+    ],
+    "mustBeTop": 1
+  },
+  {
+    "q": "styropian grafitowy",
+    "type": "name",
+    "relevant": [
+      "styropian-eps-70-grafit*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "spawarka MIG",
+    "type": "name",
+    "relevant": [
+      "spawarka-mig*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "drabina aluminiowa",
+    "type": "name",
+    "relevant": [
+      "drabina*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "sprężarka 50 l",
+    "type": "name",
+    "relevant": [
+      "sprezarka-50*"
+    ],
+    "mustBeTop": 3
+  },
+  {
+    "q": "żeby w domu było cieplej zimą",
+    "type": "problem",
+    "relevant": [
+      "welna-mineralna*",
+      "welna-skalna-fasada",
+      "styropian-eps*",
+      "xps"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "ciepl",
+      "zim"
+    ]
+  },
+  {
+    "q": "połączyć na trwałe dwa stalowe profile",
+    "type": "problem",
+    "relevant": [
+      "spawarka-mig*",
+      "spawarka-mma*",
+      "elektrody*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "polacz",
+      "trwal"
+    ]
+  },
+  {
+    "q": "chronić oczy podczas spawania",
+    "type": "problem",
+    "relevant": [
+      "przylbica*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "oczy",
+      "oczu"
+    ]
+  },
+  {
+    "q": "szybko przybić dużo desek do więźby",
+    "type": "problem",
+    "relevant": [
+      "gwozdziarka*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "przybi",
+      "desk"
+    ]
+  },
+  {
+    "q": "wejść bezpiecznie na wysokość 3 metrów",
+    "type": "problem",
+    "relevant": [
+      "drabina*",
+      "rusztowanie*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "wejsc",
+      "wysokos"
+    ]
+  },
+  {
+    "q": "przewieźć ciężkie worki z cementem po budowie",
+    "type": "problem",
+    "relevant": [
+      "taczka*",
+      "wozek-platformowy*",
+      "wozek-paletowy*"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "przewie",
+      "work",
+      "ciezk"
+    ]
+  },
+  {
+    "q": "zabezpieczyć ładunek na przyczepie",
+    "type": "problem",
+    "relevant": [
+      "pasy-transportowe*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "zabezpiecz",
+      "przyczep",
+      "ladun"
+    ]
+  },
+  {
+    "q": "wywieźć gruz z remontu",
+    "type": "problem",
+    "relevant": [
+      "big-bag*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "wywiez",
+      "gruz",
+      "remont"
+    ]
+  },
+  {
+    "q": "pomalować bramę natryskowo",
+    "type": "problem",
+    "relevant": [
+      "pistolet-lakierniczy*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "pomalow",
+      "bram"
+    ]
+  },
+  {
+    "q": "zatrzymać wilgoć przed wnikaniem w ocieplenie od środka",
+    "type": "problem",
+    "relevant": [
+      "folia-paroizolacyjna"
+    ],
+    "mustBeTop": 5,
+    "forbidden": [
+      "wilgo",
+      "ociepl",
+      "srodk"
+    ]
+  },
+  {
+    "q": "przytrzymać płytę przy suficie podczas przykręcania",
+    "type": "problem",
+    "relevant": [
+      "podnosnik-plyt*"
+    ],
+    "mustBeTop": 3,
+    "forbidden": [
+      "przytrzym"
+    ]
+  },
+  {
+    "q": "insulate the attic",
+    "type": "english",
+    "relevant": [
+      "welna-mineralna*",
+      "folia-paroizolacyjna",
+      "membrana-dachowa"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "weld steel brackets",
+    "type": "english",
+    "relevant": [
+      "spawarka-mig*",
+      "spawarka-mma*",
+      "elektrody*",
+      "drut-spawalniczy*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "air compressor for a nail gun",
+    "type": "english",
+    "relevant": [
+      "sprezarka*"
+    ],
+    "mustBeTop": 5
+  },
+  {
+    "q": "dry out a flooded basement",
+    "type": "english",
+    "relevant": [
+      "osuszacz*",
+      "pompa-do-wody*"
     ],
     "mustBeTop": 5
   }

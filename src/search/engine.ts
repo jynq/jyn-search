@@ -2,6 +2,7 @@ import type { Product } from '../data/types';
 import { type Filters, matchesFilters } from './filters';
 import { type FusedItem, type Mode, RRF_K, fuse } from './fusion';
 import { createLexicalIndex, type LexicalIndex } from './lexical';
+import { splitSentences } from './text';
 import { similarities, type VectorStore } from './vector';
 
 export type SearchOptions = {
@@ -29,6 +30,11 @@ export const TUNING = {
    * A long description averages its meaning out; one precise sentence often matches a problem better.
    */
   sentenceMaxSim: true,
+  /**
+   * Sentences shorter than this (in words) are ignored by sentenceMaxSim: short generic
+   * sentences ("Wymaga chłodzenia wodą.") look similar to almost any short query.
+   */
+  sentenceMinWords: 8,
   /** Scale each lexical hit's RRF contribution by coverage², see search(). */
   lexicalConfidence: true,
 };
@@ -76,6 +82,8 @@ export class SearchEngine {
   private readonly lexical: LexicalIndex;
   private readonly byId: Map<string, number>;
   private readonly sentencesByProduct: Map<number, number[]>;
+  /** Word count of each sentence vector, for TUNING.sentenceMinWords. */
+  private readonly sentenceWords: number[];
 
   constructor(
     products: Product[],
@@ -89,6 +97,10 @@ export class SearchEngine {
     this.lexical = createLexicalIndex(products);
     this.byId = new Map(products.map((p, i) => [p.id, i]));
     this.sentencesByProduct = new Map();
+    this.sentenceWords =
+      sentences?.productIndex.map(
+        (p, s) => splitSentences(products[p].description)[sentences.sentenceIndex[s]]?.split(/\s+/).length ?? 0,
+      ) ?? [];
     sentences?.productIndex.forEach((p, s) => {
       const list = this.sentencesByProduct.get(p) ?? [];
       list.push(s);
@@ -115,7 +127,7 @@ export class SearchEngine {
       if (TUNING.sentenceMaxSim && this.sentences) {
         const sentSims = similarities(this.sentences.store, queryVector);
         this.sentences.productIndex.forEach((p, s) => {
-          if (sentSims[s] > sims[p]) sims[p] = sentSims[s];
+          if (this.sentenceWords[s] >= TUNING.sentenceMinWords && sentSims[s] > sims[p]) sims[p] = sentSims[s];
         });
       }
       const order = Array.from(sims.keys()).sort((a, b) => sims[b] - sims[a]);

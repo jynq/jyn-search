@@ -889,6 +889,36 @@
     "unit": "szt"
   },
   {
+    "id": "nagrzewnica",
+    "sku": "NGR",
+    "name": "Nagrzewnica elektryczna 9 kW",
+    "brand": "Nordbau",
+    "category": "elektronarzedzia",
+    "description": "Przemysłowa nagrzewnica z termostatem i wentylatorem do ogrzewania hal i pomieszczeń w budowie oraz przyspieszania wysychania tynków. Zasilanie 400 V.",
+    "specs": {
+      "Moc": "9 kW",
+      "Zasilanie": "400 V"
+    },
+    "priceNet": 699.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "nagrzewnica-eco",
+    "sku": "BM-NGR",
+    "name": "Nagrzewnica elektryczna 9 kW",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Przemysłowa nagrzewnica z termostatem i wentylatorem do ogrzewania hal i pomieszczeń w budowie oraz przyspieszania wysychania tynków. Zasilanie 400 V. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "9 kW",
+      "Zasilanie": "400 V"
+    },
+    "priceNet": 475.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
     "id": "odkurzacz-przemyslowy-l-30",
     "sku": "ODP-L30",
     "name": "Odkurzacz przemysłowy klasy L 30 l",
@@ -963,6 +993,50 @@
       "Temperatura": "50–600 °C"
     },
     "priceNet": 166.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "osuszacz",
+    "sku": "OSZ",
+    "name": "Osuszacz powietrza budowlany 50 l/dobę",
+    "brand": "Nordbau",
+    "category": "elektronarzedzia",
+    "description": "Kondensacyjny osuszacz z higrostatem i pompką skroplin. Obniża wilgotność powietrza w budynkach po awariach wodnych i przy schnięciu wylewek.",
+    "specs": {
+      "Wydajność": "50 l/dobę"
+    },
+    "priceNet": 1565.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "pila-szablasta",
+    "sku": "PSZ-E",
+    "name": "Piła szablasta 1100 W",
+    "brand": "Vortex",
+    "category": "elektronarzedzia",
+    "description": "Piła z ruchem posuwisto-zwrotnym do prac rozbiórkowych: tnie drewno z gwoździami, rury stalowe i profile. Beznarzędziowa wymiana brzeszczotu.",
+    "specs": {
+      "Moc": "1100 W",
+      "Skok": "28 mm"
+    },
+    "priceNet": 519.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pila-szablasta-eco",
+    "sku": "BM-PSZ-E",
+    "name": "Piła szablasta 1100 W",
+    "brand": "Budmax",
+    "category": "elektronarzedzia",
+    "description": "Piła z ruchem posuwisto-zwrotnym do prac rozbiórkowych: tnie drewno z gwoździami, rury stalowe i profile. Beznarzędziowa wymiana brzeszczotu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Moc": "1100 W",
+      "Skok": "28 mm"
+    },
+    "priceNet": 353.99,
     "stock": "available",
     "unit": "szt"
   },
@@ -1312,6 +1386,64 @@
     },
     "priceNet": 376.99,
     "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "czujnik-ruchu",
+    "sku": "CZR",
+    "name": "Czujnik ruchu na podczerwień 180°",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Czujnik PIR z regulacją czasu świecenia i progu zmierzchowego, montaż ścienny na zewnątrz, IP44.",
+    "specs": {
+      "Zasięg": "12 m",
+      "Kąt": "180°"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "czujnik-ruchu-eco",
+    "sku": "BM-CZR",
+    "name": "Czujnik ruchu na podczerwień 180°",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Czujnik PIR z regulacją czasu świecenia i progu zmierzchowego, montaż ścienny na zewnątrz, IP44. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zasięg": "12 m",
+      "Kąt": "180°"
+    },
+    "priceNet": 33.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "gniazdo-natynkowe",
+    "sku": "GNT",
+    "name": "Gniazdo natynkowe IP44 podwójne z uziemieniem",
+    "brand": "Elektra",
+    "category": "elektryka",
+    "description": "Gniazdo bryzgoszczelne z klapkami do garaży, piwnic i pomieszczeń gospodarczych.",
+    "specs": {
+      "Stopień": "IP44"
+    },
+    "priceNet": 27.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "gniazdo-natynkowe-eco",
+    "sku": "BM-GNT",
+    "name": "Gniazdo natynkowe IP44 podwójne z uziemieniem",
+    "brand": "Budmax",
+    "category": "elektryka",
+    "description": "Gniazdo bryzgoszczelne z klapkami do garaży, piwnic i pomieszczeń gospodarczych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Stopień": "IP44"
+    },
+    "priceNet": 19.03,
+    "stock": "available",
     "unit": "szt"
   },
   {
@@ -1952,6 +2084,34 @@
     "unit": "szt"
   },
   {
+    "id": "bateria-umywalkowa",
+    "sku": "BTU",
+    "name": "Bateria umywalkowa stojąca z korkiem klik-klak",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Jednouchwytowa bateria z głowicą ceramiczną 35 mm i perlatorem oszczędzającym wodę. Chrom.",
+    "specs": {
+      "Głowica": "35 mm"
+    },
+    "priceNet": 237.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "bateria-umywalkowa-eco",
+    "sku": "BM-BTU",
+    "name": "Bateria umywalkowa stojąca z korkiem klik-klak",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Jednouchwytowa bateria z głowicą ceramiczną 35 mm i perlatorem oszczędzającym wodę. Chrom. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Głowica": "35 mm"
+    },
+    "priceNet": 161.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
     "id": "manometr",
     "sku": "MAN",
     "name": "Zestaw do próby ciśnieniowej",
@@ -2297,6 +2457,34 @@
     "unit": "szt"
   },
   {
+    "id": "zawor-antyskazeniowy",
+    "sku": "ZAS",
+    "name": "Zawór zwrotny antyskażeniowy EA",
+    "brand": "Hydrotec",
+    "category": "hydraulika",
+    "description": "Zawór zwrotny chroniący instalację wody pitnej przed przepływem wstecznym. Gwint 1/2\".",
+    "specs": {
+      "Gwint": "1/2\""
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zawor-antyskazeniowy-eco",
+    "sku": "BM-ZAS",
+    "name": "Zawór zwrotny antyskażeniowy EA",
+    "brand": "Budmax",
+    "category": "hydraulika",
+    "description": "Zawór zwrotny chroniący instalację wody pitnej przed przepływem wstecznym. Gwint 1/2\". Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gwint": "1/2\""
+    },
+    "priceNet": 33.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
     "id": "zawor-kulowy-1",
     "sku": "ZK-1",
     "name": "Zawór kulowy mosiężny z dźwignią 1\"",
@@ -2430,6 +2618,253 @@
     "priceNet": 18.24,
     "stock": "available",
     "unit": "szt"
+  },
+  {
+    "id": "folia-paroizolacyjna",
+    "sku": "FPI",
+    "name": "Folia paroizolacyjna PE 0,2 mm",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Folia polietylenowa montowana od strony pomieszczenia pod okładziną poddasza. Ogranicza dyfuzję pary wodnej do warstwy izolacji termicznej. Rolka 2 × 50 m.",
+    "specs": {
+      "Grubość": "0,2 mm",
+      "Rolka": "100 m²"
+    },
+    "priceNet": 129.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "klej-do-styropianu",
+    "sku": "KST-Z",
+    "name": "Zaprawa klejąca do styropianu i zatapiania siatki",
+    "brand": "Betomix",
+    "category": "izolacje",
+    "description": "Cementowa zaprawa do przyklejania płyt EPS do podłoża oraz wykonywania warstwy zbrojonej z siatką. Worek 25 kg.",
+    "specs": {
+      "Opakowanie": "25 kg"
+    },
+    "priceNet": 48.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "lacznik-termoizolacji-140",
+    "sku": "LTI-140",
+    "name": "Łącznik do termoizolacji z trzpieniem stalowym 10 × 140 mm, 100 szt.",
+    "brand": "Fixon",
+    "category": "izolacje",
+    "description": "Kołek talerzowy z trzpieniem stalowym i zaślepką do mechanicznego mocowania płyt styropianowych i z wełny skalnej. Opakowanie 100 sztuk.",
+    "specs": {
+      "Rozmiar": "10 × 140 mm"
+    },
+    "priceNet": 69.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "lacznik-termoizolacji-220",
+    "sku": "LTI-220",
+    "name": "Łącznik do termoizolacji z trzpieniem stalowym 10 × 220 mm, 100 szt.",
+    "brand": "Fixon",
+    "category": "izolacje",
+    "description": "Kołek talerzowy z trzpieniem stalowym i zaślepką do mechanicznego mocowania płyt styropianowych i z wełny skalnej. Opakowanie 100 sztuk.",
+    "specs": {
+      "Rozmiar": "10 × 220 mm"
+    },
+    "priceNet": 88.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "membrana-dachowa",
+    "sku": "MBD",
+    "name": "Membrana dachowa wysokoparoprzepuszczalna",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Trzywarstwowa membrana układana na krokwiach pod pokryciem. Odprowadza parę wodną z poddasza i chroni izolację przed wodą opadową i wiatrem.",
+    "specs": {
+      "Gramatura": "160 g/m²",
+      "Rolka": "75 m²"
+    },
+    "priceNet": 249.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pianka-do-styropianu",
+    "sku": "PKS",
+    "name": "Klej poliuretanowy w piance do płyt EPS i XPS",
+    "brand": "Sealtec",
+    "category": "izolacje",
+    "description": "Niskoprężny klej w aerozolu do szybkiego mocowania płyt izolacyjnych na ścianach i fundamentach. Puszka 750 ml wystarcza na około 10 m².",
+    "specs": {
+      "Pojemność": "750 ml"
+    },
+    "priceNet": 43.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "siatka-elewacyjna",
+    "sku": "SIE",
+    "name": "Siatka z włókna szklanego 145 g/m²",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Alkaliczno-odporna siatka zbrojąca do warstwy klejowej w systemach ociepleń. Rolka 50 m².",
+    "specs": {
+      "Gramatura": "145 g/m²",
+      "Rolka": "50 m²"
+    },
+    "priceNet": 120.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "styropian-eps-100",
+    "sku": "EPS-100",
+    "name": "Styropian elewacyjny EPS EPS 100 λ 0,036, 10 cm, do podłóg",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Płyty z polistyrenu ekspandowanego do izolacji ścian zewnętrznych w systemie ETICS. Krawędzie frezowane na zakładkę ograniczają mostki termiczne.",
+    "specs": {
+      "Opakowanie": "0,3 m³",
+      "Lambda": "0,036 W/mK",
+      "Grubość": "100 mm"
+    },
+    "priceNet": 165.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "styropian-eps-70",
+    "sku": "EPS-70",
+    "name": "Styropian elewacyjny EPS EPS 70 λ 0,038, 15 cm",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Płyty z polistyrenu ekspandowanego do izolacji ścian zewnętrznych w systemie ETICS. Krawędzie frezowane na zakładkę ograniczają mostki termiczne.",
+    "specs": {
+      "Opakowanie": "0,3 m³",
+      "Lambda": "0,038 W/mK",
+      "Grubość": "150 mm"
+    },
+    "priceNet": 147.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "styropian-eps-70-grafit",
+    "sku": "EPS-70G",
+    "name": "Styropian elewacyjny EPS grafitowy λ 0,031, 15 cm",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Płyty z polistyrenu ekspandowanego do izolacji ścian zewnętrznych w systemie ETICS. Krawędzie frezowane na zakładkę ograniczają mostki termiczne.",
+    "specs": {
+      "Opakowanie": "0,3 m³",
+      "Lambda": "0,031 W/mK",
+      "Grubość": "150 mm"
+    },
+    "priceNet": 191.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "tasma-paroizolacyjna",
+    "sku": "TPI",
+    "name": "Taśma klejąca do łączenia folii i membran",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Jednostronna taśma z klejem akrylowym do szczelnego łączenia zakładów folii paroizolacyjnej i membran dachowych.",
+    "specs": {
+      "Szerokość": "60 mm",
+      "Długość": "25 m"
+    },
+    "priceNet": 37.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "welna-mineralna-100",
+    "sku": "WMN-100",
+    "name": "Wełna mineralna szklana w rolce 100 mm, 6 m²",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Niepalna wełna szklana klasy A1 do izolacji termicznej poddaszy, stropów i ścianek działowych. Współczynnik lambda 0,035 W/mK. Sprężysta, dopasowuje się do przestrzeni między krokwiami.",
+    "specs": {
+      "Lambda": "0,035 W/mK",
+      "Klasa": "A1",
+      "Grubość": "100 mm",
+      "Powierzchnia": "6 m²"
+    },
+    "priceNet": 161.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "welna-mineralna-150",
+    "sku": "WMN-150",
+    "name": "Wełna mineralna szklana w rolce 150 mm, 4 m²",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Niepalna wełna szklana klasy A1 do izolacji termicznej poddaszy, stropów i ścianek działowych. Współczynnik lambda 0,035 W/mK. Sprężysta, dopasowuje się do przestrzeni między krokwiami.",
+    "specs": {
+      "Lambda": "0,035 W/mK",
+      "Klasa": "A1",
+      "Grubość": "150 mm",
+      "Powierzchnia": "4 m²"
+    },
+    "priceNet": 164.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "welna-mineralna-200",
+    "sku": "WMN-200",
+    "name": "Wełna mineralna szklana w rolce 200 mm, 3 m²",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Niepalna wełna szklana klasy A1 do izolacji termicznej poddaszy, stropów i ścianek działowych. Współczynnik lambda 0,035 W/mK. Sprężysta, dopasowuje się do przestrzeni między krokwiami.",
+    "specs": {
+      "Lambda": "0,035 W/mK",
+      "Klasa": "A1",
+      "Grubość": "200 mm",
+      "Powierzchnia": "3 m²"
+    },
+    "priceNet": 183.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "welna-skalna-fasada",
+    "sku": "WSK",
+    "name": "Płyta z wełny skalnej fasadowa",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Twarda płyta z wełny skalnej do systemów ETICS na ścianach zewnętrznych. Paroprzepuszczalna i niepalna, poprawia też izolacyjność akustyczną przegrody.",
+    "specs": {
+      "Lambda": "0,036 W/mK",
+      "Grubość": "150 mm",
+      "Opakowanie": "2,4 m²"
+    },
+    "priceNet": 250.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "xps",
+    "sku": "XPS",
+    "name": "Polistyren ekstrudowany XPS 300",
+    "brand": "Termolit",
+    "category": "izolacje",
+    "description": "Płyty o zamkniętej strukturze komórek i niskiej nasiąkliwości do izolacji fundamentów, ścian piwnicznych i dachów odwróconych.",
+    "specs": {
+      "Lambda": "0,034 W/mK",
+      "Grubość": "100 mm",
+      "Opakowanie": "2,25 m²"
+    },
+    "priceNet": 286.99,
+    "stock": "available",
+    "unit": "opak"
   },
   {
     "id": "gwozdzie-100",
@@ -3610,6 +4045,323 @@
     "unit": "opak"
   },
   {
+    "id": "gwozdziarka-ramowa",
+    "sku": "GWP-R",
+    "name": "Gwoździarka pneumatyczna ramowa 50–90 mm",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Gwoździarka z magazynkiem na gwoździe w taśmie do szybkiego łączenia elementów konstrukcji drewnianych: szkieletów, więźb i szalunków. Regulacja głębokości wbijania i tryb pracy seryjnej.",
+    "specs": {
+      "Ciśnienie": "5–8 bar",
+      "Gwoździe": "50–90 mm, 21°"
+    },
+    "priceNet": 661.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "gwozdziarka-ramowa-eco",
+    "sku": "BM-GWP-R",
+    "name": "Gwoździarka pneumatyczna ramowa 50–90 mm",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Gwoździarka z magazynkiem na gwoździe w taśmie do szybkiego łączenia elementów konstrukcji drewnianych: szkieletów, więźb i szalunków. Regulacja głębokości wbijania i tryb pracy seryjnej. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ciśnienie": "5–8 bar",
+      "Gwoździe": "50–90 mm, 21°"
+    },
+    "priceNet": 449.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "gwozdziarka-wykonczeniowa",
+    "sku": "GWP-W",
+    "name": "Gwoździarka pneumatyczna wykończeniowa 15–50 mm",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Gwoździarka z magazynkiem na gwoździe w taśmie do szybkiego łączenia elementów konstrukcji drewnianych: szkieletów, więźb i szalunków. Regulacja głębokości wbijania i tryb pracy seryjnej.",
+    "specs": {
+      "Ciśnienie": "5–8 bar",
+      "Gwoździe": "15–50 mm, 18 Ga"
+    },
+    "priceNet": 355.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "gwozdziarka-wykonczeniowa-eco",
+    "sku": "BM-GWP-W",
+    "name": "Gwoździarka pneumatyczna wykończeniowa 15–50 mm",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Gwoździarka z magazynkiem na gwoździe w taśmie do szybkiego łączenia elementów konstrukcji drewnianych: szkieletów, więźb i szalunków. Regulacja głębokości wbijania i tryb pracy seryjnej. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ciśnienie": "5–8 bar",
+      "Gwoździe": "15–50 mm, 18 Ga"
+    },
+    "priceNet": 241.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "klucz-pneumatyczny",
+    "sku": "KPN",
+    "name": "Klucz udarowy pneumatyczny 1/2\"",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Klucz z mechanizmem twin hammer i trzema stopniami momentu, do montażu i demontażu kół oraz połączeń śrubowych konstrukcji.",
+    "specs": {
+      "Moment maks.": "1350 Nm",
+      "Zabierak": "1/2\""
+    },
+    "priceNet": 467.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "odwadniacz",
+    "sku": "ODW",
+    "name": "Zespół przygotowania powietrza z odwadniaczem i naolejaczem",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Filtr z odwadniaczem, reduktor z manometrem i naolejacz w jednym bloku. Wydłuża żywotność narzędzi pneumatycznych.",
+    "specs": {
+      "Gwint": "1/4\"",
+      "Filtr": "5 µm"
+    },
+    "priceNet": 157.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "odwadniacz-eco",
+    "sku": "BM-ODW",
+    "name": "Zespół przygotowania powietrza z odwadniaczem i naolejaczem",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Filtr z odwadniaczem, reduktor z manometrem i naolejacz w jednym bloku. Wydłuża żywotność narzędzi pneumatycznych. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gwint": "1/4\"",
+      "Filtr": "5 µm"
+    },
+    "priceNet": 106.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pistolet-lakierniczy",
+    "sku": "PLK",
+    "name": "Pistolet lakierniczy HVLP 1,4 mm",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Pistolet natryskowy niskociśnieniowy z górnym zbiornikiem 600 ml do farb, lakierów i podkładów. Regulacja wydatku, szerokości strumienia i ciśnienia na pistolecie.",
+    "specs": {
+      "Dysza": "1,4 mm",
+      "Zbiornik": "600 ml"
+    },
+    "priceNet": 199.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pistolet-lakierniczy-eco",
+    "sku": "BM-PLK",
+    "name": "Pistolet lakierniczy HVLP 1,4 mm",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Pistolet natryskowy niskociśnieniowy z górnym zbiornikiem 600 ml do farb, lakierów i podkładów. Regulacja wydatku, szerokości strumienia i ciśnienia na pistolecie. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Dysza": "1,4 mm",
+      "Zbiornik": "600 ml"
+    },
+    "priceNet": 135.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pistolet-przedmuchowy",
+    "sku": "PPD",
+    "name": "Pistolet do przedmuchiwania z długą dyszą",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Pistolet ze stopniowaną regulacją przepływu do usuwania wiórów i zanieczyszczeń z maszyn i otworów.",
+    "specs": {
+      "Długość dyszy": "100 mm"
+    },
+    "priceNet": 28.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "sprezarka-100",
+    "sku": "SPR-100",
+    "name": "Sprężarka olejowa 100 l, 2-tłokowa 2,2 kW",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Kompresor tłokowy z reduktorem, dwoma manometrami i szybkozłączem. Zasila narzędzia pneumatyczne w warsztacie i na budowie.",
+    "specs": {
+      "Ciśnienie": "8 bar",
+      "Zbiornik": "100 l",
+      "Wydajność": "412 l/min"
+    },
+    "priceNet": 1646.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "sprezarka-100-eco",
+    "sku": "BM-SPR-100",
+    "name": "Sprężarka olejowa 100 l, 2-tłokowa 2,2 kW",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Kompresor tłokowy z reduktorem, dwoma manometrami i szybkozłączem. Zasila narzędzia pneumatyczne w warsztacie i na budowie. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ciśnienie": "8 bar",
+      "Zbiornik": "100 l",
+      "Wydajność": "412 l/min"
+    },
+    "priceNet": 1119.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "sprezarka-24",
+    "sku": "SPR-24",
+    "name": "Sprężarka olejowa 24 l, 1,5 kW",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Kompresor tłokowy z reduktorem, dwoma manometrami i szybkozłączem. Zasila narzędzia pneumatyczne w warsztacie i na budowie.",
+    "specs": {
+      "Ciśnienie": "8 bar",
+      "Zbiornik": "24 l",
+      "Wydajność": "206 l/min"
+    },
+    "priceNet": 712.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "sprezarka-24-eco",
+    "sku": "BM-SPR-24",
+    "name": "Sprężarka olejowa 24 l, 1,5 kW",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Kompresor tłokowy z reduktorem, dwoma manometrami i szybkozłączem. Zasila narzędzia pneumatyczne w warsztacie i na budowie. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ciśnienie": "8 bar",
+      "Zbiornik": "24 l",
+      "Wydajność": "206 l/min"
+    },
+    "priceNet": 484.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "sprezarka-50",
+    "sku": "SPR-50",
+    "name": "Sprężarka olejowa 50 l, 2,2 kW",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Kompresor tłokowy z reduktorem, dwoma manometrami i szybkozłączem. Zasila narzędzia pneumatyczne w warsztacie i na budowie.",
+    "specs": {
+      "Ciśnienie": "8 bar",
+      "Zbiornik": "50 l",
+      "Wydajność": "356 l/min"
+    },
+    "priceNet": 1101.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "waz-pneumatyczny-10",
+    "sku": "WPN-10",
+    "name": "Wąż pneumatyczny spiralny z szybkozłączami 10 m",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Wąż poliuretanowy ze złączami typu euro, rozciąga się bez skręcania.",
+    "specs": {
+      "Średnica": "8 × 5 mm",
+      "Długość": "10 m"
+    },
+    "priceNet": 67.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "waz-pneumatyczny-5",
+    "sku": "WPN-5",
+    "name": "Wąż pneumatyczny spiralny z szybkozłączami 5 m",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Wąż poliuretanowy ze złączami typu euro, rozciąga się bez skręcania.",
+    "specs": {
+      "Średnica": "8 × 5 mm",
+      "Długość": "5 m"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zlacze-pneumatyczne",
+    "sku": "ZPN",
+    "name": "Zestaw szybkozłączy pneumatycznych euro",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Komplet gniazd i wtyków mosiężnych z gwintem 1/4\" do budowy instalacji sprężonego powietrza.",
+    "specs": {
+      "Gwint": "1/4\"",
+      "Liczba elementów": "12"
+    },
+    "priceNet": 47.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "zlacze-pneumatyczne-eco",
+    "sku": "BM-ZPN",
+    "name": "Zestaw szybkozłączy pneumatycznych euro",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Komplet gniazd i wtyków mosiężnych z gwintem 1/4\" do budowy instalacji sprężonego powietrza. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Gwint": "1/4\"",
+      "Liczba elementów": "12"
+    },
+    "priceNet": 32.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "zszywacz-pneumatyczny",
+    "sku": "ZSP",
+    "name": "Zszywacz pneumatyczny do zszywek 6–16 mm",
+    "brand": "Aerotec",
+    "category": "pneumatyka",
+    "description": "Zszywacz do mocowania membran, folii, tapicerki i cienkich płyt. Lekki korpus aluminiowy.",
+    "specs": {
+      "Zszywki": "typ 80, 6–16 mm"
+    },
+    "priceNet": 225.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "zszywacz-pneumatyczny-eco",
+    "sku": "BM-ZSP",
+    "name": "Zszywacz pneumatyczny do zszywek 6–16 mm",
+    "brand": "Budmax",
+    "category": "pneumatyka",
+    "description": "Zszywacz do mocowania membran, folii, tapicerki i cienkich płyt. Lekki korpus aluminiowy. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zszywki": "typ 80, 6–16 mm"
+    },
+    "priceNet": 153.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
     "id": "dalmierz-40",
     "sku": "DLM-40",
     "name": "Dalmierz laserowy 40 m",
@@ -3938,6 +4690,34 @@
     "unit": "szt"
   },
   {
+    "id": "termometr-ir",
+    "sku": "TIR",
+    "name": "Pirometr z celownikiem laserowym",
+    "brand": "Miarex",
+    "category": "pomiarowe",
+    "description": "Bezdotykowy termometr na podczerwień z regulowaną emisyjnością do pomiaru temperatury powierzchni od -50 do 550 °C.",
+    "specs": {
+      "Zakres": "-50 do 550 °C"
+    },
+    "priceNet": 149.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "termometr-ir-eco",
+    "sku": "BM-TIR",
+    "name": "Pirometr z celownikiem laserowym",
+    "brand": "Budmax",
+    "category": "pomiarowe",
+    "description": "Bezdotykowy termometr na podczerwień z regulowaną emisyjnością do pomiaru temperatury powierzchni od -50 do 550 °C. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zakres": "-50 do 550 °C"
+    },
+    "priceNet": 101.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
     "id": "wskaznik-napiecia",
     "sku": "WNP",
     "name": "Dwubiegunowy wskaźnik napięcia AC/DC",
@@ -3949,6 +4729,313 @@
       "Kategoria": "CAT IV 600 V"
     },
     "priceNet": 145.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "drut-spawalniczy-08",
+    "sku": "DRS-0.8",
+    "name": "Drut spawalniczy SG2 miedziowany 0,8 mm, szpula 15 kg",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Drut pełny do spawania metodą MAG stali konstrukcyjnych w osłonie CO2 lub mieszanki argonu.",
+    "specs": {
+      "Norma": "G3Si1",
+      "Średnica": "0,8 mm"
+    },
+    "priceNet": 154.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "drut-spawalniczy-08-eco",
+    "sku": "BM-DRS-0.8",
+    "name": "Drut spawalniczy SG2 miedziowany 0,8 mm, szpula 15 kg",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Drut pełny do spawania metodą MAG stali konstrukcyjnych w osłonie CO2 lub mieszanki argonu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "G3Si1",
+      "Średnica": "0,8 mm"
+    },
+    "priceNet": 104.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "drut-spawalniczy-10",
+    "sku": "DRS-1.0",
+    "name": "Drut spawalniczy SG2 miedziowany 1,0 mm, szpula 15 kg",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Drut pełny do spawania metodą MAG stali konstrukcyjnych w osłonie CO2 lub mieszanki argonu.",
+    "specs": {
+      "Norma": "G3Si1",
+      "Średnica": "1,0 mm"
+    },
+    "priceNet": 156.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "elektrody-2-5",
+    "sku": "ELR-2.5",
+    "name": "Elektrody rutylowe 2,5 mm, 2,5 kg",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Elektrody otulone do spawania stali niestopowej we wszystkich pozycjach. Łatwe usuwanie żużla.",
+    "specs": {
+      "Typ": "E 42 0 RC 11",
+      "Średnica": "2,5 mm"
+    },
+    "priceNet": 49.99,
+    "stock": "available",
+    "unit": "opak"
+  },
+  {
+    "id": "elektrody-2-5-eco",
+    "sku": "BM-ELR-2.5",
+    "name": "Elektrody rutylowe 2,5 mm, 2,5 kg",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Elektrody otulone do spawania stali niestopowej we wszystkich pozycjach. Łatwe usuwanie żużla. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Typ": "E 42 0 RC 11",
+      "Średnica": "2,5 mm"
+    },
+    "priceNet": 33.99,
+    "stock": "order-3-5-days",
+    "unit": "opak"
+  },
+  {
+    "id": "elektrody-3-2",
+    "sku": "ELR-3.2",
+    "name": "Elektrody rutylowe 3,2 mm, 4,5 kg",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Elektrody otulone do spawania stali niestopowej we wszystkich pozycjach. Łatwe usuwanie żużla.",
+    "specs": {
+      "Typ": "E 42 0 RC 11",
+      "Średnica": "3,2 mm"
+    },
+    "priceNet": 76.99,
+    "stock": "unavailable",
+    "unit": "opak"
+  },
+  {
+    "id": "katownik-magnetyczny",
+    "sku": "KMG",
+    "name": "Kątownik magnetyczny spawalniczy",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Magnes ustalający elementy pod kątem 45, 90 i 135 stopni przed sczepieniem. Udźwig 25 kg.",
+    "specs": {
+      "Udźwig": "25 kg"
+    },
+    "priceNet": 39.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "katownik-magnetyczny-eco",
+    "sku": "BM-KMG",
+    "name": "Kątownik magnetyczny spawalniczy",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Magnes ustalający elementy pod kątem 45, 90 i 135 stopni przed sczepieniem. Udźwig 25 kg. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Udźwig": "25 kg"
+    },
+    "priceNet": 26.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "przylbica",
+    "sku": "PRZ-S",
+    "name": "Przyłbica spawalnicza samościemniająca",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Przyłbica z filtrem automatycznym o regulowanym zaciemnieniu DIN 9–13, czas reakcji 1/25000 s. Chroni twarz i wzrok przed promieniowaniem i odpryskami.",
+    "specs": {
+      "Filtr": "DIN 4 / 9–13",
+      "Norma": "EN 379"
+    },
+    "priceNet": 246.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "przylbica-eco",
+    "sku": "BM-PRZ-S",
+    "name": "Przyłbica spawalnicza samościemniająca",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Przyłbica z filtrem automatycznym o regulowanym zaciemnieniu DIN 9–13, czas reakcji 1/25000 s. Chroni twarz i wzrok przed promieniowaniem i odpryskami. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Filtr": "DIN 4 / 9–13",
+      "Norma": "EN 379"
+    },
+    "priceNet": 167.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rekawice-spawalnicze",
+    "sku": "RSP",
+    "name": "Rękawice spawalnicze ze skóry dwoinowej",
+    "brand": "Safeguard",
+    "category": "spawalnictwo",
+    "description": "Długie rękawice z mankietem 15 cm, szyte nicią kevlarową, odporne na odpryski i ciepło kontaktowe.",
+    "specs": {
+      "Norma": "EN 12477 typ A"
+    },
+    "priceNet": 35.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rekawice-spawalnicze-eco",
+    "sku": "BM-RSP",
+    "name": "Rękawice spawalnicze ze skóry dwoinowej",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Długie rękawice z mankietem 15 cm, szyte nicią kevlarową, odporne na odpryski i ciepło kontaktowe. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 12477 typ A"
+    },
+    "priceNet": 23.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "spawarka-mig-200",
+    "sku": "MIG-200",
+    "name": "Spawarka MIG/MAG inwertorowa 200 A",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Półautomat spawalniczy do łączenia stali konstrukcyjnej i nierdzewnej drutem pełnym w osłonie gazu lub drutem samoosłonowym. Synergiczne ustawianie parametrów i płynna regulacja prędkości podawania drutu.",
+    "specs": {
+      "Zasilanie": "230 V",
+      "Prąd": "30–200 A"
+    },
+    "priceNet": 1906.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "spawarka-mig-200-eco",
+    "sku": "BM-MIG-200",
+    "name": "Spawarka MIG/MAG inwertorowa 200 A",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Półautomat spawalniczy do łączenia stali konstrukcyjnej i nierdzewnej drutem pełnym w osłonie gazu lub drutem samoosłonowym. Synergiczne ustawianie parametrów i płynna regulacja prędkości podawania drutu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zasilanie": "230 V",
+      "Prąd": "30–200 A"
+    },
+    "priceNet": 1296.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "spawarka-mig-250",
+    "sku": "MIG-250",
+    "name": "Spawarka MIG/MAG inwertorowa 250 A z podajnikiem 4-rolkowym",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Półautomat spawalniczy do łączenia stali konstrukcyjnej i nierdzewnej drutem pełnym w osłonie gazu lub drutem samoosłonowym. Synergiczne ustawianie parametrów i płynna regulacja prędkości podawania drutu.",
+    "specs": {
+      "Zasilanie": "230 V",
+      "Prąd": "30–250 A"
+    },
+    "priceNet": 2844.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "spawarka-mig-250-eco",
+    "sku": "BM-MIG-250",
+    "name": "Spawarka MIG/MAG inwertorowa 250 A z podajnikiem 4-rolkowym",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Półautomat spawalniczy do łączenia stali konstrukcyjnej i nierdzewnej drutem pełnym w osłonie gazu lub drutem samoosłonowym. Synergiczne ustawianie parametrów i płynna regulacja prędkości podawania drutu. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Zasilanie": "230 V",
+      "Prąd": "30–250 A"
+    },
+    "priceNet": 1934.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "spawarka-mma",
+    "sku": "MMA",
+    "name": "Spawarka inwertorowa MMA/TIG 200 A",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Lekka spawarka elektrodowa z funkcją TIG Lift do prac montażowych i naprawczych. Funkcje Hot Start i Anti Stick ułatwiają zajarzenie łuku.",
+    "specs": {
+      "Prąd": "10–200 A",
+      "Masa": "6,5 kg"
+    },
+    "priceNet": 917.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "spray-antyodpryskowy",
+    "sku": "SAO",
+    "name": "Preparat antyodpryskowy bez silikonu",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Aerozol chroniący dyszę palnika i powierzchnię materiału przed przywieraniem odprysków. Nie utrudnia późniejszego malowania. 400 ml.",
+    "specs": {
+      "Pojemność": "400 ml"
+    },
+    "priceNet": 28.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "spray-antyodpryskowy-eco",
+    "sku": "BM-SAO",
+    "name": "Preparat antyodpryskowy bez silikonu",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Aerozol chroniący dyszę palnika i powierzchnię materiału przed przywieraniem odprysków. Nie utrudnia późniejszego malowania. 400 ml. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Pojemność": "400 ml"
+    },
+    "priceNet": 19.71,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szczypce-spawalnicze",
+    "sku": "SZS",
+    "name": "Szczypce spawalnicze wielofunkcyjne",
+    "brand": "Arcon",
+    "category": "spawalnictwo",
+    "description": "Szczypce do czyszczenia dysz, wymiany końcówek prądowych i obcinania drutu w palnikach MIG.",
+    "specs": {
+      "Długość": "200 mm"
+    },
+    "priceNet": 45.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "szczypce-spawalnicze-eco",
+    "sku": "BM-SZS",
+    "name": "Szczypce spawalnicze wielofunkcyjne",
+    "brand": "Budmax",
+    "category": "spawalnictwo",
+    "description": "Szczypce do czyszczenia dysz, wymiany końcówek prądowych i obcinania drutu w palnikach MIG. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Długość": "200 mm"
+    },
+    "priceNet": 30.99,
     "stock": "available",
     "unit": "szt"
   },
@@ -4773,6 +5860,366 @@
       "Zawartość": "5, 6, 8, 10, 12 mm"
     },
     "priceNet": 69.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "big-bag",
+    "sku": "BBG",
+    "name": "Worek big-bag na odpady budowlane 1 t",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Worek z tkaniny polipropylenowej z czterema uchwytami do podnoszenia, na odpady budowlane, ziemię i kruszywo.",
+    "specs": {
+      "Ładowność": "1000 kg",
+      "Wymiar": "90 × 90 × 100 cm"
+    },
+    "priceNet": 48.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "big-bag-eco",
+    "sku": "BM-BBG",
+    "name": "Worek big-bag na odpady budowlane 1 t",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Worek z tkaniny polipropylenowej z czterema uchwytami do podnoszenia, na odpady budowlane, ziemię i kruszywo. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Ładowność": "1000 kg",
+      "Wymiar": "90 × 90 × 100 cm"
+    },
+    "priceNet": 32.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "drabina-2x10",
+    "sku": "DRB-2X10",
+    "name": "Drabina aluminiowa dwuczęściowa 2 × 10 stopni, zasięg roboczy 5,1 m",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Drabina z profili aluminiowych z antypoślizgowymi stopkami i trawersem stabilizującym, dopuszczalne obciążenie 150 kg.",
+    "specs": {
+      "Norma": "EN 131",
+      "Obciążenie": "150 kg",
+      "Szczeble": "2 × 10"
+    },
+    "priceNet": 512.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "drabina-2x10-eco",
+    "sku": "BM-DRB-2X10",
+    "name": "Drabina aluminiowa dwuczęściowa 2 × 10 stopni, zasięg roboczy 5,1 m",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Drabina z profili aluminiowych z antypoślizgowymi stopkami i trawersem stabilizującym, dopuszczalne obciążenie 150 kg. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 131",
+      "Obciążenie": "150 kg",
+      "Szczeble": "2 × 10"
+    },
+    "priceNet": 348.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "drabina-3x8",
+    "sku": "DRB-3X8",
+    "name": "Drabina aluminiowa trzyczęściowa 3 × 8 stopni, zasięg roboczy 5,7 m",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Drabina z profili aluminiowych z antypoślizgowymi stopkami i trawersem stabilizującym, dopuszczalne obciążenie 150 kg.",
+    "specs": {
+      "Norma": "EN 131",
+      "Obciążenie": "150 kg",
+      "Szczeble": "3 × 8"
+    },
+    "priceNet": 652.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "drabina-rozstawna-6",
+    "sku": "DRB-R6",
+    "name": "Drabina aluminiowa rozstawna 6 stopni z platformą",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Drabina z profili aluminiowych z antypoślizgowymi stopkami i trawersem stabilizującym, dopuszczalne obciążenie 150 kg.",
+    "specs": {
+      "Norma": "EN 131",
+      "Obciążenie": "150 kg",
+      "Stopnie": "6"
+    },
+    "priceNet": 300.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pasy-transportowe-2500",
+    "sku": "PTR-G-2500",
+    "name": "Pas mocujący z napinaczem zapadkowym LC 2500 daN, 6 m",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Pas poliestrowy z grzechotką i hakami do mocowania towaru na naczepach i paletach.",
+    "specs": {
+      "Norma": "EN 12195-2",
+      "LC": "2500 daN",
+      "Długość": "6 m"
+    },
+    "priceNet": 39.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "pasy-transportowe-2500-eco",
+    "sku": "BM-PTR-G-2500",
+    "name": "Pas mocujący z napinaczem zapadkowym LC 2500 daN, 6 m",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Pas poliestrowy z grzechotką i hakami do mocowania towaru na naczepach i paletach. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 12195-2",
+      "LC": "2500 daN",
+      "Długość": "6 m"
+    },
+    "priceNet": 26.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "pasy-transportowe-5000",
+    "sku": "PTR-G-5000",
+    "name": "Pas mocujący z napinaczem zapadkowym LC 5000 daN, 10 m",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Pas poliestrowy z grzechotką i hakami do mocowania towaru na naczepach i paletach.",
+    "specs": {
+      "Norma": "EN 12195-2",
+      "LC": "5000 daN",
+      "Długość": "10 m"
+    },
+    "priceNet": 79.99,
+    "stock": "unavailable",
+    "unit": "szt"
+  },
+  {
+    "id": "pasy-transportowe-5000-eco",
+    "sku": "BM-PTR-G-5000",
+    "name": "Pas mocujący z napinaczem zapadkowym LC 5000 daN, 10 m",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Pas poliestrowy z grzechotką i hakami do mocowania towaru na naczepach i paletach. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Norma": "EN 12195-2",
+      "LC": "5000 daN",
+      "Długość": "10 m"
+    },
+    "priceNet": 53.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "podnosnik-plyt",
+    "sku": "PPL",
+    "name": "Podnośnik do płyt g-k",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Podnośnik korbowy, który unosi i dociska płytę do sufitu podczas przykręcania. Ustawianie kąta płyty do skosów poddasza.",
+    "specs": {
+      "Wysokość robocza": "do 3,4 m"
+    },
+    "priceNet": 677.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "podnosnik-plyt-eco",
+    "sku": "BM-PPL",
+    "name": "Podnośnik do płyt g-k",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Podnośnik korbowy, który unosi i dociska płytę do sufitu podczas przykręcania. Ustawianie kąta płyty do skosów poddasza. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Wysokość robocza": "do 3,4 m"
+    },
+    "priceNet": 460.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "przyssawka",
+    "sku": "PSS",
+    "name": "Przyssawka podwójna do płyt i szyb",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Uchwyt z dwiema przyssawkami dźwigniowymi do przenoszenia gładkich płyt, szyb i płytek wielkoformatowych. Udźwig 80 kg.",
+    "specs": {
+      "Udźwig": "80 kg"
+    },
+    "priceNet": 90.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "przyssawka-eco",
+    "sku": "BM-PSS",
+    "name": "Przyssawka podwójna do płyt i szyb",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Uchwyt z dwiema przyssawkami dźwigniowymi do przenoszenia gładkich płyt, szyb i płytek wielkoformatowych. Udźwig 80 kg. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Udźwig": "80 kg"
+    },
+    "priceNet": 61.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rusztowanie",
+    "sku": "RSZ",
+    "name": "Rusztowanie jezdne aluminiowe",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Rusztowanie przejezdne na kółkach z hamulcami, z podestem roboczym i barierkami ochronnymi. Poziom podestu do 4,2 m, montaż bez narzędzi.",
+    "specs": {
+      "Podest": "0,75 × 1,8 m",
+      "Norma": "EN 1004"
+    },
+    "priceNet": 2548.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "rusztowanie-eco",
+    "sku": "BM-RSZ",
+    "name": "Rusztowanie jezdne aluminiowe",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Rusztowanie przejezdne na kółkach z hamulcami, z podestem roboczym i barierkami ochronnymi. Poziom podestu do 4,2 m, montaż bez narzędzi. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Podest": "0,75 × 1,8 m",
+      "Norma": "EN 1004"
+    },
+    "priceNet": 1732.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "taczka",
+    "sku": "TCZ",
+    "name": "Taczka budowlana 100 l",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Taczka z wanną ze stali ocynkowanej i pompowanym kołem, ładowność 150 kg. Wzmocniona rama rurowa.",
+    "specs": {
+      "Pojemność": "100 l",
+      "Ładowność": "150 kg"
+    },
+    "priceNet": 225.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "taczka-eco",
+    "sku": "BM-TCZ",
+    "name": "Taczka budowlana 100 l",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Taczka z wanną ze stali ocynkowanej i pompowanym kołem, ładowność 150 kg. Wzmocniona rama rurowa. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Pojemność": "100 l",
+      "Ładowność": "150 kg"
+    },
+    "priceNet": 153.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wiadro-budowlane-12",
+    "sku": "WBD-12",
+    "name": "Wiadro budowlane z tworzywa 12 l",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Wzmocnione wiadro z metalowym pałąkiem i podziałką, odporne na zaprawy i chemię budowlaną.",
+    "specs": {
+      "Pojemność": "12 l"
+    },
+    "priceNet": 14.91,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wiadro-budowlane-20",
+    "sku": "WBD-20",
+    "name": "Wiadro budowlane z tworzywa 20 l",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Wzmocnione wiadro z metalowym pałąkiem i podziałką, odporne na zaprawy i chemię budowlaną.",
+    "specs": {
+      "Pojemność": "20 l"
+    },
+    "priceNet": 21.99,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wiadro-budowlane-20-eco",
+    "sku": "BM-WBD-20",
+    "name": "Wiadro budowlane z tworzywa 20 l",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Wzmocnione wiadro z metalowym pałąkiem i podziałką, odporne na zaprawy i chemię budowlaną. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Pojemność": "20 l"
+    },
+    "priceNet": 14.95,
+    "stock": "available",
+    "unit": "szt"
+  },
+  {
+    "id": "wozek-paletowy",
+    "sku": "WPL",
+    "name": "Wózek paletowy ręczny 2500 kg",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Paleciak z widłami 1150 mm i hydraulicznym podnośnikiem do przemieszczania palet w magazynie i na placu budowy.",
+    "specs": {
+      "Udźwig": "2500 kg",
+      "Widły": "1150 × 540 mm"
+    },
+    "priceNet": 1165.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wozek-paletowy-eco",
+    "sku": "BM-WPL",
+    "name": "Wózek paletowy ręczny 2500 kg",
+    "brand": "Budmax",
+    "category": "transport-i-dostep",
+    "description": "Paleciak z widłami 1150 mm i hydraulicznym podnośnikiem do przemieszczania palet w magazynie i na placu budowy. Linia ekonomiczna do prac okresowych.",
+    "specs": {
+      "Udźwig": "2500 kg",
+      "Widły": "1150 × 540 mm"
+    },
+    "priceNet": 792.99,
+    "stock": "order-3-5-days",
+    "unit": "szt"
+  },
+  {
+    "id": "wozek-platformowy",
+    "sku": "WPF",
+    "name": "Wózek platformowy składany",
+    "brand": "Altus",
+    "category": "transport-i-dostep",
+    "description": "Wózek z platformą 90 × 60 cm i kołami z gumy pełnej, składany uchwyt. Ładowność 300 kg.",
+    "specs": {
+      "Ładowność": "300 kg"
+    },
+    "priceNet": 354.99,
     "stock": "available",
     "unit": "szt"
   },

@@ -12,33 +12,33 @@ No backend, no API key, no per-query cost: the embedding model runs in a Web Wor
 
 - **Semantic search in the browser.** [EmbeddingGemma 300M](https://huggingface.co/onnx-community/embeddinggemma-300m-ONNX) (4-bit) embeds the query in a Web Worker, so the UI never freezes, even while the ~200 MB model downloads.
 - **Hybrid ranking.** [MiniSearch](https://github.com/lucaong/minisearch) (BM25, prefix and fuzzy matching) handles product codes and exact names; vectors handle problem descriptions; RRF merges both lists.
-- **A real eval.** 69 labelled queries, MRR / Recall@5 / nDCG@10 per mode, enforced in CI.
+- **A real eval.** 91 labelled queries, MRR / Recall@5 / nDCG@10 per mode, enforced in CI.
 - **Explainability.** Every result shows its lexical and vector score and rank, the matched words, and the sentence of the description closest in meaning to the query. An "Under the hood" panel shows timings per stage and lets you move the lexical/vector weight.
 - **Filters** (category, net price, availability) applied after ranking, so they never change the order.
 - **Polish and English UI, light and dark theme.** The catalog is Polish; English queries still work because the model is multilingual.
 
 ## Search quality
 
-`npm run eval` on 69 queries (12 product codes, 16 product names, 29 Polish problem descriptions, 12 English queries):
+`npm run eval` on 91 queries (15 product codes, 20 product names, 40 Polish problem descriptions, 16 English queries) over 436 products in 14 categories:
 
 | Mode | MRR | Recall@5 | nDCG@10 |
 | --- | --- | --- | --- |
-| Lexical | 0.40 | 41% | 0.39 |
-| Semantic | 0.65 | 74% | 0.62 |
-| **Hybrid** | **0.71** | **81%** | **0.69** |
+| Lexical | 0.39 | 40% | 0.37 |
+| Semantic | 0.66 | 80% | 0.61 |
+| **Hybrid** | **0.73** | **87%** | **0.69** |
 
 | Query type | n | Lexical | Semantic | Hybrid |
 | --- | --- | --- | --- | --- |
-| Product code | 12 | 1.00 | 0.51 | 1.00 |
-| Product name | 16 | 0.97 | 0.94 | 0.95 |
-| Problem (Polish) | 29 | 0.00 | 0.55 | 0.50 |
-| English | 12 | 0.01 | 0.62 | 0.61 |
+| Product code | 15 | 1.00 | 0.53 | 1.00 |
+| Product name | 20 | 0.97 | 0.92 | 0.96 |
+| Problem (Polish) | 40 | 0.03 | 0.54 | 0.51 |
+| English | 16 | 0.01 | 0.77 | 0.74 |
 
 (MRR per query type.) Lexical search is perfect on codes and useless on problems; semantic search is the opposite; hybrid keeps the best of both. Problem queries are hard on purpose: a test checks that the expected products **do not contain** the key words of the query (see `tests/catalog.test.ts`), so the data cannot cheat. The eval also lists the queries that still miss, for example *„gdzie ucieka ciepło z domu”* ("where is my house losing heat") does not yet find the thermal camera.
 
 ### Choosing the model
 
-The eval decided the model. Same ranking code, same queries:
+The eval decided the model. Same ranking code, same queries; measured on the first version of the catalog and ranking (339 products, 69 queries):
 
 | Model (quantization) | Download | Semantic MRR | Hybrid MRR |
 | --- | --- | --- | --- |
@@ -55,13 +55,13 @@ To try another model: `EMBEDDING_MODEL=e5-small npm run embed && EMBEDDING_MODEL
 
 | Hybrid ranking | MRR | Recall@5 | Problem MRR | Demo query rank |
 | --- | --- | --- | --- | --- |
-| Plain RRF (stop words only) | 0.67 | 78% | 0.42 | 8 |
-| + drop lexical hits covering < 50% of a 3+ word query | 0.71 | 84% | 0.49 | 7 |
-| + lexical confidence = coverage² in RRF | 0.72 | 84% | 0.52 | 7 |
-| + sentence-level max similarity | 0.71 | 81% | 0.50 | 1 |
+| Plain RRF (stop words only) | 0.67 | 80% | 0.39 | 9 |
+| + drop lexical hits covering < 50% of a 3+ word query | 0.68 | 82% | 0.43 | 8 |
+| + lexical confidence = coverage² in RRF | 0.70 | 82% | 0.47 | 8 |
+| + sentence-level max similarity (sentences of 8+ words) | 0.73 | 87% | 0.51 | 1 |
 
 - **Stop words and query coverage.** Without them, a long problem query matches every product that shares one word such as "starego" with it, and that noise pushes the semantic hits down.
-- **Sentence-level max similarity** scores a product by its whole text *or* its closest single sentence, whichever is higher. On average it is neutral (−0.01 MRR), but it fixes products whose meaning sits in one sentence of a longer description, which is exactly the demo query (rank 7 → 1). I kept it and say so here rather than tune the eval around it.
+- **Sentence-level max similarity** scores a product by its whole text *or* its closest single sentence, whichever is higher, so one precise sentence in a long description is not averaged away. The first version used every sentence and was neutral on average: short generic sentences such as „Wymaga chłodzenia wodą lub woskiem.” looked similar to almost any short query (a ball valve came first for "cut skirting boards at an angle"). Ignoring sentences under 8 words fixed that; thresholds from 6 to 12 words all score between 0.71 and 0.73 MRR, so 8 is not a lucky pick.
 
 ## Architecture
 
@@ -77,7 +77,7 @@ public/data/sentences.bin
 ```
 
 - **Product vectors are computed once, at build time** (`npm run embed`), with the same model, file and quantization the browser uses (`src/search/model.ts` is the single source of truth). The worker refuses vectors built by a different model.
-- **Int8 storage with a per-vector scale**: 339 products × 768 dims = 260 KB instead of 1 MB of Float32 (the round trip is unit-tested).
+- **Int8 storage with a per-vector scale**: 436 products × 768 dims = 335 KB instead of 1.3 MB of Float32 (the round trip is unit-tested).
 - **Brute-force cosine similarity** over all products takes 1–3 ms. An approximate index (HNSW) would be slower to build and less exact at this size.
 - **Lexical search works from the first second**; semantic results join as soon as the model is ready, and the current query re-runs automatically.
 - **WebGPU when available, WASM otherwise.** The ONNX Runtime WebAssembly files are bundled with the app instead of loaded from a CDN, so the demo does not depend on a third-party host at run time.
