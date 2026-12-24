@@ -1,28 +1,42 @@
 import { Fragment } from 'react';
 import { CATEGORY_LABELS } from '../data/categories';
+import type { Product } from '../data/types';
 import { useT } from '../i18n';
 import type { SearchResult } from '../search/engine';
 import { splitSentences } from '../search/text';
 import { formatPrice } from './format';
 import { Highlight } from './Highlight';
+import { SimilarList } from './SimilarList';
 
 /** Below this similarity the "closest sentence" is not shown: it would be a guess, not a match. */
 const SENTENCE_HIGHLIGHT_MIN = 0.35;
 
-export function ResultCard({ result, showHood, semantic }: { result: SearchResult; showHood: boolean; semantic: boolean }) {
+export type CardActions = {
+  onOpen: (id: string) => void;
+  onAdd: (sku: string) => void;
+  onCompare: (product: Product) => void;
+  compared: boolean;
+  onList: boolean;
+};
+
+type Props = { result: SearchResult; showHood: boolean; semantic: boolean; actions: CardActions };
+
+export function ResultCard({ result, showHood, semantic, actions }: Props) {
   const { t, lang } = useT();
   const { product: p, fused } = result;
   const sentences = splitSentences(p.description);
   const markSentence =
     semantic && result.bestSentence != null && (result.bestSentenceSimilarity ?? 0) >= SENTENCE_HIGHLIGHT_MIN ? result.bestSentence : null;
-  const pct = Math.round(result.relevance * 100);
+  const pct = result.relevance == null ? null : Math.round(result.relevance * 100);
 
   return (
     <article className="card">
       <div className="card-main">
         <header className="card-head">
           <h3 className="card-title">
-            <Highlight text={p.name} terms={result.lexicalTerms} />
+            <button type="button" className="card-open" onClick={() => actions.onOpen(p.id)}>
+              <Highlight text={p.name} terms={result.lexicalTerms} />
+            </button>
           </h3>
           <div className="card-meta">
             <code className="sku">
@@ -42,7 +56,13 @@ export function ResultCard({ result, showHood, semantic }: { result: SearchResul
             </Fragment>
           ))}
         </p>
-        {showHood && (
+        {result.substitutes.length > 0 && (
+          <section className="substitutes">
+            <h4>{t('product.substitutes')}</h4>
+            <SimilarList items={result.substitutes} onOpen={actions.onOpen} />
+          </section>
+        )}
+        {showHood && pct != null && (
           <dl className="hood-row">
             <div>
               <dt>{t('result.lexical')}</dt>
@@ -70,14 +90,28 @@ export function ResultCard({ result, showHood, semantic }: { result: SearchResul
           {formatPrice(lang, p.priceNet)} <small>{t('result.net')}</small>
         </div>
         <span className={`stock stock-${p.stock}`}>{t(`stock.${p.stock}`)}</span>
-        <div className="relevance" aria-label={`${t('result.relevance')}: ${pct}%`}>
-          <div className="relevance-bar">
-            <div style={{ width: `${pct}%` }} />
+        {pct != null && (
+          <div className="relevance" aria-label={`${t('result.relevance')}: ${pct}%`}>
+            <div className="relevance-bar">
+              <div style={{ width: `${pct}%` }} />
+            </div>
+            <span>
+              {t('result.relevance')} {pct}%
+            </span>
           </div>
-          <span>
-            {t('result.relevance')} {pct}%
-          </span>
-        </div>
+        )}
+        <button type="button" className="btn" onClick={() => actions.onAdd(p.sku)} aria-label={t('product.addNamed', { name: p.name })}>
+          {t(actions.onList ? 'product.added' : 'product.add')}
+        </button>
+        <label className="check">
+          <input
+            type="checkbox"
+            checked={actions.compared}
+            onChange={() => actions.onCompare(p)}
+            aria-label={t('product.compareNamed', { name: p.name })}
+          />
+          {t('product.compare')}
+        </label>
       </aside>
     </article>
   );

@@ -64,6 +64,17 @@ export function createLexicalIndex(products: Product[]) {
   const bySku = new Map(products.map((p) => [normalizeSku(p.sku), p.id]));
 
   return {
+    /** Finds a product code anywhere in the text. Short codes count only in capitals: "KAM" is a code, "kam" is a word. */
+    findSku(text: string): string | null {
+      const whole = bySku.get(normalizeSku(text));
+      if (whole) return whole;
+      for (const token of text.split(/[\s,;:()]+/)) {
+        const looksLikeCode = /\p{L}/u.test(token) && (/\d/.test(token) || (token.length >= 3 && token === token.toUpperCase()));
+        const id = looksLikeCode ? bySku.get(normalizeSku(token)) : undefined;
+        if (id) return id;
+      }
+      return null;
+    },
     search(query: string): LexicalHit[] {
       const q = query.trim();
       if (!q) return [];

@@ -1,31 +1,43 @@
-import { useId, useState } from 'react';
-import { EXAMPLES, useT } from '../i18n';
-import { EMPTY_FILTERS, type Filters } from '../search/filters';
+import { useMemo, useState } from 'react';
+import type { Product } from '../data/types';
+import { useT } from '../i18n';
 import { DEFAULT_OPTIONS } from '../search/engine';
-import { CompareView } from './CompareView';
-import { FiltersPanel } from './FiltersPanel';
-import { ModelStatus } from './ModelStatus';
-import { ResultCard } from './ResultCard';
+import { mergeFilters, parseQueryFilters } from '../search/queryFilters';
+import { CompareDialog } from './CompareDialog';
+import { addToOrder, type Choices } from './orderRows';
+import { OrderView } from './OrderView';
+import { ProductDialog } from './ProductDialog';
+import { QualityView } from './QualityView';
+import { SearchView } from './SearchView';
 import { useTheme } from './theme';
-import { UnderTheHood } from './UnderTheHood';
-import { useSearch, type ViewMode } from './useSearch';
+import { TABS } from './urlState';
+import { usePersistentState } from './usePersistentState';
+import { useSearch } from './useSearch';
+import { useUrlState } from './useUrlState';
 
-const VIEWS: ViewMode[] = ['hybrid', 'semantic', 'lexical', 'compare'];
+const MAX_COMPARED = 3;
+
+const isText = (v: unknown): v is string => typeof v === 'string';
+const isChoices = (v: unknown): v is Choices => typeof v === 'object' && v != null && Object.values(v).every(isText);
 
 export function App() {
   const { t, lang, setLang } = useT();
   const { theme, toggle } = useTheme();
-  const [query, setQuery] = useState('');
-  const [view, setView] = useState<ViewMode>('hybrid');
-  const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
+  const [url, update] = useUrlState();
   const [vectorWeight, setVectorWeight] = useState(DEFAULT_OPTIONS.vectorWeight);
-  const [showHood, setShowHood] = useState(true);
-  const state = useSearch(query, view, vectorWeight, filters);
-  const inputId = useId();
+  const [orderText, setOrderText] = usePersistentState('jyn-search.order', '', isText);
+  const [choices, setChoices] = usePersistentState<Choices>('jyn-search.order-choices', {}, isChoices);
+  const [compared, setCompared] = useState<Product[]>([]);
+  const [comparing, setComparing] = useState(false);
 
-  const main = state.main;
-  const hasQuery = query.trim().length > 0;
-  const semanticPending = hasQuery && main && !state.semantic && view !== 'lexical' && state.model.status !== 'error';
+  const parsed = useMemo(() => parseQueryFilters(url.query), [url.query]);
+  const filters = useMemo(() => mergeFilters(url.filters, parsed.filters), [url.filters, parsed]);
+  const state = useSearch(parsed.rest, url.view, vectorWeight, filters, orderText, url.product);
+
+  const toggleCompared = (p: Product) =>
+    setCompared((list) => (list.some((x) => x.id === p.id) ? list.filter((x) => x.id !== p.id) : [...list, p].slice(-MAX_COMPARED)));
+  const addProduct = (sku: string) => setOrderText((text) => addToOrder(text, sku));
+  const openProduct = (product: string) => update({ product });
 
   return (
     <div className="app">
@@ -48,80 +60,65 @@ export function App() {
         </div>
       </header>
 
-      <section className="search">
-        <label htmlFor={inputId} className="visually-hidden">
-          {t('search.label')}
-        </label>
-        <div className="search-row">
-          <input
-            id={inputId}
-            type="search"
-            autoFocus
-            autoComplete="off"
-            spellCheck={false}
-            placeholder={t('search.placeholder')}
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
+      <nav className="tabs" aria-label={t('nav.label')}>
+        {TABS.map((tab) => (
+          <button key={tab} type="button" aria-current={url.tab === tab ? 'page' : undefined} onClick={() => update({ tab })}>
+            {t(`nav.${tab}`)}
+            {tab === 'order' && state.order.results.length > 0 && <span className="count">{state.order.results.length}</span>}
+          </button>
+        ))}
+      </nav>
+
+      {url.tab === 'search' && (
+        <SearchView
+          url={url}
+          onUrlChange={update}
+          search={state}
+          textQuery={parsed.rest}
+          vectorWeight={vectorWeight}
+          onWeightChange={setVectorWeight}
+          compared={compared}
+          onCompare={toggleCompared}
+          onAdd={addProduct}
+          isOnList={(sku) => orderText.split('\n').some((l) => l.endsWith(`x ${sku}`))}
+        />
+      )}
+      {url.tab === 'order' && (
+        <OrderView
+          text={orderText}
+          onTextChange={setOrderText}
+          order={state.order}
+          choices={choices}
+          onChoose={(line, id) => setChoices((c) => ({ ...c, [line]: id }))}
+          model={state.model}
+          onLoadModel={state.loadModel}
+          onOpen={openProduct}
+        />
+      )}
+      {url.tab === 'quality' && <QualityView onTry={(query) => update({ tab: 'search', view: 'hybrid', query })} />}
+
+      {url.tab === 'search' && compared.length > 0 && (
+        <div className="compare-bar">
+          <button type="button" className="btn btn-primary" disabled={compared.length < 2} onClick={() => setComparing(true)}>
+            {t('compare.open', { count: compared.length })}
+          </button>
+          <span className="muted">{compared.length < 2 ? t('compare.hint') : compared.map((p) => p.sku).join(', ')}</span>
+          <button type="button" className="link" onClick={() => setCompared([])}>
+            {t('compare.clear')}
+          </button>
         </div>
-        <div className="examples">
-          <span className="muted">{t('search.examples')}</span>
-          {EXAMPLES[lang].map((ex) => (
-            <button key={ex} type="button" className="chip" onClick={() => setQuery(ex)}>
-              {ex}
-            </button>
-          ))}
-        </div>
-        <ModelStatus model={state.model} />
-      </section>
+      )}
 
-      <div className="layout">
-        <FiltersPanel filters={filters} onChange={setFilters} />
-
-        <main className="results">
-          <div className="results-bar">
-            <div className="segmented" role="group" aria-label={t('mode.label')}>
-              {VIEWS.map((v) => (
-                <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)}>
-                  {t(`mode.${v}`)}
-                </button>
-              ))}
-            </div>
-            {main && view !== 'compare' && hasQuery && (
-              <span className="muted">{t('results.count', { shown: main.results.length, total: main.total })}</span>
-            )}
-            <label className="check hood-toggle">
-              <input type="checkbox" checked={showHood} onChange={(e) => setShowHood(e.target.checked)} />
-              {t('hood.toggle')}
-            </label>
-          </div>
-
-          {semanticPending && <p className="notice">{t('model.lexicalOnly')}</p>}
-          {state.error && (
-            <p className="notice error" role="alert">
-              {state.error}
-            </p>
-          )}
-
-          {!hasQuery ? (
-            <p className="empty">{t('results.start')}</p>
-          ) : view === 'compare' && state.compare ? (
-            <CompareView compare={state.compare} />
-          ) : main && main.results.length === 0 ? (
-            <p className="empty">{t('results.empty')}</p>
-          ) : (
-            <div className="list" aria-live="polite">
-              {main?.results.map((r) => (
-                <ResultCard key={r.product.id} result={r} showHood={showHood} semantic={state.semantic && view !== 'lexical'} />
-              ))}
-            </div>
-          )}
-        </main>
-
-        {showHood && (
-          <UnderTheHood timings={hasQuery ? (main?.timings ?? null) : null} model={state.model} vectorWeight={vectorWeight} onWeightChange={setVectorWeight} />
-        )}
-      </div>
+      {comparing && <CompareDialog products={compared} onClose={() => setComparing(false)} />}
+      {url.product && state.details?.id === url.product && (
+        <ProductDialog
+          key={url.product}
+          details={state.details.data}
+          onClose={() => update({ product: null })}
+          onOpen={openProduct}
+          onAdd={addProduct}
+        />
+      )}
 
       <footer className="footer muted">{t('footer.about')}</footer>
     </div>

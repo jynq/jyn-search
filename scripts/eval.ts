@@ -1,10 +1,11 @@
-/** Search quality eval (MRR, Recall@5, nDCG@10) per mode and query type, printed as Markdown. Flags: --live, --sweep, --weight=0.6 */
+/** Search quality eval (MRR, Recall@5, nDCG@10) per mode and query type, printed as Markdown. Flags: --live, --sweep, --weight=0.6, --write (updates data/eval-report.json) */
+import { writeFileSync } from 'node:fs';
 import type { QueryType } from '../src/data/types';
 import { loadEmbedder } from '../src/search/embedder';
 import { DEFAULT_OPTIONS, TUNING } from '../src/search/engine';
-import { type EvalReport, runEval } from '../src/search/evaluate';
+import { buildReport, type EvalReport, runEval } from '../src/search/evaluate';
 import { MODES } from '../src/search/fusion';
-import { loadEngine, loadQueries, loadQueryVectors } from './node-assets';
+import { PATHS, evalTexts, loadEngine, loadEvalVectors, loadNoMatch, loadOrders, loadQueries } from './node-assets';
 
 const args = process.argv.slice(2);
 const weightArg = args.find((a) => a.startsWith('--weight='));
@@ -13,15 +14,15 @@ const vectorWeight = weightArg ? Number(weightArg.split('=')[1]) : DEFAULT_OPTIO
 const engine = loadEngine();
 const queries = loadQueries();
 
-let vectors = args.includes('--live') ? null : loadQueryVectors(queries);
-if (!vectors) {
+let byText = args.includes('--live') ? null : loadEvalVectors();
+if (!byText) {
   console.error('Embedding queries with the model (fixtures missing, stale or --live)…');
   const embedder = await loadEmbedder('cpu');
-  vectors = await embedder.embed(
-    queries.map((q) => q.q),
-    'query',
-  );
+  const texts = evalTexts();
+  const embedded = await embedder.embed(texts, 'query');
+  byText = new Map(texts.map((t, i) => [t, embedded[i]]));
 }
+const vectors = queries.map((q) => byText.get(q.q)!);
 
 const pct = (x: number) => `${(x * 100).toFixed(0)}%`;
 const num = (x: number) => x.toFixed(2);
@@ -66,4 +67,16 @@ if (args.includes('--sweep')) {
   }
 } else {
   printReport(runEval(engine, queries, vectors, { vectorWeight }));
+
+  const report = buildReport(engine, byText, { queries, orders: loadOrders(), noMatch: loadNoMatch() });
+  const { orders: o, noMatch: w } = report;
+  console.log(`\n### Order lines (${o.lines})\n`);
+  console.log(`- quantity read correctly: ${o.quantityCorrect}/${o.lines}`);
+  console.log(`- right product first: ${o.topCorrect}/${o.inCatalog}`);
+  console.log(`- accepted without a check: ${o.accepted}, of those correct: ${o.acceptedCorrect}`);
+  for (const f of o.failures) console.log(`- miss: "${f.line}" (${f.status}) → ${f.top ?? 'nothing'}`);
+  console.log('\n### "No good match" message\n');
+  console.log(`- off-topic queries detected (holdout): ${w.holdoutDetected}/${w.holdoutOffTopic}`);
+  console.log(`- false alarms: ${w.falseAlarms}/${w.onTopic}`);
+  if (args.includes('--write')) writeFileSync(PATHS.report, JSON.stringify(report, null, 2) + '\n');
 }

@@ -42,6 +42,16 @@ export function useT(): Ctx {
 
 /** Example queries shown under the search box, per UI language. The catalog itself stays Polish. */
 export const EXAMPLES: Record<Lang, string[]> = {
-  pl: ['coś do usuwania starego kleju z posadzki', 'sprawdzić czy wylewka wyschła przed układaniem parkietu', 'TD-PCD-125', 'kołki rozporowe 8 mm'],
-  en: ['something to remove old glue from a concrete floor', 'protect my lungs from dust', 'TD-PCD-125', 'drill a hole in porcelain tiles'],
+  pl: ['coś do usuwania starego kleju z posadzki', 'szlifierka do 500 zł od ręki', 'sprawdzić czy wylewka wyschła przed układaniem parkietu', 'TD-PCD-125', 'kołki rozporowe 8 mm'],
+  en: ['something to remove old glue from a concrete floor', 'angle grinder under 500 PLN in stock', 'protect my lungs from dust', 'TD-PCD-125', 'drill a hole in porcelain tiles'],
 };
+
+export const ORDER_EXAMPLE = `10x tarcza do betonu 125
+5 par rękawic
+TD-PCD-125
+100 m przewód YDYp 3x2,5
+200 szt wkręty do drewna 5x60
+silikon sanitarny biały, 4 szt.
+3x poziomica 120 cm
+szlifierka kątowa 150 mm - 1 szt.
+kawa ziarnista 1 kg`;

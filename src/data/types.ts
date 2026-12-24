@@ -44,3 +44,9 @@ export type EvalQuery = {
   /** Word stems that must NOT occur in the relevant products' text (keeps the data honest). */
   forbidden?: string[];
 };
+
+/** One pasted order line with its expected reading. An empty `relevant` means the catalog has no such product. */
+export type EvalOrderLine = { line: string; quantity: number; relevant: string[] };
+
+/** Queries for the "no good match" message. The holdout part was never used to choose its thresholds. */
+export type EvalNoMatch = { q: string; inCatalog: boolean; holdout: boolean };
