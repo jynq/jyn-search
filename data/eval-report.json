@@ -1,0 +1,156 @@
+{
+  "products": 436,
+  "queries": 91,
+  "modes": {
+    "lexical": {
+      "mrr": 0.391,
+      "recall5": 0.396,
+      "ndcg10": 0.366
+    },
+    "semantic": {
+      "mrr": 0.66,
+      "recall5": 0.802,
+      "ndcg10": 0.614
+    },
+    "hybrid": {
+      "mrr": 0.729,
+      "recall5": 0.868,
+      "ndcg10": 0.687
+    }
+  },
+  "types": [
+    {
+      "type": "sku",
+      "n": 15,
+      "lexical": 1,
+      "semantic": 0.528,
+      "hybrid": 1
+    },
+    {
+      "type": "name",
+      "n": 20,
+      "lexical": 0.975,
+      "semantic": 0.917,
+      "hybrid": 0.96
+    },
+    {
+      "type": "problem",
+      "n": 40,
+      "lexical": 0.025,
+      "semantic": 0.536,
+      "hybrid": 0.507
+    },
+    {
+      "type": "english",
+      "n": 16,
+      "lexical": 0.007,
+      "semantic": 0.771,
+      "hybrid": 0.74
+    }
+  ],
+  "misses": [
+    {
+      "q": "cieknie kran pod zlewem",
+      "type": "problem",
+      "rank": null,
+      "top": "Taśma rozprężna paroprzepuszczalna"
+    },
+    {
+      "q": "żeby nie wdychać pyłu przy szlifowaniu betonu",
+      "type": "problem",
+      "rank": null,
+      "top": "Tarcza garnkowa diamentowa do betonu 180 mm"
+    },
+    {
+      "q": "poprowadzić kable po ścianie bez kucia",
+      "type": "problem",
+      "rank": null,
+      "top": "Podnośnik do płyt g-k"
+    },
+    {
+      "q": "ochrona uszu przy kuciu",
+      "type": "problem",
+      "rank": 8,
+      "top": "Gogle ochronne szczelne"
+    },
+    {
+      "q": "woda zalała piwnicę",
+      "type": "problem",
+      "rank": 9,
+      "top": "Taśma rozprężna paroprzepuszczalna"
+    },
+    {
+      "q": "zabezpieczenie przed upadkiem z dachu",
+      "type": "problem",
+      "rank": null,
+      "top": "Membrana dachowa wysokoparoprzepuszczalna"
+    },
+    {
+      "q": "rozkuć starą posadzkę",
+      "type": "problem",
+      "rank": null,
+      "top": "Skrobak z wymiennym ostrzem"
+    },
+    {
+      "q": "loosen a rusted bolt",
+      "type": "english",
+      "rank": 7,
+      "top": "Kotwa stalowa opaskowa M10 × 90, 25 szt."
+    },
+    {
+      "q": "połączyć na trwałe dwa stalowe profile",
+      "type": "problem",
+      "rank": null,
+      "top": "Złączka zaprasowywana do PEX prosta 16 mm"
+    },
+    {
+      "q": "przewieźć ciężkie worki z cementem po budowie",
+      "type": "problem",
+      "rank": null,
+      "top": "Masa samopoziomująca 2–20 mm"
+    },
+    {
+      "q": "wywieźć gruz z remontu",
+      "type": "problem",
+      "rank": 10,
+      "top": "Tarcza garnkowa PCD 125 mm"
+    },
+    {
+      "q": "pomalować bramę natryskowo",
+      "type": "problem",
+      "rank": 9,
+      "top": "Akryl szpachlowy do malowania"
+    }
+  ],
+  "orders": {
+    "lines": 46,
+    "quantityCorrect": 46,
+    "inCatalog": 38,
+    "topCorrect": 35,
+    "accepted": 26,
+    "acceptedCorrect": 26,
+    "failures": [
+      {
+        "line": "zatyczki do uszu 1 op.",
+        "status": "none",
+        "top": null
+      },
+      {
+        "line": "flex 230 1 szt",
+        "status": "none",
+        "top": null
+      },
+      {
+        "line": "płyta gk zielona 12 szt",
+        "status": "check",
+        "top": "Wkręty do płyt g-k na taśmie"
+      }
+    ]
+  },
+  "noMatch": {
+    "holdoutOffTopic": 18,
+    "holdoutDetected": 11,
+    "onTopic": 107,
+    "falseAlarms": 0
+  }
+}

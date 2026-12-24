@@ -1,8 +1,18 @@
 import { useT } from '../i18n';
 import type { ModelState } from './useSearch';
 
-export function ModelStatus({ model }: { model: ModelState }) {
+export function ModelStatus({ model, onLoad }: { model: ModelState; onLoad: () => void }) {
   const { t } = useT();
+  if (model.status === 'idle') {
+    return (
+      <div className="model-status consent">
+        <span>{t('model.consent')}</span>
+        <button type="button" className="btn" onClick={onLoad}>
+          {t('model.download')}
+        </button>
+      </div>
+    );
+  }
   if (model.status === 'ready') {
     return (
       <p className="model-status ready" role="status">
@@ -29,7 +39,7 @@ export function ModelStatus({ model }: { model: ModelState }) {
   }
   return (
     <p className="model-status loading" role="status">
-      {t('model.loadingVectors')}
+      {t(model.status === 'vectors' ? 'model.loadingVectors' : 'model.starting')}
     </p>
   );
 }

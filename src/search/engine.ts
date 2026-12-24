@@ -32,19 +32,34 @@ export const TUNING = {
   sentenceMinWords: 8,
   /** Weigh lexical hits by coverage², so sharing one word with a long query barely counts. */
   lexicalConfidence: true,
+  /**
+   * A query about something the shop does not sell is about equally far from every product: the best
+   * one is neither close (maxTop) nor clearly closer than the average (maxGap). Cosine similarity
+   * alone cannot tell, because English queries score lower than Polish ones even when they are right.
+   */
+  noMatch: { maxTop: 0.6, maxGap: 0.09 },
+  similar: { minSimilarity: 0.84, differencePenalty: 0.08, limit: 4 },
 };
+
+export type SpecDifference = { name: string; from: string; to: string };
+export type SimilarProduct = { product: Product; similarity: number; differences: SpecDifference[] };
 
 export type SearchResult = {
   product: Product;
-  relevance: number;
+  /** Null when browsing without a query. */
+  relevance: number | null;
   fused: FusedItem;
   lexicalTerms: string[];
   exactSku: boolean;
   bestSentence: number | null;
   bestSentenceSimilarity: number | null;
+  /** In-stock products close to this one. Empty if the product itself is in stock. */
+  substitutes: SimilarProduct[];
 };
 
 export type SearchResponse = {
+  /** True when the catalog most likely has nothing for this query. */
+  weakMatch: boolean;
   results: SearchResult[];
   total: number;
   timings: { lexicalMs: number; vectorMs: number; fusionMs: number };
@@ -56,7 +71,7 @@ export type SentenceIndex = {
   sentenceIndex: number[];
 };
 
-type VectorScores = { products: Float32Array; sentences: Float32Array | null };
+type VectorScores = { products: Float32Array; sentences: Float32Array | null; top: number; mean: number };
 
 /**
  * Hybrid: share of the best possible RRF score (rank 1 in both lists), so a product found by
@@ -70,6 +85,15 @@ function relevance(f: FusedItem, best: number, mode: Mode): number {
 function toRanked(h: LexicalHit) {
   const confidence = h.exactSku || !TUNING.lexicalConfidence ? 1 : h.coverage ** 2;
   return { id: h.id, score: h.score, confidence };
+}
+
+const isWeak = ({ top, mean }: VectorScores) => top < TUNING.noMatch.maxTop && top - mean < TUNING.noMatch.maxGap;
+
+function specDifferences(from: Product, to: Product): SpecDifference[] {
+  return Object.keys(from.specs)
+    // "M14 / 22,23 mm" fits wherever "22,23 mm" does.
+    .filter((name) => name in to.specs && !to.specs[name].includes(from.specs[name]) && !from.specs[name].includes(to.specs[name]))
+    .map((name) => ({ name, from: from.specs[name], to: to.specs[name] }));
 }
 
 export class SearchEngine {
@@ -106,6 +130,7 @@ export class SearchEngine {
 
   /** Without a query vector (model still loading) hybrid search falls back to lexical. */
   search(query: string, queryVector: Float32Array | null, opts: SearchOptions): SearchResponse {
+    if (!query.trim()) return this.browse(opts);
     const mode: Mode = opts.mode === 'hybrid' && !queryVector ? 'lexical' : opts.mode;
 
     const t0 = performance.now();
@@ -137,6 +162,7 @@ export class SearchEngine {
         exactSku: lex?.exactSku ?? false,
         bestSentence: sentence?.index ?? null,
         bestSentenceSimilarity: sentence?.similarity ?? null,
+        substitutes: this.substitutes(this.products[idx]),
       };
     });
     const t3 = performance.now();
@@ -144,8 +170,63 @@ export class SearchEngine {
     return {
       results,
       total: filtered.length,
+      weakMatch: scores != null && !lexHits.some((h) => h.exactSku || h.coverage === 1) && isWeak(scores),
       timings: { lexicalMs: t1 - t0, vectorMs: t2 - t1, fusionMs: t3 - t2 },
     };
+  }
+
+  findBySku(text: string): Product | null {
+    const id = this.lexical.findSku(text);
+    return id ? this.product(id) : null;
+  }
+
+  findById(id: string): Product | null {
+    const i = this.byId.get(id);
+    return i == null ? null : this.products[i];
+  }
+
+  /**
+   * Nearest products by description, within the same category. Product vectors are precomputed, so this
+   * needs no model. A different size costs similarity: a 180 mm disc reads like a 125 mm one but does not fit.
+   */
+  similar(id: string, { availableOnly = false, limit = TUNING.similar.limit } = {}): SimilarProduct[] {
+    const idx = this.byId.get(id);
+    if (idx == null || !this.vectors) return [];
+    const { dim, data } = this.vectors;
+    const source = this.products[idx];
+    const sims = similarities(this.vectors, data.subarray(idx * dim, (idx + 1) * dim));
+    const rank = (s: SimilarProduct) => s.similarity - TUNING.similar.differencePenalty * s.differences.length;
+    return this.products
+      .map((product, i) => ({ product, similarity: sims[i] }))
+      .filter(
+        ({ product: p, similarity }) =>
+          p.id !== id && p.category === source.category && similarity >= TUNING.similar.minSimilarity && (!availableOnly || p.stock === 'available'),
+      )
+      .map((s): SimilarProduct => ({ ...s, differences: specDifferences(source, s.product) }))
+      .sort((a, b) => rank(b) - rank(a))
+      .slice(0, limit);
+  }
+
+  private substitutes(p: Product): SimilarProduct[] {
+    return p.stock === 'available' ? [] : this.similar(p.id, { availableOnly: true, limit: 2 });
+  }
+
+  private browse(opts: SearchOptions): SearchResponse {
+    const t0 = performance.now();
+    const matching = this.products.filter((p) => matchesFilters(p, opts.filters));
+    const results = matching.slice(0, opts.limit).map(
+      (product): SearchResult => ({
+        product,
+        relevance: null,
+        fused: { id: product.id, score: 0, lexical: null, vector: null },
+        lexicalTerms: [],
+        exactSku: false,
+        bestSentence: null,
+        bestSentenceSimilarity: null,
+        substitutes: this.substitutes(product),
+      }),
+    );
+    return { results, total: matching.length, weakMatch: false, timings: { lexicalMs: 0, vectorMs: 0, fusionMs: performance.now() - t0 } };
   }
 
   private product(id: string): Product {
@@ -156,12 +237,18 @@ export class SearchEngine {
     if (!this.vectors) return null;
     const products = similarities(this.vectors, query);
     const sentences = this.sentences ? similarities(this.sentences.store, query) : null;
+    let top = -1;
+    let sum = 0;
+    for (const s of products) {
+      top = Math.max(top, s);
+      sum += s;
+    }
     if (TUNING.sentenceMaxSim && this.sentences && sentences) {
       this.sentences.productIndex.forEach((p, s) => {
         if (this.sentenceWords[s] >= TUNING.sentenceMinWords && sentences[s] > products[p]) products[p] = sentences[s];
       });
     }
-    return { products, sentences };
+    return { products, sentences, top, mean: sum / products.length };
   }
 
   private vectorCandidates({ products: sims }: VectorScores) {

@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from '@testing-library/react';
-import { afterEach, describe, expect, it } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import catalog from '../data/catalog.json';
 import type { Product } from '../src/data/types';
 import { I18nProvider } from '../src/i18n';
@@ -18,12 +18,14 @@ const result: SearchResult = {
   exactSku: false,
   bestSentence: 2,
   bestSentenceSimilarity: 0.7,
+  substitutes: [],
 };
 
-const renderCard = (lang: 'pl' | 'en', semantic = true) =>
+const actions = { onOpen: vi.fn(), onAdd: vi.fn(), onCompare: vi.fn(), compared: false, onList: false };
+const renderCard = (lang: 'pl' | 'en', semantic = true, r = result) =>
   render(
     <I18nProvider initial={lang}>
-      <ResultCard result={result} showHood semantic={semantic} />
+      <ResultCard result={r} showHood semantic={semantic} actions={actions} />
     </I18nProvider>,
   );
 
@@ -44,5 +46,20 @@ describe('ResultCard', () => {
   it('does not mark a sentence in lexical mode', () => {
     const { container } = renderCard('pl', false);
     expect(container.querySelector('.semantic-hit')).toBeNull();
+  });
+
+  it('shows in-stock substitutes with the parameters that differ', () => {
+    const other = (catalog as Product[]).find((p) => p.id === 'szlifierka-betonu-180')!;
+    const substitutes = [{ product: other, similarity: 0.95, differences: [{ name: 'Średnica tarczy', from: '125 mm', to: '180 mm' }] }];
+    renderCard('pl', true, { ...result, substitutes });
+    expect(screen.getByText('Zamienniki dostępne od ręki')).toBeTruthy();
+    expect(screen.getByText('Średnica tarczy: 125 mm → 180 mm')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: other.name }));
+    expect(actions.onOpen).toHaveBeenCalledWith(other.id);
+  });
+
+  it('hides relevance when browsing without a query', () => {
+    renderCard('en', false, { ...result, relevance: null });
+    expect(screen.queryByText(/Relevance/)).toBeNull();
   });
 });
