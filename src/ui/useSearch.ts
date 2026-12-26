@@ -42,6 +42,8 @@ function reducer(state: State, msg: Action): State {
   switch (msg.type) {
     case 'lexical-ready':
       return { ...state, catalogSize: msg.products };
+    case 'vectors-loading':
+      return { ...state, model: { status: 'vectors' } };
     case 'model-idle':
       return { ...state, model: { status: 'idle' } };
     case 'model-progress':
@@ -51,7 +53,7 @@ function reducer(state: State, msg: Action): State {
     case 'model-error':
       return { ...state, model: { status: 'error', message: msg.message } };
     case 'error':
-      return { ...state, error: msg.message };
+      return { ...state, error: msg.message, order: { ...state.order, pending: false } };
     case 'results':
       return { ...state, semantic: msg.semantic, main: msg.main, compare: msg.compare, error: null };
     case 'order':
@@ -65,10 +67,7 @@ function reducer(state: State, msg: Action): State {
 
 const DEBOUNCE_MS = 150;
 
-/**
- * Owns the search Web Worker. Every query gets an increasing request id; the worker
- * drops stale ones and the UI ignores late answers, so fast typing never shows old results.
- */
+/** Requests carry an increasing id: the worker drops stale ones and late answers are ignored here. */
 export function useSearch(query: string, view: ViewMode, vectorWeight: number, filters: Filters, orderText: string, productId: string | null) {
   const [state, dispatch] = useReducer(reducer, initial);
   const workerRef = useRef<Worker | null>(null);
@@ -84,6 +83,7 @@ export function useSearch(query: string, view: ViewMode, vectorWeight: number, f
       if (msg.type === 'order' && msg.requestId !== orderRef.current) return;
       dispatch(msg);
     };
+    worker.onerror = (ev) => dispatch({ type: 'error', message: ev.message || 'The search worker could not start.' });
     worker.postMessage({ type: 'init', baseUrl: import.meta.env.BASE_URL } satisfies ToWorker);
     return () => worker.terminate();
   }, []);

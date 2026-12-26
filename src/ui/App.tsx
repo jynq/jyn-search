@@ -4,11 +4,12 @@ import { useT } from '../i18n';
 import { DEFAULT_OPTIONS } from '../search/engine';
 import { mergeFilters, parseQueryFilters } from '../search/queryFilters';
 import { CompareDialog } from './CompareDialog';
-import { addToOrder, type Choices } from './orderRows';
+import { addToOrder, type Choices, isOnList } from './orderRows';
 import { OrderView } from './OrderView';
 import { ProductDialog } from './ProductDialog';
 import { QualityView } from './QualityView';
 import { SearchView } from './SearchView';
+import { SiteLogo } from './SiteLogo';
 import { useTheme } from './theme';
 import { TABS } from './urlState';
 import { usePersistentState } from './usePersistentState';
@@ -43,6 +44,7 @@ export function App() {
     <div className="app">
       <header className="topbar">
         <div>
+          <SiteLogo />
           <h1>{t('app.title')}</h1>
           <p className="muted">{t('app.subtitle', { count: state.catalogSize ?? '…' })}</p>
         </div>
@@ -69,6 +71,12 @@ export function App() {
         ))}
       </nav>
 
+      {state.error && (
+        <p className="notice error" role="alert">
+          {state.error}
+        </p>
+      )}
+
       {url.tab === 'search' && (
         <SearchView
           url={url}
@@ -80,7 +88,7 @@ export function App() {
           compared={compared}
           onCompare={toggleCompared}
           onAdd={addProduct}
-          isOnList={(sku) => orderText.split('\n').some((l) => l.endsWith(`x ${sku}`))}
+          isOnList={(sku) => isOnList(orderText, sku)}
         />
       )}
       {url.tab === 'order' && (
@@ -114,6 +122,7 @@ export function App() {
         <ProductDialog
           key={url.product}
           details={state.details.data}
+          onList={state.details.data != null && isOnList(orderText, state.details.data.product.sku)}
           onClose={() => update({ product: null })}
           onOpen={openProduct}
           onAdd={addProduct}

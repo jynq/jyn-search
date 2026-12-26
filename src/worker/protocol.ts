@@ -27,6 +27,7 @@ export type ToWorker =
 
 export type FromWorker =
   | { type: 'lexical-ready'; products: number }
+  | { type: 'vectors-loading' }
   /** Vectors are ready, but the model needs the user's consent to a large download. */
   | { type: 'model-idle' }
   | { type: 'model-progress'; loadedBytes: number; totalBytes: number }

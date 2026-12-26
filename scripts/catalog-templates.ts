@@ -37,7 +37,7 @@ const v = (key: string, sku: string, name: string, price: number, specs?: Record
 });
 
 export const TEMPLATES: Template[] = [
-  // ───────────── Elektronarzędzia ─────────────
+  // Power tools
   {
     key: 'szlifierka-betonu',
     category: 'elektronarzedzia',
@@ -227,7 +227,7 @@ export const TEMPLATES: Template[] = [
     specs: { Moc: '1700 W', 'Głębokość': 'do 45 mm' },
   },
 
-  // ───────────── Tarcze i końcówki ─────────────
+  // Discs and bits
   {
     key: 'tarcza-pcd',
     category: 'tarcze-i-koncowki',
@@ -454,7 +454,7 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // ───────────── Narzędzia ręczne ─────────────
+  // Hand tools
   {
     key: 'skrobak',
     category: 'narzedzia-reczne',
@@ -657,7 +657,7 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // ───────────── Chemia budowlana ─────────────
+  // Construction chemicals
   {
     key: 'masa-samopoziomujaca',
     category: 'chemia-budowlana',
@@ -855,7 +855,7 @@ export const TEMPLATES: Template[] = [
     specs: { Opakowanie: '10 kg', Kolor: 'szary RAL 7035' },
   },
 
-  // ───────────── Mocowania ─────────────
+  // Fasteners
   {
     key: 'kolki-rozporowe',
     category: 'mocowania',
@@ -1014,7 +1014,7 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // ───────────── BHP ─────────────
+  // Safety equipment
   {
     key: 'polmaska-ffp3',
     category: 'bhp',
@@ -1194,7 +1194,7 @@ export const TEMPLATES: Template[] = [
     specs: {},
   },
 
-  // ───────────── Pomiarowe ─────────────
+  // Measuring tools
   {
     key: 'laser-krzyzowy',
     category: 'pomiarowe',
@@ -1312,7 +1312,7 @@ export const TEMPLATES: Template[] = [
     specs: { 'Długość': '300 mm' },
   },
 
-  // ───────────── Hydraulika ─────────────
+  // Plumbing
   {
     key: 'zawor-kulowy',
     category: 'hydraulika',
@@ -1461,7 +1461,7 @@ export const TEMPLATES: Template[] = [
     specs: { Zakres: '0–60 bar' },
   },
 
-  // ───────────── Elektryka ─────────────
+  // Electrical
   {
     key: 'przewod-ydy',
     category: 'elektryka',
@@ -1632,7 +1632,7 @@ export const TEMPLATES: Template[] = [
     specs: { Wymiar: '19 mm × 20 m' },
   },
 
-  // ───────────── Wykończenia ─────────────
+  // Painting and finishing
   {
     key: 'farba-lateksowa',
     category: 'wykonczenia',
@@ -1769,7 +1769,7 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // ───────────── Izolacje ─────────────
+  // Insulation
   {
     key: 'welna-mineralna',
     category: 'izolacje',
@@ -1904,7 +1904,7 @@ export const TEMPLATES: Template[] = [
     specs: { Gramatura: '145 g/m²', Rolka: '50 m²' },
   },
 
-  // ───────────── Spawalnictwo ─────────────
+  // Welding
   {
     key: 'spawarka-mig',
     category: 'spawalnictwo',
@@ -2010,7 +2010,7 @@ export const TEMPLATES: Template[] = [
     specs: { 'Długość': '200 mm' },
   },
 
-  // ───────────── Pneumatyka ─────────────
+  // Pneumatic tools
   {
     key: 'sprezarka',
     category: 'pneumatyka',
@@ -2118,7 +2118,7 @@ export const TEMPLATES: Template[] = [
     specs: { Gwint: '1/4"', Filtr: '5 µm' },
   },
 
-  // ───────────── Drabiny i transport ─────────────
+  // Ladders and handling
   {
     key: 'drabina',
     category: 'transport-i-dostep',

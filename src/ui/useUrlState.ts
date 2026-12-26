@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { parseUrl, toUrl, type UrlState } from './urlState';
 
-/** Keeps the view in the address bar, so a refresh or a shared link restores it. */
 export function useUrlState() {
   const [state, setState] = useState<UrlState>(() => parseUrl(location.search));
 

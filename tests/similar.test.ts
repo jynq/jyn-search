@@ -33,6 +33,22 @@ describe('similar products', () => {
     expect(other.differences).toContainEqual({ name: 'Średnica', from: '125 mm', to: '180 mm' });
   });
 
+  it('compares whole values, so 5 kg is not the same as 25 kg', () => {
+    const [a, b, c] = engine.products.slice(0, 3).map((p) => ({ ...p, category: 'bhp' as const, stock: 'available' as const }));
+    const vectors = { dim: 1, count: 3, data: new Float32Array([1, 1, 1]) };
+    const small = new SearchEngine(
+      [
+        { ...a, specs: { Opakowanie: '5 kg', Mocowanie: '22,23 mm' } },
+        { ...b, specs: { Opakowanie: '25 kg', Mocowanie: 'M14 / 22,23 mm' } },
+        { ...c, specs: { Opakowanie: '5 kg', Mocowanie: '22,23 mm' } },
+      ],
+      vectors,
+    );
+    const similar = small.similar(a.id);
+    expect(similar[0]).toMatchObject({ product: { id: c.id }, differences: [] });
+    expect(similar[1].differences).toEqual([{ name: 'Opakowanie', from: '5 kg', to: '25 kg' }]);
+  });
+
   it('returns nothing when no product is close enough', () => {
     expect(ids('apteczka')).toEqual([]);
   });

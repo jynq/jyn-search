@@ -43,7 +43,6 @@ function download(name: string, content: string) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-/** What a buyer should know before accepting the row. */
 function rowNotes({ product, ordered, quantity, packSize, fits, missing }: Row, t: ReturnType<typeof useT>['t']): string[] {
   if (!product) return [];
   const notes: string[] = [];

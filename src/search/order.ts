@@ -87,17 +87,17 @@ function parseLine(raw: string): OrderLine {
 const ONLY_QUANTITY = re(`^\\s*\\d+(?:[.,]\\d+)?\\s*(?:${ANY_UNIT})?\\s*$`);
 
 /** One item per line. A list written as a single sentence is split on commas instead. */
-export function parseOrder(text: string): OrderLine[] {
-  let lines = text.split(/\r?\n/).filter((l) => l.trim());
-  if (lines.length === 1) {
-    lines = lines[0].split(/,\s+/).reduce<string[]>((out, part) => {
-      if (out.length && ONLY_QUANTITY.test(part)) out[out.length - 1] += `, ${part}`;
-      else if (part.trim()) out.push(part);
-      return out;
-    }, []);
-  }
-  return lines.map((l) => parseLine(l.trim())).filter((l) => l.query);
+export function splitOrder(text: string): string[] {
+  const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  if (lines.length !== 1) return lines;
+  return lines[0].split(/,\s+/).reduce<string[]>((out, part) => {
+    if (out.length && ONLY_QUANTITY.test(part)) out[out.length - 1] += `, ${part}`;
+    else if (part.trim()) out.push(part.trim());
+    return out;
+  }, []);
 }
+
+export const parseOrder = (text: string): OrderLine[] => splitOrder(text).map(parseLine).filter((l) => l.query);
 
 /** Sizes such as 125, 3x2,5, 1/2" or 18V. A wrong size is a wrong product, whatever the text says. */
 function numbersIn(text: string): Set<string> {

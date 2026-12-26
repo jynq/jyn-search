@@ -10,7 +10,7 @@ export function FiltersPanel({ filters, onChange }: { filters: Filters; onChange
       ...filters,
       categories: filters.categories.includes(c) ? filters.categories.filter((x) => x !== c) : [...filters.categories, c],
     });
-  const price = (v: string) => (v.trim() === '' || Number.isNaN(Number(v)) ? null : Number(v));
+  const price = (v: string) => (v.trim() !== '' && Number(v) >= 0 ? Number(v) : null);
 
   return (
     <aside className="filters" aria-label={t('filters.title')}>

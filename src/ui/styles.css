@@ -87,7 +87,7 @@ input {
   padding: 24px 20px 40px;
 }
 
-/* ── Top bar ── */
+/* Top bar */
 .topbar {
   display: flex;
   justify-content: space-between;
@@ -97,6 +97,19 @@ input {
 }
 .topbar h1 {
   font-size: 1.6rem;
+}
+.site-logo {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: var(--text);
+  font: 700 1.15rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-decoration: none;
+}
+.site-logo span {
+  color: var(--accent);
+}
+.site-logo:hover {
+  color: var(--accent);
 }
 .topbar p {
   margin: 4px 0 0;
@@ -140,7 +153,7 @@ input {
   font-size: 1.1rem;
 }
 
-/* ── Search ── */
+/* Search */
 .search {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -197,7 +210,7 @@ input {
   accent-color: var(--accent);
 }
 
-/* ── Layout ── */
+/* Layout */
 .layout {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr) 280px;
@@ -286,7 +299,7 @@ legend {
   cursor: default;
 }
 
-/* ── Results ── */
+/* Results */
 .results-bar {
   display: flex;
   gap: 12px;
@@ -457,7 +470,7 @@ mark {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-/* ── Under the hood ── */
+/* Under the hood */
 .timings,
 .facts {
   margin: 0 0 12px;
@@ -511,7 +524,7 @@ mark {
   color: var(--muted);
 }
 
-/* ── Compare ── */
+/* Compare */
 .compare {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -560,7 +573,7 @@ mark {
   text-align: center;
 }
 
-/* ── Shared controls ── */
+/* Shared controls */
 .btn {
   border: 1px solid var(--border);
   background: var(--surface-2);
@@ -603,7 +616,7 @@ mark {
   color: var(--text);
 }
 
-/* ── Tabs ── */
+/* Tabs */
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -632,7 +645,7 @@ mark {
   font-size: 0.8rem;
 }
 
-/* ── Filter chips ── */
+/* Filter chips */
 .filter-chips {
   list-style: none;
   display: flex;
@@ -647,7 +660,7 @@ mark {
   color: var(--accent);
 }
 
-/* ── Card additions ── */
+/* Card additions */
 .card-open {
   border: 0;
   background: none;
@@ -698,7 +711,7 @@ mark {
   background: var(--surface);
 }
 
-/* ── Dialogs ── */
+/* Dialogs */
 .modal {
   width: min(720px, calc(100vw - 32px));
   max-height: calc(100dvh - 48px);
@@ -772,7 +785,7 @@ mark {
   border-radius: var(--radius);
 }
 
-/* ── Tables ── */
+/* Tables */
 .table-scroll {
   overflow-x: auto;
   container-type: inline-size;
@@ -808,7 +821,7 @@ mark {
   font-weight: 600;
 }
 
-/* ── Order list ── */
+/* Order list */
 .order,
 .quality {
   display: grid;
@@ -919,7 +932,7 @@ mark {
   }
 }
 
-/* ── Quality page ── */
+/* Quality page */
 .quality .panel {
   min-width: 0;
   overflow-x: auto;

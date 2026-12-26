@@ -37,7 +37,8 @@ export function SearchView({ url, onUrlChange, search, textQuery, vectorWeight, 
   const hasText = textQuery.trim().length > 0;
   const comparing = hasText && view === 'compare' && search.compare;
   const loading = model.status === 'vectors' || model.status === 'downloading';
-  const semanticPending = hasText && main && !search.semantic && view !== 'lexical' && loading;
+  const needsModel = hasText && view === 'semantic' && !search.semantic;
+  const semanticPending = hasText && main && !search.semantic && view !== 'lexical' && !needsModel && loading;
   const hideWeak = main?.weakMatch && view !== 'compare' && shownAnyway !== textQuery;
 
   return (
@@ -88,7 +89,7 @@ export function SearchView({ url, onUrlChange, search, textQuery, vectorWeight, 
               ))}
             </div>
             {main && !comparing && !hideWeak && (
-              <span className="muted">
+              <span className="muted" role="status">
                 {hasText ? t('results.count', { shown: main.results.length, total: main.total }) : t('results.browse', { total: main.total })}
               </span>
             )}
@@ -99,16 +100,11 @@ export function SearchView({ url, onUrlChange, search, textQuery, vectorWeight, 
           </div>
 
           {semanticPending && <p className="notice">{t('model.lexicalOnly')}</p>}
-          {search.error && (
-            <p className="notice error" role="alert">
-              {search.error}
-            </p>
-          )}
 
           {!main ? (
             <p className="empty">{t('results.start')}</p>
           ) : comparing ? (
-            <CompareView compare={comparing} />
+            <CompareView compare={comparing} semantic={search.semantic} />
           ) : hideWeak ? (
             <div className="empty" role="status">
               <strong>{t('results.weak')}</strong>
@@ -117,10 +113,12 @@ export function SearchView({ url, onUrlChange, search, textQuery, vectorWeight, 
                 {t('results.showAnyway')}
               </button>
             </div>
+          ) : needsModel ? (
+            <p className="empty">{t('results.needsModel')}</p>
           ) : main.results.length === 0 ? (
             <p className="empty">{t('results.empty')}</p>
           ) : (
-            <div className="list" aria-live="polite">
+            <div className="list">
               {main.results.map((r) => (
                 <ResultCard
                   key={r.product.id}

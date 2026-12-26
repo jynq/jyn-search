@@ -12,29 +12,32 @@ import { SearchEngine, type SearchOptions } from '../search/engine';
 import { MODES, type Mode } from '../search/fusion';
 import { EMBEDDING_MODEL } from '../search/model';
 import { matchOrderLine, parseOrder, type OrderLine } from '../search/order';
+import { createQueryEmbedder } from '../search/queryEmbedder';
 import type { FromWorker, ModeResults, OrderResult, ToWorker } from './protocol';
 
 declare const self: DedicatedWorkerGlobalScope;
 
-const QUERY_CACHE_SIZE = 200;
-
 const products = catalog as Product[];
 let engine = new SearchEngine(products, null);
-let embedder: Embedder | null = null;
+let embedQuery: ReturnType<typeof createQueryEmbedder> | null = null;
+let baseUrl = '/';
 let latestRequest = 0;
 let latestOrder = 0;
 let modelRequested = false;
-/** The ONNX session runs one inference at a time, and a search can arrive while an order is being matched. */
-let embedding: Promise<unknown> = Promise.resolve();
-const queryCache = new Map<string, Float32Array>();
 
 const post = (msg: FromWorker) => self.postMessage(msg);
 
-async function loadVectors(baseUrl: string): Promise<SearchEngine> {
+async function fetchData(file: string): Promise<Response> {
+  const response = await fetch(`${baseUrl}data/${file}`);
+  if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
+  return response;
+}
+
+async function loadVectors(): Promise<SearchEngine> {
   const [meta, productBytes, sentenceBytes] = await Promise.all([
-    fetch(`${baseUrl}data/embeddings.meta.json`).then((r) => r.json() as Promise<EmbeddingsMeta>),
-    fetch(`${baseUrl}data/products.bin`).then((r) => r.arrayBuffer()),
-    fetch(`${baseUrl}data/sentences.bin`).then((r) => r.arrayBuffer()),
+    fetchData('embeddings.meta.json').then((r) => r.json() as Promise<EmbeddingsMeta>),
+    fetchData('products.bin').then((r) => r.arrayBuffer()),
+    fetchData('sentences.bin').then((r) => r.arrayBuffer()),
   ]);
   if (meta.model !== EMBEDDING_MODEL.id || meta.dtype !== EMBEDDING_MODEL.dtype) {
     throw new Error(`Vectors were built with ${meta.model} (${meta.dtype}), the app uses ${EMBEDDING_MODEL.id}. Run npm run embed.`);
@@ -67,7 +70,7 @@ async function loadModel(): Promise<Embedder> {
     try {
       const loaded = await loadEmbedder(device, onProgress);
       // The first inference compiles kernels and is much slower than the rest.
-      await loaded.embed(['rozgrzewka'], 'query');
+      await loaded.embed(['warm-up'], 'query');
       return loaded;
     } catch (e) {
       lastError = e;
@@ -88,10 +91,10 @@ async function isModelCached(): Promise<boolean> {
   }
 }
 
-async function init(baseUrl: string) {
-  post({ type: 'lexical-ready', products: products.length });
+async function prepareSemantic() {
+  post({ type: 'vectors-loading' });
   try {
-    engine = await loadVectors(baseUrl);
+    engine = await loadVectors();
   } catch (e) {
     post({ type: 'model-error', message: `Could not load product vectors: ${(e as Error).message}` });
     return;
@@ -101,33 +104,18 @@ async function init(baseUrl: string) {
 }
 
 async function startModel() {
-  if (modelRequested || !engine.hasVectors) return;
+  if (modelRequested) return;
   modelRequested = true;
   post({ type: 'model-progress', loadedBytes: 0, totalBytes: 0 });
   const t0 = performance.now();
   try {
-    embedder = await loadModel();
-    post({ type: 'model-ready', device: embedder.device, loadMs: performance.now() - t0 });
+    const { device, embed } = await loadModel();
+    embedQuery = createQueryEmbedder(async (query) => (await embed([query], 'query'))[0]);
+    post({ type: 'model-ready', device, loadMs: performance.now() - t0 });
   } catch (e) {
     modelRequested = false;
     post({ type: 'model-error', message: (e as Error).message });
   }
-}
-
-async function embedQuery(query: string): Promise<{ vector: Float32Array | null; ms: number | null }> {
-  const key = query.trim().toLowerCase();
-  if (!embedder || !engine.hasVectors || !key) return { vector: null, ms: null };
-  const cached = queryCache.get(key);
-  if (cached) return { vector: cached, ms: 0 };
-  const { embed } = embedder;
-  await embedding;
-  const t0 = performance.now();
-  const run = embed([query], 'query');
-  embedding = run.catch(() => null);
-  const [vector] = await run;
-  queryCache.set(key, vector);
-  if (queryCache.size > QUERY_CACHE_SIZE) queryCache.delete(queryCache.keys().next().value!);
-  return { vector, ms: performance.now() - t0 };
 }
 
 function run(query: string, vector: Float32Array | null, embedMs: number | null, options: SearchOptions): ModeResults {
@@ -143,9 +131,12 @@ function run(query: string, vector: Float32Array | null, embedMs: number | null,
 
 async function search(msg: Extract<ToWorker, { type: 'search' }>) {
   latestRequest = msg.requestId;
-  const { vector, ms } = await embedQuery(msg.query);
-  if (msg.requestId !== latestRequest) return;
+  const isStale = () => msg.requestId !== latestRequest;
+  const embedded = msg.query.trim() && embedQuery ? await embedQuery(msg.query, isStale) : null;
+  if (isStale()) return;
 
+  const vector = embedded?.vector ?? null;
+  const ms = embedded?.ms ?? null;
   const main = run(msg.query, vector, ms, msg.options);
   const compare = msg.compare
     ? (Object.fromEntries(MODES.map((mode) => [mode, run(msg.query, vector, ms, { ...msg.options, mode })])) as Record<Mode, ModeResults>)
@@ -165,13 +156,14 @@ async function matchOrder({ requestId, text }: Extract<ToWorker, { type: 'match-
   latestOrder = requestId;
   const lines = parseOrder(text);
   const results = lines.map((line) => matchLine(line, null));
-  post({ type: 'order', requestId, pending: embedder != null, results });
-  if (!embedder) return;
+  post({ type: 'order', requestId, pending: embedQuery != null, results });
+  if (!embedQuery) return;
+  const isStale = () => requestId !== latestOrder;
   for (const [i, line] of lines.entries()) {
     if (results[i].match.status === 'exact') continue;
-    const { vector } = await embedQuery(line.query);
-    if (requestId !== latestOrder) return;
-    results[i] = matchLine(line, vector);
+    const embedded = await embedQuery(line.query, isStale);
+    if (isStale()) return;
+    results[i] = matchLine(line, embedded?.vector ?? null);
     post({ type: 'order', requestId, pending: true, results });
   }
   post({ type: 'order', requestId, pending: false, results });
@@ -184,8 +176,11 @@ function details(id: string) {
 
 self.onmessage = async ({ data: msg }: MessageEvent<ToWorker>) => {
   try {
-    if (msg.type === 'init') await init(msg.baseUrl);
-    else if (msg.type === 'load-model') await startModel();
+    if (msg.type === 'init') {
+      baseUrl = msg.baseUrl;
+      post({ type: 'lexical-ready', products: products.length });
+      await prepareSemantic();
+    } else if (msg.type === 'load-model') await (engine.hasVectors ? startModel() : prepareSemantic());
     else if (msg.type === 'match-order') await matchOrder(msg);
     else if (msg.type === 'details') details(msg.id);
     else await search(msg);

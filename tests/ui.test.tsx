@@ -6,9 +6,11 @@ import { I18nProvider } from '../src/i18n';
 import { EMPTY_FILTERS } from '../src/search/filters';
 import { matchOrderLine, parseOrder } from '../src/search/order';
 import { FilterChips } from '../src/ui/FilterChips';
+import { Modal } from '../src/ui/Modal';
 import { ModelStatus } from '../src/ui/ModelStatus';
 import { OrderView } from '../src/ui/OrderView';
 import { QualityView } from '../src/ui/QualityView';
+import { SiteLogo } from '../src/ui/SiteLogo';
 
 afterEach(cleanup);
 const engine = loadEngine();
@@ -37,6 +39,49 @@ describe('ModelStatus', () => {
     show(<ModelStatus model={{ status: 'idle' }} onLoad={onLoad} />);
     fireEvent.click(screen.getByRole('button', { name: 'Pobierz model' }));
     expect(onLoad).toHaveBeenCalledOnce();
+  });
+});
+
+describe('ModelStatus after an error', () => {
+  it('offers another try', () => {
+    const onLoad = vi.fn();
+    show(<ModelStatus model={{ status: 'error', message: 'HTTP 503' }} onLoad={onLoad} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Spróbuj ponownie' }));
+    expect(onLoad).toHaveBeenCalledOnce();
+  });
+});
+
+describe('SiteLogo', () => {
+  it('links to the home page', () => {
+    show(<SiteLogo />);
+    const link = screen.getByRole('link', { name: 'JYN, strona główna' });
+    expect(link.getAttribute('href')).toBe('https://jyn.com.pl');
+    expect(link.textContent).toBe('<JYN/>');
+  });
+});
+
+describe('Modal', () => {
+  it('ignores a late close event when the dialog is open again', () => {
+    HTMLDialogElement.prototype.showModal = function () { this.open = true; };
+    HTMLDialogElement.prototype.close = function () { this.open = false; };
+    const onClose = vi.fn();
+    show(<Modal title="Produkt" onClose={onClose}>{null}</Modal>);
+    const dialog = screen.getByRole('dialog') as HTMLDialogElement;
+    fireEvent(dialog, new Event('close'));
+    expect(onClose).not.toHaveBeenCalled();
+    dialog.close();
+    fireEvent(dialog, new Event('close'));
+    expect(onClose).toHaveBeenCalledOnce();
+  });
+});
+
+describe('blocked storage', () => {
+  it('does not stop the app from starting', () => {
+    const blocked = vi.spyOn(window, 'localStorage', 'get').mockImplementation(() => {
+      throw new DOMException('denied', 'SecurityError');
+    });
+    expect(() => render(<I18nProvider><SiteLogo /></I18nProvider>)).not.toThrow();
+    blocked.mockRestore();
   });
 });
 

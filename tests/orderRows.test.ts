@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { loadEngine } from '../scripts/node-assets';
 import { matchOrderLine, parseOrder } from '../src/search/order';
-import { addToOrder, orderTotal, toRow } from '../src/ui/orderRows';
+import { addToOrder, isOnList, orderTotal, toRow } from '../src/ui/orderRows';
 import type { OrderResult } from '../src/worker/protocol';
 
 const engine = loadEngine();
@@ -55,5 +55,18 @@ describe('addToOrder', () => {
     expect(addToOrder(once, 'YDY-3x2.5')).toBe('5 par rękawic\n2x YDY-3x2.5');
     expect(parseOrder(once)[1]).toMatchObject({ quantity: 1, query: 'YDY-3x2.5' });
     expect(addToOrder('', 'KAM')).toBe('1x KAM');
+  });
+});
+
+describe('adding to a one-line list', () => {
+  it('keeps the items that were separated by commas', () => {
+    const text = addToOrder('2x KSK-BI, silikon sanitarny biały, 4 szt.', 'TD-PCD-125');
+    expect(text.split('\n')).toEqual(['2x KSK-BI', 'silikon sanitarny biały, 4 szt.', '1x TD-PCD-125']);
+    expect(parseOrder(text)).toHaveLength(3);
+  });
+
+  it('knows which products are on the list', () => {
+    expect(isOnList('kask\n3x TD-PCD-125', 'TD-PCD-125')).toBe(true);
+    expect(isOnList('3x TD-PCD-125', 'PCD-125')).toBe(false);
   });
 });

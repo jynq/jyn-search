@@ -1,10 +1,4 @@
-/**
- * The single source of truth for the embedding model. The build script and the
- * browser worker both read this, so product vectors and query vectors always
- * come from the same model, revision and quantization.
- *
- * Candidates were compared with `npm run eval` (see README, "Choosing the model").
- */
+/** Product vectors (build script) and query vectors (browser) must come from the same model and quantization. */
 const MODELS = {
   'minilm-l12': {
     id: 'Xenova/paraphrase-multilingual-MiniLM-L12-v2',

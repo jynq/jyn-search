@@ -9,7 +9,6 @@ export type Embedder = {
   embed(texts: string[], kind: EmbedKind): Promise<Float32Array[]>;
 };
 
-/** Works in Node (build scripts) and in a Web Worker: Transformers.js picks the runtime itself. */
 export async function loadEmbedder(device: Device, onProgress?: ProgressCallback): Promise<Embedder> {
   const { pipeline } = await import('@huggingface/transformers');
   const extractor = await pipeline('feature-extraction', EMBEDDING_MODEL.id, {

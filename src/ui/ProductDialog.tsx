@@ -5,9 +5,9 @@ import { formatPrice } from './format';
 import { Modal } from './Modal';
 import { SimilarList } from './SimilarList';
 
-type Props = { details: ProductDetails | null; onClose: () => void; onOpen: (id: string) => void; onAdd: (sku: string) => void };
+type Props = { details: ProductDetails | null; onList: boolean; onClose: () => void; onOpen: (id: string) => void; onAdd: (sku: string) => void };
 
-export function ProductDialog({ details, onClose, onOpen, onAdd }: Props) {
+export function ProductDialog({ details, onList, onClose, onOpen, onAdd }: Props) {
   const { t, lang } = useT();
   if (!details) {
     return (
@@ -32,7 +32,7 @@ export function ProductDialog({ details, onClose, onOpen, onAdd }: Props) {
         </span>
         <span className={`stock stock-${p.stock}`}>{t(`stock.${p.stock}`)}</span>
         <button type="button" className="btn" onClick={() => onAdd(p.sku)}>
-          {t('product.add')}
+          {t(onList ? 'product.added' : 'product.add')}
         </button>
       </div>
       <h2>{t('product.specs')}</h2>

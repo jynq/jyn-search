@@ -110,7 +110,7 @@ public/data/sentences.bin
 ```
 data/                catalog.json (generated), eval-*.json (hand-labelled; eval-report.json is generated)
 public/data/         product and sentence vectors + metadata (generated)
-scripts/             generate-catalog, embed, embed-queries, eval
+scripts/             generate-catalog, embed, embed-queries, eval, ablation
 src/search/          pure search logic: lexical, vector, fusion, filters, order lines, eval
 src/worker/          the Web Worker and its typed message protocol
 src/ui/              React components, theme, search hook
@@ -130,7 +130,8 @@ npm run dev          # http://localhost:5173
 npm test             # unit + ranking tests (no model download, uses tests/fixtures)
 npm run eval         # full quality report
 npm run ablation     # what each ranking feature adds
-npm run build        # type check + production build into dist/
+npm run typecheck
+npm run build        # production build into dist/
 ```
 
 After changing the catalog or the model:
@@ -146,7 +147,7 @@ The repository includes the generated vectors, so `npm run dev` works without ru
 
 ## Deployment
 
-`.github/workflows/ci.yml` type-checks, tests and builds every push and pull request, and deploys `main` to GitHub Pages if the repository is public. To enable it, set **Settings → Pages → Source** to **GitHub Actions**.
+`.github/workflows/ci.yml` type-checks, tests and builds every push and pull request, and deploys `main` to GitHub Pages if the repository is public. To enable it, set **Settings → Pages → Source** to **GitHub Actions** and add a custom domain: the build expects to be served from the root of a domain, not from `/jyn-search/`.
 
 ## Limitations and next steps
 

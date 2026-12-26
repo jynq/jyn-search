@@ -21,8 +21,6 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name == 'push'
         with:
@@ -30,7 +28,6 @@ jobs:
 
   deploy:
     needs: test
-    # GitHub Pages is not available for this repository while it is private.
     if: github.ref == 'refs/heads/main' && github.event_name == 'push' && !github.event.repository.private
     runs-on: ubuntu-latest
     permissions:

@@ -4,7 +4,7 @@ import type { ModeResults } from '../worker/protocol';
 import { formatMs } from './format';
 import { Highlight } from './Highlight';
 
-export function CompareView({ compare }: { compare: Record<Mode, ModeResults> }) {
+export function CompareView({ compare, semantic }: { compare: Record<Mode, ModeResults>; semantic: boolean }) {
   const { t } = useT();
   return (
     <div className="compare">
@@ -17,7 +17,7 @@ export function CompareView({ compare }: { compare: Record<Mode, ModeResults> })
               <small>{formatMs(r.timings.totalMs)}</small>
             </h3>
             {r.results.length === 0 ? (
-              <p className="muted">{t('results.empty')}</p>
+              <p className="muted">{t(mode === 'semantic' && !semantic ? 'results.needsModel' : 'results.empty')}</p>
             ) : (
               <ol>
                 {r.results.slice(0, 10).map((res) => (

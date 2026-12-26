@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { readStorage, writeStorage } from '../storage';
 
 export type Theme = 'light' | 'dark';
 const STORAGE_KEY = 'jyn-search.theme';
@@ -15,23 +16,20 @@ export function useTheme() {
     document.documentElement.dataset.theme = theme;
   }, [theme]);
 
-  // Follow the OS setting until the user picks a theme explicitly.
   useEffect(() => {
     const mq = matchMedia('(prefers-color-scheme: dark)');
     const onChange = (e: MediaQueryListEvent) => {
-      if (!localStorage.getItem(STORAGE_KEY)) setTheme(e.matches ? 'dark' : 'light');
+      if (!readStorage(STORAGE_KEY)) setTheme(e.matches ? 'dark' : 'light');
     };
     mq.addEventListener('change', onChange);
     return () => mq.removeEventListener('change', onChange);
   }, []);
 
   const toggle = useCallback(() => {
-    setTheme((t) => {
-      const next = t === 'dark' ? 'light' : 'dark';
-      localStorage.setItem(STORAGE_KEY, next);
-      return next;
-    });
-  }, []);
+    const next = theme === 'dark' ? 'light' : 'dark';
+    writeStorage(STORAGE_KEY, next);
+    setTheme(next);
+  }, [theme]);
 
   return { theme, toggle };
 }
