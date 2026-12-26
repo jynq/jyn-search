@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { en } from './en';
+import { readStorage, writeStorage } from '../storage';
 import { pl, type MessageKey } from './pl';
 
 export type Lang = 'pl' | 'en';
@@ -7,7 +8,7 @@ const DICTS: Record<Lang, Record<MessageKey, string>> = { pl, en };
 const STORAGE_KEY = 'jyn-search.lang';
 
 function detectLang(): Lang {
-  const saved = typeof localStorage !== 'undefined' ? localStorage.getItem(STORAGE_KEY) : null;
+  const saved = readStorage(STORAGE_KEY);
   if (saved === 'pl' || saved === 'en') return saved;
   return typeof navigator !== 'undefined' && navigator.language.toLowerCase().startsWith('pl') ? 'pl' : 'en';
 }
@@ -27,7 +28,7 @@ export function I18nProvider({ children, initial }: { children: ReactNode; initi
   }, [lang]);
   const setLang = useCallback((l: Lang) => {
     setLangState(l);
-    localStorage.setItem(STORAGE_KEY, l);
+    writeStorage(STORAGE_KEY, l);
   }, []);
   const t = useCallback((key: MessageKey, vars?: Record<string, string | number>) => translate(lang, key, vars), [lang]);
   const value = useMemo(() => ({ lang, setLang, t }), [lang, setLang, t]);

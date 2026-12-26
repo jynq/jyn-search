@@ -1,5 +1,5 @@
 import type { Product } from '../data/types';
-import { type MatchStatus, type OrderUnit, type SaleQuantity, toSaleQuantity } from '../search/order';
+import { type MatchStatus, type OrderUnit, type SaleQuantity, splitOrder, toSaleQuantity } from '../search/order';
 import type { OrderResult } from '../worker/protocol';
 
 export type RowStatus = MatchStatus | 'chosen' | 'skipped';
@@ -31,10 +31,16 @@ export function toRow({ line, match, substitutes }: OrderResult, choice: string 
 
 export const orderTotal = (rows: Row[]) => rows.reduce((sum, r) => sum + (r.product?.priceNet ?? 0) * r.quantity, 0);
 
+const isLineFor = (sku: string) => (line: string) => /^\d+x /.test(line) && line.slice(line.indexOf(' ') + 1) === sku;
+
+export const isOnList = (text: string, sku: string) => text.split('\n').some(isLineFor(sku));
+
 /** The pasted text is the only source of the order, so adding a product edits the text. */
 export function addToOrder(text: string, sku: string): string {
-  const lines = text.trimEnd() ? text.trimEnd().split('\n') : [];
-  const at = lines.findIndex((l) => /^\d+x /.test(l) && l.slice(l.indexOf(' ') + 1) === sku);
+  const trimmed = text.trim();
+  // A second line would stop a comma-separated list from being split, so it becomes one item per line first.
+  const lines = trimmed.includes('\n') ? trimmed.split('\n') : splitOrder(trimmed);
+  const at = lines.findIndex(isLineFor(sku));
   if (at < 0) return [...lines, `1x ${sku}`].join('\n');
   lines[at] = `${Number.parseInt(lines[at], 10) + 1}x ${sku}`;
   return lines.join('\n');

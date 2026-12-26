@@ -22,9 +22,12 @@ export function ModelStatus({ model, onLoad }: { model: ModelState; onLoad: () =
   }
   if (model.status === 'error') {
     return (
-      <p className="model-status error" role="alert">
-        {t('model.error', { message: model.message })}
-      </p>
+      <div className="model-status error" role="alert">
+        <span>{t('model.error', { message: model.message })}</span>
+        <button type="button" className="btn" onClick={onLoad}>
+          {t('model.retry')}
+        </button>
+      </div>
     );
   }
   if (model.status === 'downloading' && model.totalBytes > 0) {

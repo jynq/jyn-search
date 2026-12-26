@@ -7,7 +7,6 @@ import { formatNumber } from './format';
 type Props = { query: string; onQueryChange: (q: string) => void; filters: Filters; onFiltersChange: (f: Filters) => void };
 type Chip = { key: string; label: string; remove: () => void };
 
-/** Filters found in the query and filters set in the panel, each removable on its own. */
 export function FilterChips({ query, onQueryChange, filters, onFiltersChange }: Props) {
   const { t, lang } = useT();
   const { phrases } = parseQueryFilters(query);

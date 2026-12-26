@@ -26,8 +26,7 @@ export type FusionOptions = {
 };
 
 /**
- * Reciprocal Rank Fusion. Uses only ranks, so BM25 scores (unbounded) and cosine
- * similarities (-1..1) never need to be put on the same scale.
+ * Reciprocal Rank Fusion:
  *   score(d) = wLex / (k + rankLex(d)) + wVec / (k + rankVec(d))
  */
 export function fuse(lexical: RankedId[], vector: RankedId[], opts: FusionOptions): FusedItem[] {

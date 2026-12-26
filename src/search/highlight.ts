@@ -2,10 +2,6 @@ import { fold } from './text';
 
 export type Segment = { text: string; hit: boolean };
 
-/**
- * Splits text into segments, marking words whose folded form is one of the
- * matched index terms. Whitespace and punctuation are kept as-is.
- */
 export function highlightTerms(text: string, terms: string[]): Segment[] {
   if (terms.length === 0) return [{ text, hit: false }];
   const set = new Set(terms);

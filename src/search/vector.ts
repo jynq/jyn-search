@@ -1,11 +1,7 @@
 /**
- * Tiny in-memory vector store. At a few hundred products, brute force is faster
- * than building any approximate index (HNSW etc.), and it is exact.
- *
  * Binary format (little endian):
  *   Float32[count]        per-vector dequantization scale
  *   Int8[count * dim]     quantized, L2-normalized vectors
- * Int8 with a per-vector scale is ~4x smaller than Float32 with negligible ranking loss.
  */
 export type VectorStore = {
   dim: number;
@@ -55,7 +51,7 @@ export function decodeVectors(bytes: ArrayBuffer | Uint8Array, dim: number): Vec
   return { dim, count, data };
 }
 
-/** Cosine similarity of the query against every stored vector (query must be normalized). */
+/** Cosine similarity to every stored vector. The query must be normalized. */
 export function similarities(store: VectorStore, query: Float32Array): Float32Array {
   const { dim, count, data } = store;
   const out = new Float32Array(count);

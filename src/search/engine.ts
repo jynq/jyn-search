@@ -89,10 +89,12 @@ function toRanked(h: LexicalHit) {
 
 const isWeak = ({ top, mean }: VectorScores) => top < TUNING.noMatch.maxTop && top - mean < TUNING.noMatch.maxGap;
 
+/** Compares whole values: "M14 / 22,23 mm" covers "22,23 mm", but "125 mm" does not cover "25 mm". */
+const covers = (a: string, b: string) => ` ${a} `.includes(` ${b} `);
+
 function specDifferences(from: Product, to: Product): SpecDifference[] {
   return Object.keys(from.specs)
-    // "M14 / 22,23 mm" fits wherever "22,23 mm" does.
-    .filter((name) => name in to.specs && !to.specs[name].includes(from.specs[name]) && !from.specs[name].includes(to.specs[name]))
+    .filter((name) => name in to.specs && !covers(to.specs[name], from.specs[name]) && !covers(from.specs[name], to.specs[name]))
     .map((name) => ({ name, from: from.specs[name], to: to.specs[name] }));
 }
 
