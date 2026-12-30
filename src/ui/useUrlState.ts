@@ -7,7 +7,7 @@ export function useUrlState() {
   useEffect(() => {
     const url = toUrl(state);
     if (url === location.search) return;
-    // Opening a tab or a product is a step the Back button should undo; typing is not.
+    // Back should undo opening a tab or product, not typing.
     const shown = parseUrl(location.search);
     const isStep = shown.tab !== state.tab || shown.product !== state.product;
     history[isStep ? 'pushState' : 'replaceState'](null, '', url || location.pathname);

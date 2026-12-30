@@ -1,4 +1,3 @@
-/** Embeds all eval texts into tests/fixtures, so `npm test` needs no model download. */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { loadEmbedder } from '../src/search/embedder';

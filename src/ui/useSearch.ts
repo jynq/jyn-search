@@ -21,7 +21,6 @@ type State = {
   compare: Record<Mode, ModeResults> | null;
   error: string | null;
   order: { results: OrderResult[]; pending: boolean };
-  /** `data` is null for a product that does not exist, e.g. from an old link. */
   details: { id: string; data: ProductDetails | null } | null;
 };
 
@@ -67,7 +66,6 @@ function reducer(state: State, msg: Action): State {
 
 const DEBOUNCE_MS = 150;
 
-/** Requests carry an increasing id: the worker drops stale ones and late answers are ignored here. */
 export function useSearch(query: string, view: ViewMode, vectorWeight: number, filters: Filters, orderText: string, productId: string | null) {
   const [state, dispatch] = useReducer(reducer, initial);
   const workerRef = useRef<Worker | null>(null);
@@ -89,7 +87,6 @@ export function useSearch(query: string, view: ViewMode, vectorWeight: number, f
   }, []);
 
   const modelReady = state.model.status === 'ready';
-  // Substitutes need only the product vectors, which arrive long before the model.
   const vectorsReady = state.model.status !== 'vectors';
   const catalogReady = state.catalogSize != null;
 
@@ -112,7 +109,6 @@ export function useSearch(query: string, view: ViewMode, vectorWeight: number, f
       worker.postMessage({ type: 'search', requestId, query, options, compare: view === 'compare' } satisfies ToWorker);
     }, DEBOUNCE_MS);
     return () => clearTimeout(handle);
-    // vectorsReady and modelReady re-run the current query once more of the engine is available.
   }, [query, view, vectorWeight, filters, catalogReady, vectorsReady, modelReady]);
 
   useEffect(() => {

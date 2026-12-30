@@ -8,7 +8,6 @@ export type LexicalHit = {
   id: string;
   score: number;
   terms: string[];
-  /** Share of the query's content words this product matched (0..1). */
   coverage: number;
   exactSku: boolean;
 };
@@ -23,7 +22,6 @@ type Doc = {
   specs: string;
 };
 
-/** Query words matching less than this share are noise for longer queries (3+ content words). */
 export const LEXICAL_TUNING = { minCoverage: 0.5 };
 
 const processTerm = (term: string): string | null => {
@@ -31,7 +29,6 @@ const processTerm = (term: string): string | null => {
   return t.length > 0 && !STOPWORDS.has(t) ? t : null;
 };
 
-/** Splits on whitespace and punctuation, but keeps decimals like "2,5" and fractions like "3/4" whole. */
 const tokenize = (text: string): string[] =>
   text.split(/[\s"'()[\]{};:!?×–—-]+|\.(?!\d)|,(?!\d)/u).filter(Boolean);
 
@@ -42,7 +39,7 @@ export function createLexicalIndex(products: Product[]) {
     processTerm,
     searchOptions: {
       boost: { sku: 4, name: 3, brand: 1.5, category: 1.5, description: 1, specs: 0.7 },
-      // Polish has rich inflection and MiniSearch has no Polish stemmer: prefix + fuzzy cover most of it.
+      // MiniSearch has no Polish stemmer, so prefix and fuzzy matching stand in.
       prefix: (term) => term.length >= 3,
       fuzzy: (term) => (term.length >= 6 ? 0.2 : false),
       combineWith: 'OR',
@@ -64,7 +61,7 @@ export function createLexicalIndex(products: Product[]) {
   const bySku = new Map(products.map((p) => [normalizeSku(p.sku), p.id]));
 
   return {
-    /** Finds a product code anywhere in the text. Short codes count only in capitals: "KAM" is a code, "kam" is a word. */
+    /** Short codes count only in capitals, to tell them from ordinary words. */
     findSku(text: string): string | null {
       const whole = bySku.get(normalizeSku(text));
       if (whole) return whole;
@@ -89,7 +86,6 @@ export function createLexicalIndex(products: Product[]) {
           coverage: contentTerms.size ? new Set(r.queryTerms).size / contentTerms.size : 0,
           exactSku: String(r.id) === exactId,
         }))
-        // A long query that a product matches by one stray word is not a lexical match.
         .filter((h) => h.exactSku || contentTerms.size < 3 || h.coverage >= LEXICAL_TUNING.minCoverage);
       if (exactId && !hits.some((h) => h.exactSku)) {
         hits.unshift({ id: exactId, score: hits[0]?.score ?? 1, terms: [], coverage: 1, exactSku: true });

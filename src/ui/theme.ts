@@ -8,7 +8,6 @@ function current(): Theme {
   return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
 }
 
-/** The inline script in index.html sets the initial theme; this hook only reads and toggles it. */
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>(current);
 

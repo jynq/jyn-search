@@ -2,13 +2,10 @@ export type EmbeddedQuery = { vector: Float32Array; ms: number };
 
 const CACHE_SIZE = 200;
 
-/** WASM inference blocks the worker, so newer queries wait as unread messages. A new task lets them in. */
+/** A new task lets newer queries in between blocking WASM inferences. */
 const readMessages = () => new Promise<void>((resolve) => setTimeout(resolve));
 
-/**
- * Caches query vectors and runs one inference at a time, because the ONNX session cannot run two.
- * A query that became stale while waiting for its turn is skipped and gives null.
- */
+/** The ONNX session runs one inference at a time; stale queries are skipped. */
 export function createQueryEmbedder(embed: (query: string) => Promise<Float32Array>) {
   const cache = new Map<string, Float32Array>();
   let queue: Promise<unknown> = Promise.resolve();

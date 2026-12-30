@@ -1,4 +1,3 @@
-/** Build-time product and sentence embeddings → public/data. Skips work if catalog and model are unchanged (--force to redo). */
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import type { EmbeddingsMeta } from '../src/search/assets';

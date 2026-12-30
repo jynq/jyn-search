@@ -41,7 +41,6 @@ export function useT(): Ctx {
   return ctx;
 }
 
-/** Example queries shown under the search box, per UI language. The catalog itself stays Polish. */
 export const EXAMPLES: Record<Lang, string[]> = {
   pl: ['coś do usuwania starego kleju z posadzki', 'szlifierka do 500 zł od ręki', 'sprawdzić czy wylewka wyschła przed układaniem parkietu', 'TD-PCD-125', 'kołki rozporowe 8 mm'],
   en: ['something to remove old glue from a concrete floor', 'angle grinder under 500 PLN in stock', 'protect my lungs from dust', 'TD-PCD-125', 'drill a hole in porcelain tiles'],

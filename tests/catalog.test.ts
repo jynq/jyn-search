@@ -33,7 +33,6 @@ describe('eval queries', () => {
     }
   });
 
-  // The demo is only honest if problem queries are NOT answerable by shared keywords.
   it('relevant products never contain the forbidden words of a problem query', () => {
     for (const q of evalQueries.filter((x) => x.forbidden)) {
       for (const p of products.filter((x) => isRelevant(x.id, q.relevant))) {

@@ -1,4 +1,3 @@
-/** Quality of order matching and of the "no good match" message, on precomputed vectors. */
 import { describe, expect, it } from 'vitest';
 import report from '../data/eval-report.json';
 import { buildReport } from '../src/search/evaluate';

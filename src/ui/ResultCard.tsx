@@ -8,7 +8,6 @@ import { formatPrice } from './format';
 import { Highlight } from './Highlight';
 import { SimilarList } from './SimilarList';
 
-/** Below this similarity the "closest sentence" is not shown: it would be a guess, not a match. */
 const SENTENCE_HIGHLIGHT_MIN = 0.35;
 
 export type CardActions = {

@@ -11,7 +11,6 @@ export type Row = {
   status: RowStatus;
 } & SaleQuantity;
 
-/** Product id picked by the user for a line, '' to skip the line. Keyed by the line's text, so edits elsewhere keep it. */
 export type Choices = Record<string, string>;
 
 export function toRow({ line, match, substitutes }: OrderResult, choice: string | undefined): Row {
@@ -35,10 +34,8 @@ const isLineFor = (sku: string) => (line: string) => /^\d+x /.test(line) && line
 
 export const isOnList = (text: string, sku: string) => text.split('\n').some(isLineFor(sku));
 
-/** The pasted text is the only source of the order, so adding a product edits the text. */
 export function addToOrder(text: string, sku: string): string {
   const trimmed = text.trim();
-  // A second line would stop a comma-separated list from being split, so it becomes one item per line first.
   const lines = trimmed.includes('\n') ? trimmed.split('\n') : splitOrder(trimmed);
   const at = lines.findIndex(isLineFor(sku));
   if (at < 0) return [...lines, `1x ${sku}`].join('\n');

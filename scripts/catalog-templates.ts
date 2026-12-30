@@ -1,11 +1,6 @@
 import type { Category, Product } from '../src/data/types';
 
-/**
- * Hand-written product templates. The generator expands variants into products.
- * Descriptions are deliberately technical: they describe WHAT a product is,
- * never the user's problem ("old glue", "leaking tap"). That is what makes the
- * semantic search demo honest.
- */
+/** Descriptions state what a product is, never the user's problem, to keep the semantic demo honest. */
 export type Variant = {
   key: string;
   sku: string;
@@ -24,7 +19,6 @@ export type Template = {
   price: number;
   description: string;
   specs: Record<string, string>;
-  /** Each variant becomes a separate product; without variants the template is one product. */
   variants?: Variant[];
 };
 
@@ -37,7 +31,6 @@ const v = (key: string, sku: string, name: string, price: number, specs?: Record
 });
 
 export const TEMPLATES: Template[] = [
-  // Power tools
   {
     key: 'szlifierka-betonu',
     category: 'elektronarzedzia',
@@ -227,7 +220,6 @@ export const TEMPLATES: Template[] = [
     specs: { Moc: '1700 W', 'Głębokość': 'do 45 mm' },
   },
 
-  // Discs and bits
   {
     key: 'tarcza-pcd',
     category: 'tarcze-i-koncowki',
@@ -454,7 +446,6 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // Hand tools
   {
     key: 'skrobak',
     category: 'narzedzia-reczne',
@@ -657,7 +648,6 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // Construction chemicals
   {
     key: 'masa-samopoziomujaca',
     category: 'chemia-budowlana',
@@ -855,7 +845,6 @@ export const TEMPLATES: Template[] = [
     specs: { Opakowanie: '10 kg', Kolor: 'szary RAL 7035' },
   },
 
-  // Fasteners
   {
     key: 'kolki-rozporowe',
     category: 'mocowania',
@@ -1014,7 +1003,6 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // Safety equipment
   {
     key: 'polmaska-ffp3',
     category: 'bhp',
@@ -1194,7 +1182,6 @@ export const TEMPLATES: Template[] = [
     specs: {},
   },
 
-  // Measuring tools
   {
     key: 'laser-krzyzowy',
     category: 'pomiarowe',
@@ -1312,7 +1299,6 @@ export const TEMPLATES: Template[] = [
     specs: { 'Długość': '300 mm' },
   },
 
-  // Plumbing
   {
     key: 'zawor-kulowy',
     category: 'hydraulika',
@@ -1461,7 +1447,6 @@ export const TEMPLATES: Template[] = [
     specs: { Zakres: '0–60 bar' },
   },
 
-  // Electrical
   {
     key: 'przewod-ydy',
     category: 'elektryka',
@@ -1632,7 +1617,6 @@ export const TEMPLATES: Template[] = [
     specs: { Wymiar: '19 mm × 20 m' },
   },
 
-  // Painting and finishing
   {
     key: 'farba-lateksowa',
     category: 'wykonczenia',
@@ -1769,7 +1753,6 @@ export const TEMPLATES: Template[] = [
     ],
   },
 
-  // Insulation
   {
     key: 'welna-mineralna',
     category: 'izolacje',
@@ -1904,7 +1887,6 @@ export const TEMPLATES: Template[] = [
     specs: { Gramatura: '145 g/m²', Rolka: '50 m²' },
   },
 
-  // Welding
   {
     key: 'spawarka-mig',
     category: 'spawalnictwo',
@@ -2010,7 +1992,6 @@ export const TEMPLATES: Template[] = [
     specs: { 'Długość': '200 mm' },
   },
 
-  // Pneumatic tools
   {
     key: 'sprezarka',
     category: 'pneumatyka',
@@ -2118,7 +2099,6 @@ export const TEMPLATES: Template[] = [
     specs: { Gwint: '1/4"', Filtr: '5 µm' },
   },
 
-  // Ladders and handling
   {
     key: 'drabina',
     category: 'transport-i-dostep',

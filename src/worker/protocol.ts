@@ -13,7 +13,6 @@ export type Timings = {
 
 export type ModeResults = { results: SearchResult[]; total: number; weakMatch: boolean; timings: Timings };
 
-/** `substitutes` belong to the first candidate and are empty when it is in stock. */
 export type OrderResult = { line: OrderLine; match: OrderMatch; substitutes: SimilarProduct[] };
 
 export type ProductDetails = { product: Product; similar: SimilarProduct[] };
@@ -28,7 +27,6 @@ export type ToWorker =
 export type FromWorker =
   | { type: 'lexical-ready'; products: number }
   | { type: 'vectors-loading' }
-  /** Vectors are ready, but the model needs the user's consent to a large download. */
   | { type: 'model-idle' }
   | { type: 'model-progress'; loadedBytes: number; totalBytes: number }
   | { type: 'model-ready'; device: string; loadMs: number }

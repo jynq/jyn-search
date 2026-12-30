@@ -1,8 +1,4 @@
-/**
- * Binary format (little endian):
- *   Float32[count]        per-vector dequantization scale
- *   Int8[count * dim]     quantized, L2-normalized vectors
- */
+/** Little endian: Float32[count] scales, then Int8[count * dim] quantized, normalized vectors. */
 export type VectorStore = {
   dim: number;
   count: number;
@@ -39,7 +35,7 @@ export function decodeVectors(bytes: ArrayBuffer | Uint8Array, dim: number): Vec
   const u8 = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
   const count = u8.byteLength / (4 + dim);
   if (!Number.isInteger(count)) throw new Error('Vector file size does not match the expected dimension');
-  // Copy into an aligned buffer: a Uint8Array view may start at an unaligned offset.
+  // Copy, because a Uint8Array view may be unaligned.
   const aligned = u8.slice().buffer;
   const scales = new Float32Array(aligned, 0, count);
   const q = new Int8Array(aligned, count * 4, count * dim);
@@ -51,7 +47,6 @@ export function decodeVectors(bytes: ArrayBuffer | Uint8Array, dim: number): Vec
   return { dim, count, data };
 }
 
-/** Cosine similarity to every stored vector. The query must be normalized. */
 export function similarities(store: VectorStore, query: Float32Array): Float32Array {
   const { dim, count, data } = store;
   const out = new Float32Array(count);

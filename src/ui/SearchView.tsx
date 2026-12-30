@@ -16,7 +16,6 @@ type Props = {
   url: UrlState;
   onUrlChange: (patch: Partial<UrlState>) => void;
   search: ReturnType<typeof useSearch>;
-  /** The query without the filters found in it. Empty means browsing by filters alone. */
   textQuery: string;
   vectorWeight: number;
   onWeightChange: (w: number) => void;

@@ -29,7 +29,6 @@ export const loadQueries = () => readJson<EvalQuery[]>(PATHS.queries);
 export const loadOrders = () => readJson<EvalOrderLine[]>(PATHS.orders);
 export const loadNoMatch = () => readJson<EvalNoMatch[]>(PATHS.noMatch);
 
-/** Every text the evals embed. Order lines are embedded without their quantity, as in the app. */
 export function evalTexts(): string[] {
   const orders = loadOrders().map((o) => parseOrder(o.line)[0].query);
   return [...new Set([...loadQueries().map((q) => q.q), ...orders, ...loadNoMatch().map((q) => q.q)])];
@@ -47,7 +46,6 @@ export function loadEngine(): SearchEngine {
 
 export type QueryFixtureMeta = { model: string; queries: string[] };
 
-/** Precomputed query vectors by text, so tests never download the model. Null if the fixtures are stale. */
 export function loadEvalVectors(): Map<string, Float32Array> | null {
   if (!existsSync(PATHS.queryMeta)) return null;
   const meta = readJson<QueryFixtureMeta>(PATHS.queryMeta);

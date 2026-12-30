@@ -1,7 +1,6 @@
 export const MODES = ['lexical', 'semantic', 'hybrid'] as const;
 export type Mode = (typeof MODES)[number];
 
-/** 60 is the value from the original RRF paper and works well in practice. */
 export const RRF_K = 60;
 
 export type RankedId = {
@@ -21,14 +20,10 @@ export type FusionOptions = {
   mode: Mode;
   vectorWeight: number;
   k?: number;
-  /** Ids that go first regardless of score (exact SKU hits). */
   pinned?: string[];
 };
 
-/**
- * Reciprocal Rank Fusion:
- *   score(d) = wLex / (k + rankLex(d)) + wVec / (k + rankVec(d))
- */
+/** Reciprocal Rank Fusion. */
 export function fuse(lexical: RankedId[], vector: RankedId[], opts: FusionOptions): FusedItem[] {
   const k = opts.k ?? RRF_K;
   const items = new Map<string, FusedItem>();

@@ -1,6 +1,5 @@
 import type { Filters, StockFilter } from './filters';
 
-/** The part of the filters that can be written in the query itself. */
 export type TextFilters = Pick<Filters, 'priceMin' | 'priceMax' | 'stock'>;
 
 export type FilterPhrase = { kind: 'price' | 'stock'; text: string; start: number; end: number } & Partial<TextFilters>;
@@ -13,7 +12,7 @@ const START = String.raw`(?<![\p{L}\d])(?:w\s+cenie\s+)?`;
 const END = String.raw`(?![\p{L}\d])`;
 const re = (source: string) => new RegExp(source, 'iu');
 
-/** A price needs a currency, otherwise "klucz do 46 mm" would become a filter. */
+/** A price needs a currency, so that sizes are not read as prices. */
 const PRICE_PATTERNS: { pattern: RegExp; kind: 'range' | 'max' | 'min' }[] = [
   { kind: 'range', pattern: re(`${START}(?:od|from|between)\\s+${NUM}(?:${CURRENCY})?\\s+(?:do|to|and)\\s+${NUM}${CURRENCY}`) },
   { kind: 'range', pattern: re(`${START}${NUM}\\s*[-–]\\s*${NUM}${CURRENCY}`) },
@@ -106,7 +105,6 @@ export function removePhrase(query: string, phrase: FilterPhrase): string {
 
 const STRICTNESS: StockFilter[] = ['any', 'within-week', 'available'];
 
-/** Filters from the panel and from the text apply together, so the stricter value wins. */
 export function mergeFilters(panel: Filters, text: TextFilters): Filters {
   const pick = (a: number | null, b: number | null, choose: (...n: number[]) => number) => (a == null ? b : b == null ? a : choose(a, b));
   return {

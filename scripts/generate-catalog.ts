@@ -1,4 +1,3 @@
-/** Expands templates into data/catalog.json. Deterministic (seeded by product id), so eval queries can reference ids. */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { Product, Stock } from '../src/data/types';
@@ -26,7 +25,6 @@ function roundPrice(p: number): number {
   return Math.round(p) - 0.01;
 }
 
-/** A cheaper "economy" line for selected categories, as many B2B wholesalers carry two brands. */
 const ECONOMY_CATEGORIES = new Set(['elektronarzedzia', 'narzedzia-reczne', 'bhp', 'pomiarowe', 'tarcze-i-koncowki', 'mocowania', 'elektryka', 'hydraulika', 'spawalnictwo', 'pneumatyka', 'transport-i-dostep']);
 const ECONOMY_BRAND = 'Budmax';
 

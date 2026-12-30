@@ -1,4 +1,3 @@
-/** Product vectors (build script) and query vectors (browser) must come from the same model and quantization. */
 const MODELS = {
   'minilm-l12': {
     id: 'Xenova/paraphrase-multilingual-MiniLM-L12-v2',
@@ -24,7 +23,7 @@ const MODELS = {
   'embeddinggemma': {
     id: 'onnx-community/embeddinggemma-300m-ONNX',
     dtype: 'q4',
-    // The default q4 file uses GatherBlockQuantized, which the WASM backend cannot run.
+    // The default q4 model cannot run on the WASM backend.
     modelFileName: 'model_no_gather',
     dim: 768,
     queryPrefix: 'task: search result | query: ',
@@ -34,7 +33,6 @@ const MODELS = {
 
 export type ModelKey = keyof typeof MODELS;
 
-/** Build scripts can try another model with EMBEDDING_MODEL=e5-small; the app always uses the default. */
 const envKey = typeof process !== 'undefined' ? (process.env?.EMBEDDING_MODEL as ModelKey | undefined) : undefined;
 
 const DEFAULT_MODEL: ModelKey = 'embeddinggemma';

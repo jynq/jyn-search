@@ -4,14 +4,12 @@ import { DEFAULT_OPTIONS, type SearchEngine } from './engine';
 import { MODES, type Mode } from './fusion';
 import { type MatchStatus, matchOrderLine, parseOrder } from './order';
 
-/** "kask*" matches every product whose id starts with "kask"; otherwise ids must match exactly. */
 export function isRelevant(id: string, relevant: string[]): boolean {
   return relevant.some((r) => (r.endsWith('*') ? id === r.slice(0, -1) || id.startsWith(r.slice(0, -1) + '-') : id === r));
 }
 
 export type QueryOutcome = {
   query: EvalQuery;
-  /** 1-based rank of the first relevant result, or null if none in the top 10. */
   firstRelevantRank: number | null;
   rr: number;
   recall5: boolean;
@@ -29,7 +27,6 @@ function evaluateQuery(ids: string[], query: EvalQuery): QueryOutcome {
   top.forEach((id, i) => {
     if (isRelevant(id, query.relevant)) dcg += 1 / Math.log2(i + 2);
   });
-  // Ideal DCG: as many relevant hits as the query names (families count as up to 3), capped at 10.
   const idealCount = Math.min(10, query.relevant.reduce((n, r) => n + (r.endsWith('*') ? 3 : 1), 0));
   let idcg = 0;
   for (let i = 0; i < idealCount; i++) idcg += 1 / Math.log2(i + 2);
@@ -83,10 +80,8 @@ export function runEval(
 export type OrderEval = {
   lines: number;
   quantityCorrect: number;
-  /** Lines for products the catalog has, and how many of them get the right product first. */
   inCatalog: number;
   topCorrect: number;
-  /** Lines the app accepts without asking, and how many of those are right. */
   accepted: number;
   acceptedCorrect: number;
   failures: { line: string; status: MatchStatus; top: string | null }[];
@@ -123,7 +118,7 @@ export function evaluateOrders(engine: SearchEngine, orders: EvalOrderLine[], ve
 
 export type NoMatchEval = { holdoutOffTopic: number; holdoutDetected: number; onTopic: number; falseAlarms: number };
 
-/** False alarms are counted on every on-topic query there is, because hiding good results is the worse mistake. */
+/** False alarms count on every on-topic query, as hiding good results is worse. */
 export function evaluateNoMatch(engine: SearchEngine, onTopic: EvalQuery[], extra: EvalNoMatch[], vectors: Map<string, Float32Array>): NoMatchEval {
   const isWeak = (q: string) =>
     engine.search(q, vectors.get(q) ?? null, { ...DEFAULT_OPTIONS, filters: EMPTY_FILTERS }).weakMatch;
@@ -149,7 +144,6 @@ export type QualityReport = {
 
 const round = (x: number) => Math.round(x * 1000) / 1000;
 
-/** Everything the quality page shows. `npm run eval -- --write` saves it to data/eval-report.json. */
 export function buildReport(
   engine: SearchEngine,
   vectors: Map<string, Float32Array>,

@@ -1,4 +1,3 @@
-/** Search quality eval (MRR, Recall@5, nDCG@10) per mode and query type, printed as Markdown. Flags: --live, --sweep, --weight=0.6, --write (updates data/eval-report.json) */
 import { writeFileSync } from 'node:fs';
 import type { QueryType } from '../src/data/types';
 import { loadEmbedder } from '../src/search/embedder';

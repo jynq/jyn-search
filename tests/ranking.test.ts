@@ -1,4 +1,4 @@
-/** Search quality eval as a test, on precomputed query vectors. Thresholds sit just under current numbers. */
+/** Thresholds sit just under the current numbers. */
 import { describe, expect, it } from 'vitest';
 import { runEval } from '../src/search/evaluate';
 import { loadEngine, loadQueries, loadQueryVectors } from '../scripts/node-assets';

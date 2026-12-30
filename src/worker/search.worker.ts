@@ -1,7 +1,6 @@
 /// <reference lib="webworker" />
 import type { ProgressInfo } from '@huggingface/transformers';
-// Bundled instead of fetched from a CDN at run time: the demo keeps working when a CDN
-// is slow or blocked, and the runtime version always matches the bundle.
+// Bundled, not from a CDN, so the runtime version always matches.
 import ortMjsUrl from 'onnxruntime-web/ort-wasm-simd-threaded.asyncify.mjs?url';
 import ortWasmUrl from 'onnxruntime-web/ort-wasm-simd-threaded.asyncify.wasm?url';
 import catalog from '../../data/catalog.json';
@@ -63,13 +62,12 @@ async function loadModel(): Promise<Embedder> {
     if (p.status === 'progress_total') post({ type: 'model-progress', loadedBytes: p.loaded, totalBytes: p.total });
   };
 
-  // Some GPUs advertise WebGPU but fail on real models, so WASM is always the fallback.
+  // Some GPUs advertise WebGPU but fail on real models, so fall back to WASM.
   const devices: Device[] = (await hasWebGpu()) ? ['webgpu', 'wasm'] : ['wasm'];
   let lastError: unknown;
   for (const device of devices) {
     try {
       const loaded = await loadEmbedder(device, onProgress);
-      // The first inference compiles kernels and is much slower than the rest.
       await loaded.embed(['warm-up'], 'query');
       return loaded;
     } catch (e) {
@@ -79,7 +77,6 @@ async function loadModel(): Promise<Embedder> {
   throw lastError;
 }
 
-/** Transformers.js keeps downloaded files in the Cache API, so later visits need no question. */
 async function isModelCached(): Promise<boolean> {
   try {
     const { env } = await import('@huggingface/transformers');
@@ -151,7 +148,6 @@ function matchLine(line: OrderLine, vector: Float32Array | null): OrderResult {
   return { line, match, substitutes };
 }
 
-/** Answers at once with keyword matches, then refines them line by line with the model. */
 async function matchOrder({ requestId, text }: Extract<ToWorker, { type: 'match-order' }>) {
   latestOrder = requestId;
   const lines = parseOrder(text);

@@ -11,24 +11,19 @@ export type OrderLine = {
   quantity: number;
   unit: OrderUnit | null;
   query: string;
-  /** "… 100 m" at the end: a quantity if the product is sold by the metre, otherwise its size. */
   measure: { quantity: number; unit: OrderUnit; query: string } | null;
 };
 
-/** exact: product code; good: one product fits; check: a guess or several products fit; none: nothing close. */
 export type MatchStatus = 'exact' | 'good' | 'check' | 'none';
 
 export type OrderMatch = {
   status: MatchStatus;
   quantity: number;
-  /** The unit written in the line, if any. */
   unit: OrderUnit | null;
-  /** Sizes from the line that the first candidate does not have. */
   missing: string[];
   candidates: Product[];
 };
 
-/** Bags and rolls count as pieces: `toSaleQuantity` turns pieces into packs where the catalog sells packs. */
 const COUNT_UNITS: [OrderUnit, string][] = [
   ['szt', String.raw`szt(?:uk\p{L}*)?|pcs?|pieces?|par(?:a|y)?|pairs?|work\p{L}*|worek|bags?|rol(?:ka|ki|ek)|rolls?|ryz\p{L}*`],
   ['opak', String.raw`op(?:ak(?:owa\p{L}+)?)?|packs?|paczk?\p{L}*|kartony?|karton[óo]w|kpl|komplet\p{L}*|zgrzew\p{L}*`],
@@ -45,7 +40,6 @@ const ANY_UNIT = `(${any([...COUNT_UNITS, ...MEASURE_UNITS])})(?![\\p{L}\\d²³/
 const N = String.raw`(?<![\d.,/x×-])(\d+(?:[.,]\d+)?)`;
 const re = (source: string) => new RegExp(source, 'iu');
 
-/** Order matters: the most explicit way of writing a quantity wins. */
 const QUANTITY_PATTERNS: { pattern: RegExp; quantity: number; unit?: number }[] = [
   { pattern: re(`(?:^|\\s)${COUNT}\\s*:?\\s*(\\d+)$`), quantity: 2, unit: 1 },
   { pattern: re(`^(\\d+)\\s*[x×]\\s*(?=[^\\d\\s])`), quantity: 1 },
@@ -86,7 +80,6 @@ function parseLine(raw: string): OrderLine {
 
 const ONLY_QUANTITY = re(`^\\s*\\d+(?:[.,]\\d+)?\\s*(?:${ANY_UNIT})?\\s*$`);
 
-/** One item per line. A list written as a single sentence is split on commas instead. */
 export function splitOrder(text: string): string[] {
   const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
   if (lines.length !== 1) return lines;
@@ -99,7 +92,6 @@ export function splitOrder(text: string): string[] {
 
 export const parseOrder = (text: string): OrderLine[] => splitOrder(text).map(parseLine).filter((l) => l.query);
 
-/** Sizes such as 125, 3x2,5, 1/2" or 18V. A wrong size is a wrong product, whatever the text says. */
 function numbersIn(text: string): Set<string> {
   const found = text.match(/\d+(?:[.,/]\d+)?/g) ?? [];
   return new Set(found.map((n) => (n.includes('/') ? n : String(toNumber(n)))));
@@ -113,10 +105,8 @@ function words(text: string): string[] {
     .filter((w) => w && !/\d/.test(w) && !UNIT_WORDS.has(w) && !STOPWORDS.has(w));
 }
 
-/** Type codes such as B16, M10 or FFP3. */
 const typeCodes = (text: string): string[] => fold(text).match(/(?<![a-z\d])[a-z]+\d+(?![a-z\d])/g) ?? [];
 
-/** Tolerates Polish endings ("kleju" and "klej"), but not a different word. */
 function sameWord(a: string, b: string): boolean {
   if (a === b) return true;
   const shorter = Math.min(a.length, b.length);
@@ -151,14 +141,12 @@ function findProducts(engine: SearchEngine, query: string, vector: Float32Array 
   if (code) return { status: 'exact', candidates: [code, ...found.filter((p) => p !== code)].slice(0, CANDIDATES), missing: [] };
 
   const fits = found.map((p) => fit(query, p));
-  // Sharing no word, or only a number such as "1 kg", is a suggestion at best.
   if (response.weakMatch || !fits.some((f) => f.related)) return { status: 'none', candidates: found.slice(0, CANDIDATES), missing: [] };
 
   const hasSizes = (f: Fit) => f.missing.length === 0;
   const score = (f: Fit) => Number(hasSizes(f)) + Number(f.words) * 2;
   fits.sort((a, b) => score(b) - score(a));
   const [top] = fits;
-  // Brand variants share a name: any of them is right, so the one in stock goes first.
   const inStockFirst = (a: Fit, b: Fit) => Number(b.product.stock === 'available') - Number(a.product.stock === 'available');
   const isVariant = (f: Fit) => f.product.name === top.product.name;
   const ordered = [...fits.filter(isVariant).sort(inStockFirst), ...fits.filter((f) => !isVariant(f))].map((f) => f.product);
@@ -175,7 +163,6 @@ export function matchOrderLine(engine: SearchEngine, line: OrderLine, vector: Fl
   return { ...findProducts(engine, line.query, vector), quantity: line.quantity, unit: line.unit };
 }
 
-/** Pieces in one pack, e.g. from "…, 200 szt." or "Opakowanie 12 par". A set is one item however many pieces it has. */
 function packSize(p: Product): number | null {
   if (p.unit !== 'opak' || /zestaw/i.test(p.name)) return null;
   const pieces = String.raw`(\d+) (?:szt|par|rolek|kompl)`;
@@ -184,11 +171,8 @@ function packSize(p: Product): number | null {
 }
 
 export type SaleQuantity = {
-  /** In the product's own unit. */
   quantity: number;
-  /** Set when pieces were converted to packs. */
   packSize: number | null;
-  /** False when the last pack is not full or the units cannot be converted. */
   fits: boolean;
 };
 
@@ -206,12 +190,12 @@ export type OrderRow = { line: string; product: Product | null; quantity: number
 export type OrderHeaders = Record<'line' | 'sku' | 'name' | 'quantity' | 'unit' | 'price' | 'total' | 'stock' | 'status', string>;
 
 function cell(value: string): string {
-  // A pasted line may start with "=" or "+", which a spreadsheet would run as a formula.
+  // Prevents CSV formula injection.
   const safe = /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
   return /[";\r\n]/.test(safe) ? `"${safe.replace(/"/g, '""')}"` : safe;
 }
 
-/** Semicolons and a BOM, so Excel opens the file with columns and Polish letters intact. */
+/** Semicolons and a BOM let Excel open the file correctly. */
 export function orderCsv(rows: OrderRow[], headers: OrderHeaders, decimal: ',' | '.'): string {
   const number = (n: number) => String(n).replace('.', decimal);
   const money = (n: number) => n.toFixed(2).replace('.', decimal);

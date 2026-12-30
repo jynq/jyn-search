@@ -2,7 +2,6 @@ import type { Product } from '../data/types';
 import type { SentenceIndex } from './engine';
 import { decodeVectors, type VectorStore } from './vector';
 
-/** Written next to the .bin files; lets the app refuse vectors made by a different model. */
 export type EmbeddingsMeta = {
   model: string;
   dtype: string;

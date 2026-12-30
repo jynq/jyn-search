@@ -12,12 +12,11 @@ export function Modal({ title, onClose, children }: { title: string; onClose: ()
     return () => dialog?.close();
   }, []);
 
-  // The close event is asynchronous: after a remount it can arrive when the dialog is open again.
+  // The close event is async and may arrive after the dialog is reopened.
   const handleClose = () => {
     if (!ref.current?.open) onClose();
   };
 
-  // `closedby` adds closing on an outside click where it is supported; Esc and the button work everywhere.
   return (
     <dialog ref={ref} className="modal" aria-labelledby={titleId} onClose={handleClose} {...{ closedby: 'any' }}>
       <header className="modal-head">

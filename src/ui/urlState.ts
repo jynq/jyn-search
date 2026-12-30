@@ -36,7 +36,6 @@ export function parseUrl(search: string): UrlState {
   };
 }
 
-/** Only values that differ from the defaults, so a plain visit keeps a plain URL. */
 export function toUrl({ tab, query, view, filters, product }: UrlState): string {
   const p = new URLSearchParams();
   if (tab !== 'search') p.set('tab', tab);

@@ -15,7 +15,6 @@ describe('filters', () => {
     expect(cheap.length).toBeGreaterThan(0);
     expect(cheap.length).toBeLessThan(all.length);
     expect(cheap.every((p) => p.priceNet <= 100)).toBe(true);
-    // Same relative order as the unfiltered list.
     expect(cheap.map((p) => p.id)).toEqual(all.filter((p) => p.priceNet <= 100).map((p) => p.id));
   });
 

@@ -7,7 +7,6 @@ import { similarities, type VectorStore } from './vector';
 
 export type SearchOptions = {
   mode: Mode;
-  /** Share of the vector list in hybrid mode, 0..1. */
   vectorWeight: number;
   filters: Filters;
   limit: number;
@@ -19,24 +18,15 @@ export const DEFAULT_OPTIONS: Omit<SearchOptions, 'filters'> = {
   limit: 30,
 };
 
-/** Ranking knobs. Each one was measured with `npm run eval` and `npm run ablation`. */
 export const TUNING = {
   minSimilarity: 0.3,
   maxVectorCandidates: 40,
-  /**
-   * Score a product by max(whole-product similarity, best sentence similarity): a long
-   * description averages its meaning out, one precise sentence often matches a problem better.
-   */
+  /** Max of product and best sentence similarity: long descriptions average their meaning out. */
   sentenceMaxSim: true,
-  /** Short generic sentences ("Wymaga chłodzenia wodą.") look similar to almost any short query. */
   sentenceMinWords: 8,
-  /** Weigh lexical hits by coverage², so sharing one word with a long query barely counts. */
+  /** Weigh lexical hits by coverage squared. */
   lexicalConfidence: true,
-  /**
-   * A query about something the shop does not sell is about equally far from every product: the best
-   * one is neither close (maxTop) nor clearly closer than the average (maxGap). Cosine similarity
-   * alone cannot tell, because English queries score lower than Polish ones even when they are right.
-   */
+  /** Off-topic queries are neither close to any product nor clearly closer to one than to the average. */
   noMatch: { maxTop: 0.6, maxGap: 0.09 },
   similar: { minSimilarity: 0.84, differencePenalty: 0.08, limit: 4 },
 };
@@ -46,19 +36,16 @@ export type SimilarProduct = { product: Product; similarity: number; differences
 
 export type SearchResult = {
   product: Product;
-  /** Null when browsing without a query. */
   relevance: number | null;
   fused: FusedItem;
   lexicalTerms: string[];
   exactSku: boolean;
   bestSentence: number | null;
   bestSentenceSimilarity: number | null;
-  /** In-stock products close to this one. Empty if the product itself is in stock. */
   substitutes: SimilarProduct[];
 };
 
 export type SearchResponse = {
-  /** True when the catalog most likely has nothing for this query. */
   weakMatch: boolean;
   results: SearchResult[];
   total: number;
@@ -73,10 +60,7 @@ export type SentenceIndex = {
 
 type VectorScores = { products: Float32Array; sentences: Float32Array | null; top: number; mean: number };
 
-/**
- * Hybrid: share of the best possible RRF score (rank 1 in both lists), so a product found by
- * both methods reads ~100% and one found only by meaning ~60%. Single modes: relative to the top hit.
- */
+/** Share of the best possible RRF score. */
 function relevance(f: FusedItem, best: number, mode: Mode): number {
   const raw = mode === 'hybrid' ? f.score * (RRF_K + 1) : f.score / best;
   return Math.max(0, Math.min(1, raw));
@@ -89,7 +73,6 @@ function toRanked(h: LexicalHit) {
 
 const isWeak = ({ top, mean }: VectorScores) => top < TUNING.noMatch.maxTop && top - mean < TUNING.noMatch.maxGap;
 
-/** Compares whole values: "M14 / 22,23 mm" covers "22,23 mm", but "125 mm" does not cover "25 mm". */
 const covers = (a: string, b: string) => ` ${a} `.includes(` ${b} `);
 
 function specDifferences(from: Product, to: Product): SpecDifference[] {
@@ -130,7 +113,6 @@ export class SearchEngine {
     return this.vectors != null;
   }
 
-  /** Without a query vector (model still loading) hybrid search falls back to lexical. */
   search(query: string, queryVector: Float32Array | null, opts: SearchOptions): SearchResponse {
     if (!query.trim()) return this.browse(opts);
     const mode: Mode = opts.mode === 'hybrid' && !queryVector ? 'lexical' : opts.mode;
@@ -187,10 +169,7 @@ export class SearchEngine {
     return i == null ? null : this.products[i];
   }
 
-  /**
-   * Nearest products by description, within the same category. Product vectors are precomputed, so this
-   * needs no model. A different size costs similarity: a 180 mm disc reads like a 125 mm one but does not fit.
-   */
+  /** A different size costs similarity, because such a product does not fit. */
   similar(id: string, { availableOnly = false, limit = TUNING.similar.limit } = {}): SimilarProduct[] {
     const idx = this.byId.get(id);
     if (idx == null || !this.vectors) return [];
