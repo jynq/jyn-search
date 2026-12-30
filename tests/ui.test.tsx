@@ -55,7 +55,7 @@ describe('SiteLogo', () => {
   it('links to the home page', () => {
     show(<SiteLogo />);
     const link = screen.getByRole('link', { name: 'JYN, strona główna' });
-    expect(link.getAttribute('href')).toBe('https://jyn.com.pl');
+    expect(link.getAttribute('href')).toBe('https://jyn.com.pl/');
     expect(link.textContent).toBe('<JYN/>');
   });
 });

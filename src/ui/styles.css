@@ -143,8 +143,11 @@ input {
 }
 
 .icon-btn {
+  display: grid;
+  place-items: center;
   width: 36px;
   height: 36px;
+  padding: 0;
   border-radius: 8px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -933,4 +936,10 @@ mark {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr));
   gap: 16px;
+}
+
+:root[data-theme-switching]::view-transition-old(root),
+:root[data-theme-switching]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }

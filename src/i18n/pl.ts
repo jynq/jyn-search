@@ -163,6 +163,7 @@ export const pl = {
   'quality.top': 'Pierwszy wynik',
   'quality.notInTop': 'poza 10',
   'footer.about': 'Dane produktów są wygenerowane.',
+  'footer.rights': 'Wszelkie prawa zastrzeżone.',
 } as const;
 
 export type MessageKey = keyof typeof pl;

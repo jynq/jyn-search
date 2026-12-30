@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { version } from '../../package.json';
 import type { Product } from '../data/types';
 import { useT } from '../i18n';
 import { DEFAULT_OPTIONS } from '../search/engine';
@@ -16,6 +17,7 @@ import { usePersistentState } from './usePersistentState';
 import { useSearch } from './useSearch';
 import { useUrlState } from './useUrlState';
 
+const YEAR = new Date().getFullYear();
 const MAX_COMPARED = 3;
 
 const isText = (v: unknown): v is string => typeof v === 'string';
@@ -56,8 +58,17 @@ export function App() {
               </button>
             ))}
           </div>
-          <button type="button" className="icon-btn" onClick={toggle} aria-label={t('theme.toggle')} title={t(theme === 'dark' ? 'theme.light' : 'theme.dark')}>
-            {theme === 'dark' ? '☀' : '☾'}
+          <button type="button" className="icon-btn" onClick={(e) => toggle(e.currentTarget)} aria-label={t('theme.toggle')} title={t(theme === 'dark' ? 'theme.light' : 'theme.dark')}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              {theme === 'dark' ? (
+                <>
+                  <circle cx="12" cy="12" r="4.5" />
+                  <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+                </>
+              ) : (
+                <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" />
+              )}
+            </svg>
           </button>
         </div>
       </header>
@@ -129,7 +140,12 @@ export function App() {
         />
       )}
 
-      <footer className="footer muted">{t('footer.about')}</footer>
+      <footer className="footer muted">
+        <p>{t('footer.about')}</p>
+        <p>
+          © {YEAR} Łukasz Filip Jyn. {t('footer.rights')} v{version}
+        </p>
+      </footer>
     </div>
   );
 }
