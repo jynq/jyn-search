@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { readStorage, writeStorage } from '../storage';
+import { revealTheme } from './revealTheme';
 
 export type Theme = 'light' | 'dark';
 const STORAGE_KEY = 'jyn-search.theme';
@@ -24,10 +25,13 @@ export function useTheme() {
     return () => mq.removeEventListener('change', onChange);
   }, []);
 
-  const toggle = useCallback(() => {
+  const toggle = useCallback((origin: Element) => {
     const next = theme === 'dark' ? 'light' : 'dark';
     writeStorage(STORAGE_KEY, next);
-    setTheme(next);
+    revealTheme(origin, () => {
+      document.documentElement.dataset.theme = next;
+      setTheme(next);
+    });
   }, [theme]);
 
   return { theme, toggle };

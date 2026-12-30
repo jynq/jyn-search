@@ -25,7 +25,7 @@ Wyszukuje w katalogu budowlanym po znaczeniu, w całości w przeglądarce: „co
 
 ## Instalacja
 
-Wymaga Node.js 22 or newer.
+Wymaga Node.js 22 lub nowszego.
 
 ```bash
 git clone https://github.com/jynq/jyn-search.git

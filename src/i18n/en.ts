@@ -165,4 +165,5 @@ export const en: Record<MessageKey, string> = {
   'quality.top': 'First result',
   'quality.notInTop': 'below 10',
   'footer.about': 'Product data is generated.',
+  'footer.rights': 'All rights reserved.',
 };
